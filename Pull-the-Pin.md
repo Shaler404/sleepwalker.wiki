@@ -17,9 +17,9 @@ modes from level 16, and banner, interstitial and rewarded ads.
   241.5.1: the phone must be updated by a human.
 - Feature pages: [core level](Pull-the-Pin-·-Core-level-pulling-pins), [multi-stage](Pull-the-Pin-·-Multi-Stage-levels),
   [settings](Pull-the-Pin-·-Settings-gear), [no ads](Pull-the-Pin-·-Remove-ads-No-ADS), [ads](Pull-the-Pin-·-Banner-and-interstitial-ads),
-  [timed chest](Pull-the-Pin-·-Timed-prize-chest), [collections](Pull-the-Pin-·-Collections-menu),
-  [gacha](Pull-the-Pin-·-Collections-Spin-machine-gacha), [puzzles](Pull-the-Pin-·-Collections-puzzles-tab), [skins](Pull-the-Pin-·-Collections-skins-tab),
-  [leagues](Pull-the-Pin-·-Leagues), [daily rewards](Pull-the-Pin-·-Daily-rewards-7-days),
+  [timed chest](Pull-the-Pin-·-Timed-prize-chest), [collections](Pull-the-Pin-·-Collections-menu-gacha,-trophies,-puzzles,-skins),
+  [gacha](Pull-the-Pin-·-Collections-Spin-machine-gacha), [puzzles](Pull-the-Pin-·-Collections-puzzles-tab), [skins](Pull-the-Pin-·-Collections-skins-tab-brush),
+  [leagues](Pull-the-Pin-·-Leagues-Bronze-to-Diamond-ladder), [daily rewards](Pull-the-Pin-·-Daily-rewards-7-days),
   [jump to level](Pull-the-Pin-·-Jump-to-Level-for-a-video), [modes](Pull-the-Pin-·-All-You-Can-Play!-modes-menu).
 - All features and cases: [features.md](Pull-the-Pin-·-Features); tasks: [tasks.md](Pull-the-Pin-·-Tasks).
 

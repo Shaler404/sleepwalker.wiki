@@ -23,9 +23,9 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Bonus levels (character on the map) |  | 🛠 in progress | 0 / 1 |  |  |
 | [Collections: Spin machine (gacha)](Pull-the-Pin-·-Collections-Spin-machine-gacha) |  | 🛠 in progress | 3 / 4 | When the free Spin! is available again | 241.3.1 |
 | [Collections: puzzles tab](Pull-the-Pin-·-Collections-puzzles-tab) |  | 🛠 in progress | 2 / 3 |  | 241.3.1 |
-| [Collections: skins tab (brush)](Pull-the-Pin-·-Collections-skins-tab) |  | 🔁 recheck | 3 / 3 |  | 241.3.1 |
+| [Collections: skins tab (brush)](Pull-the-Pin-·-Collections-skins-tab-brush) |  | 🔁 recheck | 3 / 3 |  | 241.3.1 |
 | Special events (theme rewards) |  | 🛠 in progress | 0 / 1 |  |  |
-| [Leagues (Bronze to Diamond ladder)](Pull-the-Pin-·-Leagues) |  | 🛠 in progress | 2 / 4 | League week end: promotion and the league gift | 241.3.1 |
+| [Leagues (Bronze to Diamond ladder)](Pull-the-Pin-·-Leagues-Bronze-to-Diamond-ladder) |  | 🛠 in progress | 2 / 4 | League week end: promotion and the league gift | 241.3.1 |
 | Win streak (consecutive wins) rewards |  | 🛠 in progress | 0 / 1 |  |  |
 | [Daily rewards (7 days)](Pull-the-Pin-·-Daily-rewards-7-days) |  | 🛠 in progress | 1 / 4 | Claim daily reward day 2 on the next day; Daily rewards: miss a day or reach day 7 and record what happens | 241.3.1 |
 | Hazard: bomb |  | 🔎 seen | 0 / 0 |  |  |
@@ -41,4 +41,4 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Mode: Merge Balls (level 22) |  | 🛠 in progress | 0 / 1 |  |  |
 | Mode: Protect The Balloon (level 30) |  | 🛠 in progress | 0 / 1 |  |  |
 | Mode: Dark Levels (level 50) |  | 🛠 in progress | 0 / 1 |  |  |
-| [Collections menu (gacha, trophies, puzzles, skins)](Pull-the-Pin-·-Collections-menu) |  | 🔁 recheck | 1 / 1 |  | 241.3.1 |
+| [Collections menu (gacha, trophies, puzzles, skins)](Pull-the-Pin-·-Collections-menu-gacha,-trophies,-puzzles,-skins) |  | 🔁 recheck | 1 / 1 |  | 241.3.1 |

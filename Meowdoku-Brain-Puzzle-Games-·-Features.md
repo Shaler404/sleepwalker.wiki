@@ -9,7 +9,7 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Feature | Found at | Status | Cases | Open tasks | Version |
 |---|---|---|---|---|---|
 | [FTUE tutorial](Meowdoku-Brain-Puzzle-Games-·-FTUE-tutorial) |  | ✅ documented | 1 / 1 |  | 1.18.0 |
-| [Core puzzle: one cat per colour region, row and column (Queens-like)](Meowdoku-Brain-Puzzle-Games-·-Core-puzzle-Queens-like) |  | ✅ documented | 3 / 3 |  | 1.18.0 |
+| [Core puzzle: one cat per colour region, row and column (Queens-like)](Meowdoku-Brain-Puzzle-Games-·-Core-puzzle-one-cat-per-colour-region,-row-and-column-Queens-like) |  | ✅ documented | 3 / 3 |  | 1.18.0 |
 | [Hint (lightbulb)](Meowdoku-Brain-Puzzle-Games-·-Hint-lightbulb) |  | ✅ documented | 1 / 1 | Use a booster down to 0 and record the refill offer (rewarded ad?) | 1.18.0 |
 | Level score |  | 🔎 seen | 0 / 0 |  |  |
 | [Fish (3 mistake lives per level)](Meowdoku-Brain-Puzzle-Games-·-Fish-3-mistake-lives-per-level) |  | 🛠 in progress | 3 / 4 | Lose all fish and tap Restart on the Out of Fishes popup | 1.18.0 |

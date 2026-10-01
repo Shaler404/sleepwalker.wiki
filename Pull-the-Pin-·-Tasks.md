@@ -35,7 +35,7 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Daily rewards: miss a day or reach day 7 and record what happens | 2026-10-02 19:34:20 | daily | [Daily rewards (7 days)](Pull-the-Pin-·-Daily-rewards-7-days) |
 | End of the week: trophy chest and reset | 2026-10-03 03:13:08 | check | Collections: weekly trophies and chest |
 | Pull Fest end: results and rewards | 2026-10-03 03:39:47 | check | Pull Fest Ranking (ranking event) |
-| League week end: promotion and the league gift | 2026-10-03 03:40:00 | check | [Leagues (Bronze to Diamond ladder)](Pull-the-Pin-·-Leagues) |
+| League week end: promotion and the league gift | 2026-10-03 03:40:00 | check | [Leagues (Bronze to Diamond ladder)](Pull-the-Pin-·-Leagues-Bronze-to-Diamond-ladder) |
 
 ## Needs a human
 

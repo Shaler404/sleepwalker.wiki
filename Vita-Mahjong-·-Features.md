@@ -17,8 +17,8 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | [Core loop: tile matching](Vita-Mahjong-·-Core-loop-tile-matching) |  | 🛠 in progress | 12 / 13 | Make core-match fast: test the board-JSON solver (the local draft) on a simple board or add image tile detection; L12 took 28 min by eye; Find what decides the win title (Intelligent, Brilliant, Perceptive, Genius): IQ, combo or time | 3.39.1 |
 | [FTUE / tutorial levels](Vita-Mahjong-·-FTUE-tutorial-levels) |  | ✅ documented | 3 / 3 | Continue L14+: Hard level interval, what grants Elite x2, Auto Complete trigger, level chest at L20 | 3.39.1 |
 | [Boosters: shuffle, hint, undo](Vita-Mahjong-·-Boosters-Shuffle,-Hint,-Undo) |  | ✅ documented | 12 / 12 |  | 3.39.1 |
-| [IQ bar (40/90/180 milestones)](Vita-Mahjong-·-IQ-bar) |  | ✅ documented | 3 / 3 |  | 3.39.1 |
-| [Combo tiers (shown by the tray border)](Vita-Mahjong-·-Combo-tiers) |  | 🛠 in progress | 6 / 7 |  | 3.39.1 |
+| [IQ bar (40/90/180 milestones)](Vita-Mahjong-·-IQ-bar-4090180-milestones) |  | ✅ documented | 3 / 3 |  | 3.39.1 |
+| [Combo tiers (shown by the tray border)](Vita-Mahjong-·-Combo-tiers-shown-by-the-tray-border) |  | 🛠 in progress | 6 / 7 |  | 3.39.1 |
 | [In-level Options menu](Vita-Mahjong-·-In-level-Options-menu) |  | ✅ documented | 2 / 2 |  | 3.39.1 |
 | [No Ads purchase](Vita-Mahjong-·-No-Ads-purchase) |  | 🛠 in progress | 1 / 2 |  | 3.39.1 |
 | [How to Play](Vita-Mahjong-·-How-to-Play) |  | ✅ documented | 1 / 1 |  | 3.39.1 |

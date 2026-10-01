@@ -15,7 +15,7 @@ achievements, themes, rewarded ads and a No Ads purchase. No shop or currency th
   open (genre checklist gaps: shop and offers, interstitials, language).
 - The level mechanic is slow: 6–30 minutes a level against a 5-minute budget, no solver yet.
 - Feature pages: [core loop](Vita-Mahjong-·-Core-loop-tile-matching), [tray](Vita-Mahjong-·-Holding-tray-and-Out-of-space),
-  [boosters](Vita-Mahjong-·-Boosters-Shuffle,-Hint,-Undo), [combo](Vita-Mahjong-·-Combo-tiers), [IQ bar](Vita-Mahjong-·-IQ-bar),
+  [boosters](Vita-Mahjong-·-Boosters-Shuffle,-Hint,-Undo), [combo](Vita-Mahjong-·-Combo-tiers-shown-by-the-tray-border), [IQ bar](Vita-Mahjong-·-IQ-bar-4090180-milestones),
   [level chest](Vita-Mahjong-·-Level-milestone-chest), [Hard levels](Vita-Mahjong-·-Hard-levels),
   [leagues](Vita-Mahjong-·-Leagues), [Daily Victories](Vita-Mahjong-·-Daily-Victories),
   [face-down tiles](Vita-Mahjong-·-Face-down-green-tiles), [rewarded ads](Vita-Mahjong-·-Rewarded-ads),

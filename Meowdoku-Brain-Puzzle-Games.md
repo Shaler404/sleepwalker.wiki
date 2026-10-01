@@ -13,7 +13,7 @@ center, ads. No shop or currency through level 43.
 ## Coverage
 - 3 sessions, FTUE from a fresh install and levels 1–43, all won with the
   [solver](https://github.com/Shaler404/sleepwalker/blob/main/solvers/com.oakever.meowdoku/queens.py); survey 1 done; discovery is open.
-- Feature pages: [tutorial](Meowdoku-Brain-Puzzle-Games-·-FTUE-tutorial), [core puzzle](Meowdoku-Brain-Puzzle-Games-·-Core-puzzle-Queens-like),
+- Feature pages: [tutorial](Meowdoku-Brain-Puzzle-Games-·-FTUE-tutorial), [core puzzle](Meowdoku-Brain-Puzzle-Games-·-Core-puzzle-one-cat-per-colour-region,-row-and-column-Queens-like),
   [hint](Meowdoku-Brain-Puzzle-Games-·-Hint-lightbulb), [cat booster](Meowdoku-Brain-Puzzle-Games-·-Cat-booster), [mouse booster](Meowdoku-Brain-Puzzle-Games-·-Mouse-booster),
   [fish](Meowdoku-Brain-Puzzle-Games-·-Fish-3-mistake-lives-per-level), [settings](Meowdoku-Brain-Puzzle-Games-·-Settings), [streak](Meowdoku-Brain-Puzzle-Games-·-Daily-streak-yarn-ball),
   [Daily Challenge](Meowdoku-Brain-Puzzle-Games-·-Daily-Challenge), [fish event](Meowdoku-Brain-Puzzle-Games-·-Fish-leaderboard-event),
