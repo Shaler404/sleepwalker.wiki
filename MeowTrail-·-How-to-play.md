@@ -77,7 +77,7 @@ the dream merges it here. Level times: `sw.py playbook`.
     [s:20261001-175856-chrono-2FYKPJ#11] [s:20261001-175856-chrono-2FYKPJ#14].
   - (364,1290) on a level screen is the empty gap between the two boosters: a tap there does nothing
     [s:20261001-100940-chrono-2FYKPJ#29].
-- Ads (see [the ads page](MeowTrail-·-Interstitial-ads)): an interstitial may come after the level
+- Ads (see [the ads page](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.akari/features/ads-interstitial.md)): an interstitial may come after the level
   button. Look at the frame, then tap the labelled skip: "Next" at the top left (45-85,107), or a
   "Google Play ▸|" pill at the top right (590,120); then `launch` from the Play Store
   [s:20261001-070939-chrono-2FYKPJ#19]. An ad with no skip ends on the Play Store by itself: wait in
@@ -87,7 +87,7 @@ the dream merges it here. Level times: `sw.py playbook`.
   [s:20261001-143237-chrono-2FYKPJ#10].
   Hypothesis, not a rule yet: the interstitial has a cooldown of about 50-60 s from the last one
   closing, so a level started within about 45 s of an ad closing gets none
-  ([experiment ad-cooldown-timer](MeowTrail-·-Interstitial-ads#how-it-works)).
+  ([experiment ad-cooldown-timer](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.akari/features/ads-interstitial.md)).
 
 ### Level times
 Seconds from `level start` to `level end`. When the ad comes after `level start`, its time is inside

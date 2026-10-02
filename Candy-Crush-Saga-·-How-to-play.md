@@ -4,7 +4,7 @@
 
 The player reads this before every level and works in the local copy
 `state/com.king.candycrushsaga/playbook.md`; the dream merges it here. Level times: `sw.py playbook`.
-Every board seen so far is in the [level catalog](Candy-Crush-Saga-·-Levels-Candy-Crush-Saga).
+Every board seen so far is in the [level catalog](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.king.candycrushsaga/levels.md).
 
 ## core-match: classic match-3 (swap adjacent candies)
 

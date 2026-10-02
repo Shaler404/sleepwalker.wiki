@@ -35,4 +35,4 @@ Positions are in the 730x1583 frame.
 | 2 | won, Flawless | 24 s | 00:12 | opus | [s:20261001-204000-chrono-2FYKPJ#8] |
 | 3 | won, Flawless | 44 s (includes the lives experiment) | 00:25 | opus | [s:20261001-204000-chrono-2FYKPJ#22] |
 
-Median 0.4 min against a 5 min budget. Boards of levels 1-3: [levels.md](Amaze-GO!-·-Levels-Amaze-GO!).
+Median 0.4 min against a 5 min budget. Boards of levels 1-3: [levels.md](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.arrows/levels.md).
