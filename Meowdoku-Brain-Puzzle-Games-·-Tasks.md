@@ -1,8 +1,8 @@
-*A mirror of [`wiki/com.oakever.meowdoku/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.meowdoku/tasks.md) in the repository. Edit it there through a pull request: changes made here are overwritten.*
+*Live: generated from the newest sessions on chrono at 2026-10-02 11:50. The reviewed copy in the repository ([`wiki/com.oakever.meowdoku/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.meowdoku/tasks.md)) comes with the nightly dream.*
 
 # Tasks: Meowdoku: Brain Puzzle Games
 
-Status: **▶️ active** — ready now: 27
+Status: **▶️ active** — ready now: 28
 
 Mode: **goals** — work through the session goals in order; play levels only as far as an unlock or experiment goal needs; register anything new you notice as a feature or a goal, do not pursue it now
 
@@ -12,7 +12,7 @@ Goals: study 15, experiment 3 · maps: level 40 — 6 new, level 67 — 0 new
 
 Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Meowdoku-Brain-Puzzle-Games-·-How-to-play)): **Cat placement on color regions (Queens-like)** — mastered, solver, levels won 128, typical 1.0 min
 
-Google Play version: **1.18.0** (checked 2026-10-01 20:09:25) · analyzed version: **1.18.0** · FTUE from a fresh install: **2026-10-01**
+Google Play version: **1.18.0** (checked 2026-10-02 08:09:30) · analyzed version: **1.18.0** · FTUE from a fresh install: **2026-10-01**
 
 Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.meowdoku/research.yaml) by `sw.py render`; do not edit by hand. Feature map: [features.md](Meowdoku-Brain-Puzzle-Games-·-Features).
 
@@ -43,6 +43,7 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Study Win screen titles (Exact, Untouchable, Stellar, Masterclass, Crystal Clear, Unreal): open it, walk its screens and tabs, verify its cases | study | [Win screen titles (Exact, Untouchable, Stellar, Masterclass, Crystal Clear, Unreal)](Meowdoku-Brain-Puzzle-Games-·-Win-screen-titles) | external |  |
 | Study Golden Fish bonus level (win-screen button after a flawless win): open it, walk its screens and tabs, verify its cases | study | [Golden Fish bonus level (win-screen button after a flawless win)](Meowdoku-Brain-Puzzle-Games-·-Golden-Fish-bonus-board) | external |  |
 | Study Level start stat banner: open it, walk its screens and tabs, verify its cases | study | [Level start stat banner](Meowdoku-Brain-Puzzle-Games-·-Level-start-stat-banner) | external |  |
+| Check whether the pending Golden Fish still replaces Level 127 on Home next day | check | [Golden Fish bonus level (win-screen button after a flawless win)](Meowdoku-Brain-Puzzle-Games-·-Golden-Fish-bonus-board) | from the game |  |
 | Find out what picks the level-start banner text (hint stat vs clean-solve stat) | experiment | [Level start stat banner](Meowdoku-Brain-Puzzle-Games-·-Level-start-stat-banner) | knowledge gap |  |
 | Look for a remove-ads purchase, shop or IAP offer (none seen through level 126) | experiment | [Ads: banner, interstitial, rewarded revive](Meowdoku-Brain-Puzzle-Games-·-Ads) | knowledge gap |  |
 | Does the score follow the number of cats the player places? Compare a golden 8x8 (7296), a normal 8x8 with and without a pre-placed cat (6048 / ?) and a 7x7 (6048) | experiment | [Golden Fish bonus level (win-screen button after a flawless win)](Meowdoku-Brain-Puzzle-Games-·-Golden-Fish-bonus-board) | knowledge gap |  |
@@ -52,7 +53,6 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 
 | Task | Not before | Kind | Feature |
 |---|---|---|---|
-| Check whether the pending Golden Fish still replaces Level 127 on Home next day | 2026-10-02 10:48:11 | check | [Golden Fish bonus level (win-screen button after a flawless win)](Meowdoku-Brain-Puzzle-Games-·-Golden-Fish-bonus-board) |
 | Win a level to extend the daily streak; record the day's reward — day 2 of 7 | 2026-10-02 23:34:51 | daily | [Daily streak (yarn ball)](Meowdoku-Brain-Puzzle-Games-·-Daily-streak-yarn-ball) |
 | Win a level to extend the daily streak; record the day's reward — day 3 of 7 | 2026-10-03 23:34:51 | daily | [Daily streak (yarn ball)](Meowdoku-Brain-Puzzle-Games-·-Daily-streak-yarn-ball) |
 | Win a level to extend the daily streak; record the day's reward — day 4 of 7 | 2026-10-04 23:34:51 | daily | [Daily streak (yarn ball)](Meowdoku-Brain-Puzzle-Games-·-Daily-streak-yarn-ball) |

@@ -1,4 +1,4 @@
-*A mirror of [`wiki/com.crypt.gram.puzz/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.crypt.gram.puzz/tasks.md) in the repository. Edit it there through a pull request: changes made here are overwritten.*
+*Live: generated from the newest sessions on chrono at 2026-10-02 11:50. The reviewed copy in the repository ([`wiki/com.crypt.gram.puzz/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.crypt.gram.puzz/tasks.md)) comes with the nightly dream.*
 
 # Tasks: Cryptogram: Word Logic Puzzles
 
@@ -12,7 +12,7 @@ Goals: map 1, study 18, unlock 2, experiment 8 · maps: none yet
 
 Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Cryptogram-Word-Logic-Puzzles-·-How-to-play)): **Number-coded quote** — mastered, solver, levels won 9, typical 1.4 min; **card-cryptogram** — studying, manual, levels won 0
 
-Google Play version: **3.6.1** (checked 2026-10-01 22:48:59) · analyzed version: **3.6.1** · FTUE from a fresh install: **never**
+Google Play version: **3.6.1** (checked 2026-10-02 05:09:29) · analyzed version: **3.6.1** · FTUE from a fresh install: **never**
 
 Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.crypt.gram.puzz/research.yaml) by `sw.py render`; do not edit by hand. Feature map: [features.md](Cryptogram-Word-Logic-Puzzles-·-Features).
 

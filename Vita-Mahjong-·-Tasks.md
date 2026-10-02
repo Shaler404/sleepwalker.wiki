@@ -1,4 +1,4 @@
-*A mirror of [`wiki/com.vitastudio.mahjong/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.vitastudio.mahjong/tasks.md) in the repository. Edit it there through a pull request: changes made here are overwritten.*
+*Live: generated from the newest sessions on chrono at 2026-10-02 11:50. The reviewed copy in the repository ([`wiki/com.vitastudio.mahjong/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.vitastudio.mahjong/tasks.md)) comes with the nightly dream.*
 
 # Tasks: Vita Mahjong
 
@@ -12,7 +12,7 @@ Goals: study 16, experiment 1 · maps: level 3 — 0 new, level 12 — 0 new, le
 
 Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Vita-Mahjong-·-How-to-play)): **core-match** — broken, solver, levels won 16, typical 14.1 min
 
-Google Play version: **3.39.1** (checked 2026-10-01 20:09:25) · analyzed version: **3.39.1** · FTUE from a fresh install: **2026-10-01**
+Google Play version: **3.39.1** (checked 2026-10-02 08:09:30) · analyzed version: **3.39.1** · FTUE from a fresh install: **2026-10-01**
 
 Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.vitastudio.mahjong/research.yaml) by `sw.py render`; do not edit by hand. Feature map: [features.md](Vita-Mahjong-·-Features).
 

@@ -1,8 +1,8 @@
-*A mirror of [`wiki/com.maroieqrwlk.unpin/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.maroieqrwlk.unpin/tasks.md) in the repository. Edit it there through a pull request: changes made here are overwritten.*
+*Live: generated from the newest sessions on chrono at 2026-10-02 11:50. The reviewed copy in the repository ([`wiki/com.maroieqrwlk.unpin/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.maroieqrwlk.unpin/tasks.md)) comes with the nightly dream.*
 
 # Tasks: Pull the Pin
 
-Status: **▶️ active** — ready now: 53
+Status: **▶️ active** — ready now: 54
 
 Mode: **goals** — work through the session goals in order; play levels only as far as an unlock or experiment goal needs; register anything new you notice as a feature or a goal, do not pursue it now
 
@@ -12,7 +12,7 @@ Goals: study 35, unlock 4, experiment 4 · maps: level 11 — 0 new
 
 Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Pull-the-Pin-·-How-to-play)): **pin-pull** — mastered, solver, levels won 32, typical 1.1 min
 
-Google Play version: **241.5.1** (checked 2026-10-01 20:09:25) · analyzed version: **241.5.1** · FTUE from a fresh install: **never**
+Google Play version: **241.5.1** (checked 2026-10-02 08:09:30) · analyzed version: **241.5.1** · FTUE from a fresh install: **never**
 
 Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.maroieqrwlk.unpin/research.yaml) by `sw.py render`; do not edit by hand. Feature map: [features.md](Pull-the-Pin-·-Features).
 
@@ -22,6 +22,7 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 |---|---|---|---|---|
 | When the free Spin! is available again | check | [Collections: Spin machine (gacha)](Pull-the-Pin-·-Collections-Spin-machine-gacha) | from the game |  |
 | Restart the game and check that Sound/Vibration keep their state | check | [Settings (gear)](Pull-the-Pin-·-Settings-gear) | knowledge gap |  |
+| Claim Daily Rewards day 3 (+100) | daily | [Daily rewards (7 days)](Pull-the-Pin-·-Daily-rewards-7-days) | from the game |  |
 | Check race result and reward after the timer | check | Level Race (timed race event) | from the game |  |
 | Open the timed chest again when its timer ends; record the timer length and reward | check | [Timed prize chest](Pull-the-Pin-·-Timed-prize-chest) | from the game | the timer was 14m34s at [s:20261001-102608-chrono-2FYKPJ#12] but 2m42s about 21 min later [s:20261001-102608-chrono-2FYKPJ#55]: check whether it pauses or resets across app restarts |
 | Daily tasks: check the reset (new tasks) and the star chest rewards | check | Daily Tasks (unlock Walls) | from the game |  |
@@ -78,7 +79,6 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 
 | Task | Not before | Kind | Feature |
 |---|---|---|---|
-| Claim Daily Rewards day 3 (+100) | 2026-10-02 06:00:00 | daily | [Daily rewards (7 days)](Pull-the-Pin-·-Daily-rewards-7-days) |
 | Daily rewards: miss a day or reach day 7 and record what happens | 2026-10-02 19:34:20 | daily | [Daily rewards (7 days)](Pull-the-Pin-·-Daily-rewards-7-days) |
 | End of the week: trophy chest and reset | 2026-10-03 03:13:08 | check | Collections: weekly trophies and chest |
 | Pull Fest end: results and rewards | 2026-10-03 03:39:47 | check | Pull Fest Ranking (ranking event) |

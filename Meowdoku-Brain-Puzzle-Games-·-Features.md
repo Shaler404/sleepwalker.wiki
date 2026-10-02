@@ -1,4 +1,4 @@
-*A mirror of [`wiki/com.oakever.meowdoku/features.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.meowdoku/features.md) in the repository. Edit it there through a pull request: changes made here are overwritten.*
+*Live: generated from the newest sessions on chrono at 2026-10-02 11:50. The reviewed copy in the repository ([`wiki/com.oakever.meowdoku/features.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.meowdoku/features.md)) comes with the nightly dream.*
 
 # Features: Meowdoku: Brain Puzzle Games
 

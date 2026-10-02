@@ -1,4 +1,4 @@
-*A mirror of [`wiki/com.oakever.akari/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.akari/tasks.md) in the repository. Edit it there through a pull request: changes made here are overwritten.*
+*Live: generated from the newest sessions on chrono at 2026-10-02 11:50. The reviewed copy in the repository ([`wiki/com.oakever.akari/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.akari/tasks.md)) comes with the nightly dream.*
 
 # Tasks: MeowTrail
 
@@ -12,7 +12,7 @@ Goals: study 12, experiment 2 · maps: level 55 — 3 new, level 73 — 0 new
 
 Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](MeowTrail-·-How-to-play)): **Cat placement (Light Up rules)** — mastered, solver, levels won 112, typical 0.3 min
 
-Google Play version: **1.0.2** (checked 2026-10-01 20:09:25) · analyzed version: **1.0.2** · FTUE from a fresh install: **2026-10-01**
+Google Play version: **1.0.2** (checked 2026-10-02 08:09:30) · analyzed version: **1.0.2** · FTUE from a fresh install: **2026-10-01**
 
 Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.akari/research.yaml) by `sw.py render`; do not edit by hand. Feature map: [features.md](MeowTrail-·-Features).
 

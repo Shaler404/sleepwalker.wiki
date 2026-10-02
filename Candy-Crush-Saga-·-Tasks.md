@@ -1,18 +1,18 @@
-*A mirror of [`wiki/com.king.candycrushsaga/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.king.candycrushsaga/tasks.md) in the repository. Edit it there through a pull request: changes made here are overwritten.*
+*Live: generated from the newest sessions on chrono at 2026-10-02 11:50. The reviewed copy in the repository ([`wiki/com.king.candycrushsaga/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.king.candycrushsaga/tasks.md)) comes with the nightly dream.*
 
 # Tasks: Candy Crush Saga
 
-Status: **▶️ active** — ready now: 12; update the game on the phone in Google Play to recheck on the new version: installed 1.335.1.2, Google Play 1.337.0.2
+Status: **▶️ active** — ready now: 13; update the game on the phone in Google Play to recheck on the new version: installed 1.335.1.2, Google Play 1.337.0.2
 
 Mode: **goals** — work through the session goals in order; play levels only as far as an unlock or experiment goal needs; register anything new you notice as a feature or a goal, do not pursue it now
 
 Progress reached: **level 7 open (FTUE story path, no map yet)** · last new feature found at: **first Play on a fresh install**
 
-Goals: map 1, study 6, unlock 2, experiment 3 · maps: none yet
+Goals: map 1, study 7, unlock 2, experiment 3 · maps: none yet
 
 Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Candy-Crush-Saga-·-How-to-play)): **core-match** — mastered, manual, levels won 6, typical 4.3 min
 
-Google Play version: **1.337.0.2** (checked 2026-10-01 20:09:25) · analyzed version: **1.335.1.2** · FTUE from a fresh install: **2026-10-01**
+Google Play version: **1.337.0.2** (checked 2026-10-02 08:09:30) · analyzed version: **1.335.1.2** · FTUE from a fresh install: **2026-10-01**
 
 Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.king.candycrushsaga/research.yaml) by `sw.py render`; do not edit by hand. Feature map: [features.md](Candy-Crush-Saga-·-Features).
 
@@ -32,6 +32,7 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Golden crown: after the saga map appears, find whether first-try wins show a crown on map nodes or the profile, or confirm the feature is absent | experiment | [Golden crown (first-try win)](Candy-Crush-Saga-·-Golden-crown-first-try-win) | knowledge gap |  |
 | FTUE story: find where the fancy key from chapter 1 is used (chapter 2 'follow Dachs' 0/5) and what the chapter reward is | experiment | [FTUE story path (forest clue)](Candy-Crush-Saga-·-FTUE-story-path-forest-chapters) | knowledge gap |  |
 | Consent: open SDK List and Manage Preferences on the personalised ads page, see what switching the toggle off and Confirm changes | study | [Terms & privacy consent](Candy-Crush-Saga-·-Terms-of-Use-consent-and-privacy-settings) | knowledge gap | Seen but not opened: SDK List, Manage Preferences (toggle on by default) [s:20261001-232021-chrono-2FYKPJ#4] |
+| Study Notification permission prompt: open it, walk its screens and tabs, verify its cases | study | Notification permission prompt | external |  |
 
 ## Waiting
 
