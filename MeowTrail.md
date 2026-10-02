@@ -8,14 +8,19 @@
 A Light Up (Akari) logic puzzle with cats: place cats so every white cell is covered by a cat's row or
 column, cats never see each other and numbered walls count their neighbouring cats. Around the core:
 3 hearts per level, two boosters with rewarded refills, Hard levels every 10th, a rate-us prompt, a
-Helpshift help center, interstitial and banner ads. No shop, currency, daily rewards or events through
-level 55.
+Helpshift help center, interstitial and banner ads. No shop, currency, remove-ads purchase, daily rewards
+or events through level 120.
 
 ![Home: the MEOW TRAIL logo, the gear and a single "Level N" button](https://raw.githubusercontent.com/Shaler404/sleepwalker/main/wiki/com.oakever.akari/img/20261001-home-be3ed0c1.webp)
 
 ## Coverage
-- 3 sessions, FTUE from a fresh install and levels 1–55, all won with the [solver](https://github.com/Shaler404/sleepwalker/blob/main/solvers/com.oakever.akari/akari.py);
-  survey 1 done; discovery is open.
+- 16 sessions on version 1.0.2 (7 research sessions and 9 bench slots), FTUE from a fresh install and
+  levels 1–120, all won with the [solver](https://github.com/Shaler404/sleepwalker/blob/main/solvers/com.oakever.akari/akari.py), which reads the board
+  from the frame since level 83 (12–40 s a level); content does not end by level 120. Surveys 1 and 2
+  done; discovery is open (daily return and push content still unchecked).
+- Interstitials: the leading hypothesis is a cooldown of about 50–60 s from the last ad closing
+  ([interstitial ads](MeowTrail-·-Interstitial-ads#how-it-works)), under test.
+- Every level board the agents met: [levels.md](MeowTrail-·-Levels-MeowTrail).
 - Feature pages: [consent](MeowTrail-·-Terms-and-privacy-consent), [tutorial](MeowTrail-·-Tutorial-FTUE),
   [levels](MeowTrail-·-Level-progression), [hearts](MeowTrail-·-Hearts-mistakes-per-level), [cat booster](MeowTrail-·-Cat-booster),
   [hint booster](MeowTrail-·-Hint-booster-bulb), [settings](MeowTrail-·-Settings),
