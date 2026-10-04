@@ -1,0 +1,9 @@
+*A mirror of [`wiki/com.king.candycrushsaga/agent/metrics.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.king.candycrushsaga/agent/metrics.md) in the repository. Edit it there through a pull request: changes made here are overwritten.*
+
+# Analysis speed
+
+One line per dream from `sw.py stats` over the sessions of that dream (the wiki was restarted on 2026-10-02, so earlier lines are in the git history up to commit 3bcea7c). Level times come from this machine's journal.
+
+| Date | Machine | Sessions | Steps per closed case | Steps without a screen change / with a small one | Skills ok/fail | Level time per mechanic | Moves outside a level | Repeated steps | Refused commands | Wasted handoffs | Models |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-10-04 | chrono | 3 | 4.5 | 7% / 31% | 0/0 | core-match typical 4.9 min (best 1.5), 3 won / 0 lost / 2 quit, mastered | 0 | 0 | 4 (0.5 min) | 0 (0 min) | sonnet:low (play) 3 |

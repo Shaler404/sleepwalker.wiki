@@ -1,0 +1,114 @@
+*Live: generated from the newest sessions on chrono at 2026-10-05 00:12. The reviewed copy in the repository ([`wiki/com.maroieqrwlk.unpin/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.maroieqrwlk.unpin/tasks.md)) comes with the nightly dream.*
+
+# Tasks: Pull the Pin
+
+Status: **▶️ active** — ready now: 44; update the game on the phone in Google Play to recheck on the new version: installed 241.5.1, Google Play 241.5.2
+
+Mode: **goals** — work through the session goals in order; play levels only as far as an unlock or experiment goal needs; register anything new you notice as a feature or a goal, do not pursue it now
+
+Progress reached: **level 13** · last new feature found at: **level 12**
+
+Goals: study 15, unlock 8, experiment 20 · maps: level 3 — 6 new
+
+Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Pull-the-Pin-·-How-to-play)): **pin-pull** — mastered, solver, levels won 15, typical 1.1 min
+
+Google Play version: **241.5.2** (checked 2026-10-03 19:29:29) · analyzed version: **241.5.1** · FTUE from a fresh install: **2026-10-03**
+
+Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.maroieqrwlk.unpin/research.yaml) by `sw.py render`; do not edit by hand. Feature map: [features.md](Pull-the-Pin-·-Features).
+
+## Ready now
+
+| Task | Kind | Feature | Source | Note |
+|---|---|---|---|---|
+| Study Settings: open it, walk its screens and tabs, verify its cases | study | [Settings](Pull-the-Pin-·-Settings) | external |  |
+| Study Remove Ads: open it, walk its screens and tabs, verify its cases | study | [Remove Ads](Pull-the-Pin-·-Remove-Ads) | external |  |
+| Study Level path header: open it, walk its screens and tabs, verify its cases | study | [Level path header](Pull-the-Pin-·-Level-path-header) | external |  |
+| Study the notification prompt: whether it comes back after Don't allow | study | Notification permission prompt | knowledge gap |  |
+| Claim Daily Rewards day 2 (+50) — day 1 of 1 | daily | [Daily Rewards](Pull-the-Pin-·-Daily-Rewards) | from the game |  |
+| Run each outcome once under Multi Stage Level: Balls fell out | experiment | [Multi Stage Level](Pull-the-Pin-·-Multi-Stage-Level) | knowledge gap | every known outcome of the base level was run under Multi Stage Level |
+| Open the map chest (OPEN after the 15 min timer) | study | [Map chest with timer](Pull-the-Pin-·-Map-chest-with-timer) | knowledge gap |  |
+| Run each outcome once under Hard levels (skull node): Restart icon opens 'You can do better!' (Restart / Continue); Continue closes it; Restart plays an interstitial (skip control opened the Play Store, launch returned) then reloads only the current stage, earlier stages stay ticked; no coin cost, Back arrow returns to the map at once, no confirmation, no cost; reopening via Play keeps the multi-stage progress (stage 4 of 4), The previous session left L10 at stage 4; after the app was closed and relaunched this session, L10 opened at stage 4 with stages 1-3 ticked, Balls fell out | experiment | [Hard levels (skull node)](Pull-the-Pin-·-Hard-levels-skull-node) | knowledge gap |  |
+| Run each outcome once under Bonus levels (character node): Win screen, Restart, Quit, Exit the app | experiment | [Bonus levels (character node)](Pull-the-Pin-·-Bonus-levels-character-node) | knowledge gap |  |
+| Unlock New Mode (key gate at level 17): 3 keys: the 3-key gate at the level 17 key node, 'Unlock New Mode' | unlock | New Mode (key gate at level 17) | knowledge gap | the lock seen on screen (feature --locked) |
+| Study Pull Fest: leaderboard, league cups and their rewards, the period end; record what a tier-up gives (never compete or chat) | study | [Pull Fest Ranking (Bronze League)](Pull-the-Pin-·-Pull-Fest-Ranking-Bronze-League) | knowledge gap |  |
+| Study puzzle pieces: the map puzzle nodes, the album in Collections, what completing a 3x3 picture gives | study | [Puzzle piece collection](Pull-the-Pin-·-Puzzle-piece-collection) | knowledge gap |  |
+| Study keys: collect the key nodes (L9 done, next ones), watch the 3 slots fill, record what 3 keys open | study | [Keys on the map (key nodes, 3-key gate at L11-12)](Pull-the-Pin-·-Keys-on-the-map-key-nodes,-3-key-gate-at-L11-12) | knowledge gap |  |
+| Study Jump to Level: tap it once, record the offer screen (video) and where it sends; decline without watching | study | [Jump to Level (video)](Pull-the-Pin-·-Jump-to-Level-video) | knowledge gap |  |
+| Play a bonus level (character node) and record how it differs from a normal level | experiment | [Bonus levels (character node)](Pull-the-Pin-·-Bonus-levels-character-node) | knowledge gap |  |
+| Study Map tutorial tooltips: open it, walk its screens and tabs, verify its cases | study | [Map tutorial tooltips](Pull-the-Pin-·-Map-tutorial-tooltips) | external |  |
+| Study Multi Stage Level: open it, walk its screens and tabs, verify its cases | study | [Multi Stage Level](Pull-the-Pin-·-Multi-Stage-Level) | external |  |
+| Unlock Sketchman IQ Test: level 16 | unlock | [Sketchman IQ Test](Pull-the-Pin-·-Sketchman-IQ-Test) | knowledge gap | the lock seen on screen (feature --locked) |
+| Unlock Challenge: level 21 | unlock | [Challenge](Pull-the-Pin-·-Challenge) | knowledge gap | the lock seen on screen (feature --locked) |
+| Unlock Merge Balls: level 22 | unlock | [Merge Balls](Pull-the-Pin-·-Merge-Balls) | knowledge gap | the lock seen on screen (feature --locked) |
+| Unlock Protect The Balloon: level 30 | unlock | [Protect The Balloon](Pull-the-Pin-·-Protect-The-Balloon) | knowledge gap | the lock seen on screen (feature --locked) |
+| Unlock Dark Levels: level 50 | unlock | [Dark Levels](Pull-the-Pin-·-Dark-Levels) | knowledge gap | the lock seen on screen (feature --locked) |
+| Unlock Bonus levels (character node): reach the node after level 16 | unlock | [Bonus levels (character node)](Pull-the-Pin-·-Bonus-levels-character-node) | knowledge gap | the lock seen on screen (feature --locked) |
+| Check the multiplier reward is credited after the video and the plain Get N close path | experiment | [Win coin multiplier (video)](Pull-the-Pin-·-Win-coin-multiplier-video) | knowledge gap |  |
+| Find whether multi stage levels come every 5th level (L15, L20) | experiment | [Multi Stage Level](Pull-the-Pin-·-Multi-Stage-Level) | knowledge gap |  |
+| Find when a win is saved: exit the app on the post-win screens on purpose | experiment | [Pin-pull level](Pull-the-Pin-·-Pin-pull-level) | knowledge gap |  |
+| Walls say 'Unlock with daily tasks': find the daily tasks entry | experiment | [Collections](Pull-the-Pin-·-Collections) | knowledge gap |  |
+| Find why Weekly trophy chest appeared: present on the Collections trophies tab from the first Collections visit (L3+); the first trophy tier was already reached at L10, likely by level wins | experiment | [Weekly trophy chest](Pull-the-Pin-·-Weekly-trophy-chest) | knowledge gap |  |
+| Study the weekly trophy chest: find what earns a trophy tier (check the tab before and after a few level wins), tap the chest and 'Catch up on missed chests', record the reward | study | [Weekly trophy chest](Pull-the-Pin-·-Weekly-trophy-chest) | knowledge gap |  |
+| Look for a win streak: Trails say 'Unlock by consecutive wins'; find the streak counter (win screen, map, level HUD) and what breaks it | experiment | [Collections](Pull-the-Pin-·-Collections) | knowledge gap |  |
+| Look for special events: every skin category has an 'Unlock in special events' section; find whether any event entry shows on the map | experiment | [Collections](Pull-the-Pin-·-Collections) | knowledge gap |  |
+| Interstitial skipped after a win shortly after a rewarded ad: is there a cooldown? | experiment | [Interstitial video ad after a win](Pull-the-Pin-·-Interstitial-video-ad-after-a-win) | knowledge gap |  |
+| Run each outcome once under Level race: Win screen, Restart icon opens 'You can do better!' (Restart / Continue); Continue closes it; Restart plays an interstitial (skip control opened the Play Store, launch returned) then reloads only the current stage, earlier stages stay ticked; no coin cost, Back arrow returns to the map at once, no confirmation, no cost; reopening via Play keeps the multi-stage progress (stage 4 of 4), The previous session left L10 at stage 4; after the app was closed and relaunched this session, L10 opened at stage 4 with stages 1-3 ticked, Balls fell out | experiment | [Level race](Pull-the-Pin-·-Level-race) | knowledge gap |  |
+| Study Level race: open it, walk its screens and tabs, verify its cases | study | [Level race](Pull-the-Pin-·-Level-race) | external |  |
+| Lose a level by a grey ball and by a bomb in the cup; register each as a core-level outcome | experiment | [Pin-pull level](Pull-the-Pin-·-Pin-pull-level) | knowledge gap |  |
+| Find what Skip (video) on the 'Level failed' screen does: skips to the next level or not | experiment | [Pin-pull level](Pull-the-Pin-·-Pin-pull-level) | knowledge gap |  |
+| After declining the race: does it come back, and is there a map entry for it? | experiment | [Level race](Pull-the-Pin-·-Level-race) | knowledge gap |  |
+| Unlock Color Bucket Level: reach the 'Color Bucket Level' node (level 19) | unlock | Color Bucket Level | knowledge gap | the lock seen on screen (feature --locked) |
+| Golden pins: what they give in the league and the +5 golden pins video offer | experiment | [Golden pins (league score)](Pull-the-Pin-·-Golden-pins-league-score) | knowledge gap |  |
+| Check at session start whether the L13 win was kept: the owner took the phone on the post-win league board | check | [Pin-pull level](Pull-the-Pin-·-Pin-pull-level) | from the game | Shot 37 (step 17) shows the league board after L13 (Pins 49, rank 505); the win flow did not finish. Map at 14 = kept, map at 13 = reverted; record it as a case of exp-win-saved-when |
+| Find which levels carry a golden star-wand pin: only skull (hard) levels or others too | experiment | [Golden pins (league score)](Pull-the-Pin-·-Golden-pins-league-score) | knowledge gap |  |
+| Gumball: coin spin once the balance is 375 or more; does the price rise again? Is there a cap or cooldown on Spin with video? | experiment | [Gumball machine](Pull-the-Pin-·-Gumball-machine) | knowledge gap |  |
+| Study golden pins: record every source (golden pin in a level, the +5 video), any sink, and whether they reset with the league week | study | [Golden pins (league score)](Pull-the-Pin-·-Golden-pins-league-score) | knowledge gap |  |
+| Find how a flame-skull level (L14) differs from a plain skull level (L12) | experiment | [Hard levels (skull node)](Pull-the-Pin-·-Hard-levels-skull-node) | knowledge gap |  |
+
+## Waiting
+
+| Task | Not before | Kind | Feature |
+|---|---|---|---|
+| Skip a day of Daily Rewards and check if the calendar resets | 2026-10-05 21:48:44 | check | [Daily Rewards](Pull-the-Pin-·-Daily-Rewards) |
+| Pull Fest league: record the end-of-period rewards and reset when Time Left (6d 1h on 2026-10-04 01:00) runs out | 2026-10-10 02:00:00 | check | [Pull Fest Ranking (Bronze League)](Pull-the-Pin-·-Pull-Fest-Ranking-Bronze-League) |
+
+## Needs a human
+
+The agent cannot do these tasks until it is given a suitable phone.
+
+| Task | What to provide | Feature |
+|---|---|---|
+| Recheck the features on version 241.5.2 | update the game on the phone in Google Play to recheck on the new version: installed 241.5.1, Google Play 241.5.2 |  |
+| Study the intro comic and tutorial: frame each panel and hand step, test skip and replay | a phone with a fresh install: uninstall the game and install it again (or clear its data), then connect the phone | Intro comic and tutorial hand |
+
+## Done
+
+| Task | Closed | By | Note |
+|---|---|---|---|
+| Study Hard levels (skull node): open it, walk its screens and tabs, verify its cases | 2026-10-04 01:11:23 | 20261004-005453-chrono-2FYKPJ#9 | Entry, screen, announce, win, differs and frequency closed from L12 (shots 17, 23, 25). The only open items, chk-loss and chk-retry, need a deliberate loss on a skull level; that run is the balls-out cell of outcomes-hard-levels, which stays open |
+| Study Interstitial video ad after a win: open it, walk its screens and tabs, verify its cases | 2026-10-04 01:06:59 | 20261004-005453-chrono-2FYKPJ#12 | Marked entry (Tap to continue -> ad-loading logo), screen (video), end card with only the skip icon (opened the Play Store, launch returned to the map with the win kept), a second network's variant with 'Google Play >>' and a playable end card closed by the faint X (683,70). Interstitials after both L11 and L12 wins ~3 min apart (no cooldown between wins) |
+| Lose a pin-pull level on purpose and record each loss kind as an outcome of core-level | 2026-10-04 00:55:31 | 20261004-004411-chrono-2FYKPJ#23 | L11 lost twice (not on purpose): fail screen 'Pretty Close! Level failed!', tip 'Balls fell out of the level'; outcome balls-out registered; retry offers Skip (video) / Retry. Other loss kinds (grey or bomb in the cup) left to exp-loss-other-kinds |
+| Win L10 stage 4 and reach L12: if the pin-pull solver sees no rings on the Space theme, equip the default theme in Collections > Skins > Themes and retry | 2026-10-04 00:55:30 | 20261004-004411-chrono-2FYKPJ#16 | L10 stage 4 won by the solver on the default theme (25 s); map shows L11. Reaching L12 is left to the pin-pull handoff (L11 lost twice) |
+| Study Gumball machine: open it, walk its screens and tabs, verify its cases | 2026-10-04 00:46:50 | 20261004-004411-chrono-2FYKPJ#6 | entry (Collections box on map), screen, video spin result marked; video spin reward confirmed: skin Line; coin price 350->375 |
+| Gumball Spin with video: what the reward is after the rewarded ad | 2026-10-04 00:46:49 | 20261004-004411-chrono-2FYKPJ#6 | video spin gives one ball skin (Line), coin price then 375 |
+| See what a gumball video spin gives | 2026-10-04 00:46:49 | 20261004-004411-chrono-2FYKPJ#6 | 3rd try: ad ~30 s, Google 'Reward granted' sheet with X; X -> spin -> skin Line (NEW). Earlier failures were the ad end cards, not the feature |
+| Find why Gumball machine appeared: present on the Collections gumball tab from the first Collections visit (L3+) | 2026-10-04 00:44:30 | planner | the trigger is recorded as a fact: with Collections on the first visit after L3: the gumball tab opens first with a free Spin! badge [20261003-203702-chrono-2FYKPJ#53] |
+| Spin the gumball machine once (video spin) and record the reward (cancelled) | 2026-10-04 00:16:19 | 20261004-001002-chrono-2FYKPJ#2 | duplicate of exp-gumball-video-spin (same video spin, reward still unseen; that goal sits on the gumball feature with the ad timing in its plan) |
+| Run restart, quit and exit-app once on a level | 2026-10-03 22:24:05 | 20261003-214021-chrono-2FYKPJ#29 | restart (cancel and confirm), quit and exit-app all run on L10 stage 4 |
+| Study Daily Rewards: open it, walk its screens and tabs, verify its cases | 2026-10-03 21:48:45 | 20261003-214021-chrono-2FYKPJ#30 | entry checked: popup-only, no map button; same-day relaunch shows nothing; next day in daily-rewards-d2-d1, missed day in daily-rewards-missed |
+| Study Pin-pull level: open it, walk its screens and tabs, verify its cases | 2026-10-03 21:48:07 | 20261003-214021-chrono-2FYKPJ#29 | HUD, restart (cancel and confirm, interstitial), quit, exit-app verified; loss and retry left to exp-loss |
+| Study Collections: trophies chest, puzzle albums, every skin category (Themes, Trails, Walls, Pins) | 2026-10-03 21:45:19 | 20261003-214021-chrono-2FYKPJ#20 | 4 tabs and all 5 skin categories marked; space theme equipped |
+| Study Bronze League leaderboard: open it, walk its screens and tabs, verify its cases (cancelled) | 2026-10-03 21:26:40 | review-20261003 | Duplicate: Bronze League is the pull-fest league (pull-fest is named 'Pull Fest Ranking (Bronze League)'; same timer and pins score) [20261003-211035-chrono-2FYKPJ#15]; study it under study-pull-fest |
+| Study the win coin multiplier: on which win screens it appears, how the moving x2-x5 bar picks the factor, and the close path | 2026-10-03 21:23:50 | 20261003-211035-chrono-2FYKPJ#23 | Seen on the L10 multi stage win after puzzle piece and league screens: base +19, bar x2-x5 sweeps, factor locks on tap (x5=95). Credit after the video not verified: the ad end card hung and the restart reverted the win; exp-multiplier-credit added |
+| Study Bonus levels (character node): open it, walk its screens and tabs, verify its cases | 2026-10-03 21:12:23 | 20261003-211035-chrono-2FYKPJ#4 | Not studiable at L10: node after L16 is inert when tapped; lock recorded at 16 so the planner sets the unlock goal; study it after L16 is won |
+| Study the jar icon on the map: open it, record what it holds, how it fills and what it gives | 2026-10-03 21:12:08 | 20261003-211035-chrono-2FYKPJ#3 | Jar icon = 'All You Can Play!' modes menu; 5 locked modes registered (L16,21,22,30,50); no filling or reward; tap on locked card does nothing; badge clears on first open |
+| Find whether interstitial or rewarded ads come after level wins | 2026-10-03 21:07:51 | 20261003-203702-chrono-2FYKPJ#42 | Interstitial video after every win from L6 on (L6, L7, L8, L9), on Tap to continue; feature interstitial |
+| First look at Gift unlock progress bar: open it once, record what it is and decide whether it needs a full study | 2026-10-03 21:07:51 | 20261003-203702-chrono-2FYKPJ#46 | Gift bar filled at L9: gift box opened = cup skin Space, Get Another One (video); a skin-reward bar, study via study-collections |
+| Look for a shop, skins or daily rewards (genre checklist) while playing to level 10 | 2026-10-03 21:07:50 | 20261003-203702-chrono-2FYKPJ#60 | By level 10: Daily Rewards (map, 2nd Play after L3), Collections with skins (Themes, Trails, Walls, Pins, Balls) and gumball machine from the map box button; no IAP shop besides No Ads |
+| What coins are spent on (no shop seen at level 3) | 2026-10-03 21:03:29 | 20261003-203702-chrono-2FYKPJ#62 | Coins are spent in Collections (map box button): gumball spin 350, ball skins 1000/3000/10000 |
+| Study Coins: open it, walk its screens and tabs, verify its cases | 2026-10-03 21:03:05 | 20261003-203702-chrono-2FYKPJ#61 | Coins: sources win 17-24/level, video x2-x5 multiplier, daily rewards 25..500; entry map box button -> Collections (balance header); sinks gumball 350 (first spin free), ball skins 1000/3000/10000; not enough = greyed/no reaction; no coin shop/IAP packs seen |
+| Find why Keys on the map (key nodes, 3-key gate at L11-12) appeared: key node on L9 (earlier L6); 3 key slots above L11/L12 | 2026-10-03 20:59:30 | planner | the trigger is recorded as a fact: key node on level 9: winning L9 filled 1 of the 3 key slots above L17 ('Unlock New Mode') [20261003-203702-chrono-2FYKPJ#52] |
+| Study the banner ad: where it shows, whether it closes, what a tap opens | 2026-10-03 20:57:33 | 20261003-203702-chrono-2FYKPJ#49 | where: bottom strip on levels, win, league, map, daily rewards; no close (only AdChoices i); tap -> Play Store overlay sheet, launch returns intact |
+| Continue FTUE from level 3: record when each feature unlocks (gift at ~L9) | 2026-10-03 20:56:18 | 20261003-203702-chrono-2FYKPJ#46 | Fresh install L3-L9: map first shown after the L3 win (map tutorial tooltips, Daily Rewards on the 2nd Play), Multi Stage L5, coin multiplier on the L5 win screen, Pull Fest (Bronze League) after L5, puzzle piece after L6, interstitials after every win from L6, gift bar full at L9 = cup skin Space. Chest timer and Jump to Level on the map from L3. |
+| Unlock Gift unlock progress bar: about level 9, not shown: +11-12% per win | 2026-10-03 20:56:17 | planner | seen open at level 9 |
+| Map the game: play until the main menu and every entry point is visible; list each entry point as open (a study goal), locked with its unlock condition (an unlock goal) or unclear (an experiment) | 2026-10-03 19:33:11 | 20261003-193015-chrono-2FYKPJ#7 | Fresh install: intro comic, no main menu, the level screen is the hub (gear, restart, ADS, level path). Win screen: coins + gift bar ~11%/win, gift locked ~L9. Banner ads from L1. |

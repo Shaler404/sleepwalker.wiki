@@ -1,0 +1,9 @@
+*A mirror of [`wiki/com.maroieqrwlk.unpin/agent/metrics.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.maroieqrwlk.unpin/agent/metrics.md) in the repository. Edit it there through a pull request: changes made here are overwritten.*
+
+# Analysis speed
+
+One line per dream from `sw.py stats` over the sessions of that dream (the wiki was restarted on 2026-10-02, so earlier lines are in the git history up to commit 3bcea7c). Level times come from this machine's journal.
+
+| Date | Machine | Sessions | Steps per closed case | Steps without a screen change / with a small one | Skills ok/fail | Level time per mechanic | Moves outside a level | Repeated steps | Refused commands | Wasted handoffs | Models |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-10-04 | chrono | 8 | 3.0 | 2% / 15% | 0/0 | pin-pull typical 1.2 min (best 0.3), 14 won / 2 lost / 5 quit, mastered | 0 | 0 | 8 (1.3 min) | 0 (0 min) | opus:low (play) 7, opus (study) 1 |
