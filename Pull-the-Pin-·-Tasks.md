@@ -1,18 +1,18 @@
-*Live: generated from the newest sessions on chrono at 2026-10-05 00:12. The reviewed copy in the repository ([`wiki/com.maroieqrwlk.unpin/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.maroieqrwlk.unpin/tasks.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-05 01:41. The reviewed copy in the repository ([`wiki/com.maroieqrwlk.unpin/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.maroieqrwlk.unpin/tasks.md)) comes with the nightly dream.*
 
 # Tasks: Pull the Pin
 
-Status: **▶️ active** — ready now: 44; update the game on the phone in Google Play to recheck on the new version: installed 241.5.1, Google Play 241.5.2
+Status: **▶️ active** — ready now: 42
 
 Mode: **goals** — work through the session goals in order; play levels only as far as an unlock or experiment goal needs; register anything new you notice as a feature or a goal, do not pursue it now
 
 Progress reached: **level 13** · last new feature found at: **level 12**
 
-Goals: study 15, unlock 8, experiment 20 · maps: level 3 — 6 new
+Goals: study 15, unlock 8, experiment 19 · maps: level 3 — 6 new
 
 Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Pull-the-Pin-·-How-to-play)): **pin-pull** — mastered, solver, levels won 15, typical 1.1 min
 
-Google Play version: **241.5.2** (checked 2026-10-03 19:29:29) · analyzed version: **241.5.1** · FTUE from a fresh install: **2026-10-03**
+Google Play version: **241.5.2** (checked 2026-10-05 00:13:01) · analyzed version: **241.5.2** · FTUE from a fresh install: **2026-10-03**
 
 Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.maroieqrwlk.unpin/research.yaml) by `sw.py render`; do not edit by hand. Feature map: [features.md](Pull-the-Pin-·-Features).
 
@@ -20,11 +20,11 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 
 | Task | Kind | Feature | Source | Note |
 |---|---|---|---|---|
+| Recheck the features on version 241.5.2 | recheck |  | external | a newer version is on Google Play: update the game on the phone, then recheck the documented features and look for new ones |
 | Study Settings: open it, walk its screens and tabs, verify its cases | study | [Settings](Pull-the-Pin-·-Settings) | external |  |
 | Study Remove Ads: open it, walk its screens and tabs, verify its cases | study | [Remove Ads](Pull-the-Pin-·-Remove-Ads) | external |  |
 | Study Level path header: open it, walk its screens and tabs, verify its cases | study | [Level path header](Pull-the-Pin-·-Level-path-header) | external |  |
 | Study the notification prompt: whether it comes back after Don't allow | study | Notification permission prompt | knowledge gap |  |
-| Claim Daily Rewards day 2 (+50) — day 1 of 1 | daily | [Daily Rewards](Pull-the-Pin-·-Daily-Rewards) | from the game |  |
 | Run each outcome once under Multi Stage Level: Balls fell out | experiment | [Multi Stage Level](Pull-the-Pin-·-Multi-Stage-Level) | knowledge gap | every known outcome of the base level was run under Multi Stage Level |
 | Open the map chest (OPEN after the 15 min timer) | study | [Map chest with timer](Pull-the-Pin-·-Map-chest-with-timer) | knowledge gap |  |
 | Run each outcome once under Hard levels (skull node): Restart icon opens 'You can do better!' (Restart / Continue); Continue closes it; Restart plays an interstitial (skip control opened the Play Store, launch returned) then reloads only the current stage, earlier stages stay ticked; no coin cost, Back arrow returns to the map at once, no confirmation, no cost; reopening via Play keeps the multi-stage progress (stage 4 of 4), The previous session left L10 at stage 4; after the app was closed and relaunched this session, L10 opened at stage 4 with stages 1-3 ticked, Balls fell out | experiment | [Hard levels (skull node)](Pull-the-Pin-·-Hard-levels-skull-node) | knowledge gap |  |
@@ -45,7 +45,6 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Unlock Bonus levels (character node): reach the node after level 16 | unlock | [Bonus levels (character node)](Pull-the-Pin-·-Bonus-levels-character-node) | knowledge gap | the lock seen on screen (feature --locked) |
 | Check the multiplier reward is credited after the video and the plain Get N close path | experiment | [Win coin multiplier (video)](Pull-the-Pin-·-Win-coin-multiplier-video) | knowledge gap |  |
 | Find whether multi stage levels come every 5th level (L15, L20) | experiment | [Multi Stage Level](Pull-the-Pin-·-Multi-Stage-Level) | knowledge gap |  |
-| Find when a win is saved: exit the app on the post-win screens on purpose | experiment | [Pin-pull level](Pull-the-Pin-·-Pin-pull-level) | knowledge gap |  |
 | Walls say 'Unlock with daily tasks': find the daily tasks entry | experiment | [Collections](Pull-the-Pin-·-Collections) | knowledge gap |  |
 | Find why Weekly trophy chest appeared: present on the Collections trophies tab from the first Collections visit (L3+); the first trophy tier was already reached at L10, likely by level wins | experiment | [Weekly trophy chest](Pull-the-Pin-·-Weekly-trophy-chest) | knowledge gap |  |
 | Study the weekly trophy chest: find what earns a trophy tier (check the tab before and after a few level wins), tap the chest and 'Catch up on missed chests', record the reward | study | [Weekly trophy chest](Pull-the-Pin-·-Weekly-trophy-chest) | knowledge gap |  |
@@ -59,7 +58,6 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | After declining the race: does it come back, and is there a map entry for it? | experiment | [Level race](Pull-the-Pin-·-Level-race) | knowledge gap |  |
 | Unlock Color Bucket Level: reach the 'Color Bucket Level' node (level 19) | unlock | Color Bucket Level | knowledge gap | the lock seen on screen (feature --locked) |
 | Golden pins: what they give in the league and the +5 golden pins video offer | experiment | [Golden pins (league score)](Pull-the-Pin-·-Golden-pins-league-score) | knowledge gap |  |
-| Check at session start whether the L13 win was kept: the owner took the phone on the post-win league board | check | [Pin-pull level](Pull-the-Pin-·-Pin-pull-level) | from the game | Shot 37 (step 17) shows the league board after L13 (Pins 49, rank 505); the win flow did not finish. Map at 14 = kept, map at 13 = reverted; record it as a case of exp-win-saved-when |
 | Find which levels carry a golden star-wand pin: only skull (hard) levels or others too | experiment | [Golden pins (league score)](Pull-the-Pin-·-Golden-pins-league-score) | knowledge gap |  |
 | Gumball: coin spin once the balance is 375 or more; does the price rise again? Is there a cap or cooldown on Spin with video? | experiment | [Gumball machine](Pull-the-Pin-·-Gumball-machine) | knowledge gap |  |
 | Study golden pins: record every source (golden pin in a level, the +5 video), any sink, and whether they reset with the league week | study | [Golden pins (league score)](Pull-the-Pin-·-Golden-pins-league-score) | knowledge gap |  |
@@ -78,13 +76,16 @@ The agent cannot do these tasks until it is given a suitable phone.
 
 | Task | What to provide | Feature |
 |---|---|---|
-| Recheck the features on version 241.5.2 | update the game on the phone in Google Play to recheck on the new version: installed 241.5.1, Google Play 241.5.2 |  |
 | Study the intro comic and tutorial: frame each panel and hand step, test skip and replay | a phone with a fresh install: uninstall the game and install it again (or clear its data), then connect the phone | Intro comic and tutorial hand |
 
 ## Done
 
 | Task | Closed | By | Note |
 |---|---|---|---|
+| update-241-5-2 | 2026-10-05 01:41:04 | 20261005-014031-chrono-2FYKPJ#0 | x |
+| Find when a win is saved: exit the app on the post-win screens on purpose | 2026-10-05 01:40:54 | 20261005-013818-chrono-2FYKPJ#1 | Two wins cut before the post-win flow ended were not saved: L10 (force-stop on the multiplier ad end card, 20261003-211035-chrono-2FYKPJ#23) and L13 (app left on the league board, map back at 13 next day); league pins kept in both. Not a deliberate force-stop, but both cuts land on the plan's screens |
+| Check at session start whether the L13 win was kept: the owner took the phone on the post-win league board | 2026-10-05 01:39:08 | 20261005-013818-chrono-2FYKPJ#1 | Map at 13 = reverted. Win flow cut at league board -> level not saved, but league pins (49) were kept. Case for exp-win-saved-when |
+| Claim Daily Rewards day 2 (+50) — day 1 of 1 | 2026-10-05 01:39:07 | 20261005-013818-chrono-2FYKPJ#1 | Day 2 +50 claimed from launch popup, coins 344 |
 | Study Hard levels (skull node): open it, walk its screens and tabs, verify its cases | 2026-10-04 01:11:23 | 20261004-005453-chrono-2FYKPJ#9 | Entry, screen, announce, win, differs and frequency closed from L12 (shots 17, 23, 25). The only open items, chk-loss and chk-retry, need a deliberate loss on a skull level; that run is the balls-out cell of outcomes-hard-levels, which stays open |
 | Study Interstitial video ad after a win: open it, walk its screens and tabs, verify its cases | 2026-10-04 01:06:59 | 20261004-005453-chrono-2FYKPJ#12 | Marked entry (Tap to continue -> ad-loading logo), screen (video), end card with only the skip icon (opened the Play Store, launch returned to the map with the win kept), a second network's variant with 'Google Play >>' and a playable end card closed by the faint X (683,70). Interstitials after both L11 and L12 wins ~3 min apart (no cooldown between wins) |
 | Lose a pin-pull level on purpose and record each loss kind as an outcome of core-level | 2026-10-04 00:55:31 | 20261004-004411-chrono-2FYKPJ#23 | L11 lost twice (not on purpose): fail screen 'Pretty Close! Level failed!', tip 'Balls fell out of the level'; outcome balls-out registered; retry offers Skip (video) / Retry. Other loss kinds (grey or bomb in the cup) left to exp-loss-other-kinds |
