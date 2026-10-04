@@ -1,18 +1,18 @@
-*Live: generated from the newest sessions on chrono at 2026-10-05 00:12. The reviewed copy in the repository ([`wiki/com.vitastudio.mahjong/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.vitastudio.mahjong/tasks.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-05 00:32. The reviewed copy in the repository ([`wiki/com.vitastudio.mahjong/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.vitastudio.mahjong/tasks.md)) comes with the nightly dream.*
 
 # Tasks: Vita Mahjong
 
-Status: **▶️ active** — ready now: 29
+Status: **▶️ active** — ready now: 33
 
 Mode: **goals** — work through the session goals in order; play levels only as far as an unlock or experiment goal needs; register anything new you notice as a feature or a goal, do not pursue it now
 
-Progress reached: **level 19 (restored from the cloud save on a fresh install)** · last new feature found at: **level 19 (restored by Sync Data)**
+Progress reached: **level 19 (restored from the cloud save on a fresh install)** · last new feature found at: **level 19 (restored from the cloud save on a fresh install)**
 
-Goals: study 13, unlock 2, experiment 14 · maps: level 19 (restored by Sync Data) — 11 new
+Goals: study 13, unlock 3, experiment 17 · maps: level 19 (restored by Sync Data) — 11 new
 
 Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Vita-Mahjong-·-How-to-play)): **core-match** — broken, solver, levels won 0
 
-Google Play version: **3.40.1** (checked 2026-10-03 19:29:54) · analyzed version: **3.40.1** · FTUE from a fresh install: **never**
+Google Play version: **3.40.1** (checked 2026-10-05 00:13:01) · analyzed version: **3.40.1** · FTUE from a fresh install: **never**
 
 Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.vitastudio.mahjong/research.yaml) by `sw.py render`; do not edit by hand. Feature map: [features.md](Vita-Mahjong-·-Features).
 
@@ -25,7 +25,7 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Find why Leagues appeared: not seen on the home screen at level 19; the Achievements screen lists League Reached and 1st-place finishes, so leagues open later, probably at a level threshold | experiment | [Leagues](Vita-Mahjong-·-Leagues) | knowledge gap |  |
 | Unlock Name colors: 8 achievement points for color 2 | unlock | [Name colors](Vita-Mahjong-·-Name-colors) | knowledge gap | the lock seen on screen (feature --locked) |
 | Unlock Leagues: not shown; guess about level 30 | unlock | [Leagues](Vita-Mahjong-·-Leagues) | knowledge gap | the lock seen on screen (feature --locked) |
-| Run each outcome once under Hard level: Back arrow in the level goes straight to the home screen, no confirmation, no cost seen (board kept, per earlier sessions), Win, Restart, Exit the app | experiment | [Hard level](Vita-Mahjong-·-Hard-level) | knowledge gap |  |
+| Run each outcome once under Hard level: Back arrow in the level goes straight to the home screen, no confirmation, no cost seen (board kept, per earlier sessions), Win, Restart in the Out of space window, Force-stop after one pair cleared (IQ 40.4), Out of space | experiment | [Hard level](Vita-Mahjong-·-Hard-level) | knowledge gap |  |
 | Which home buttons appear as levels go up (shop, daily, events)? | experiment | [Home screen](Vita-Mahjong-·-Home-screen) | knowledge gap |  |
 | Study Loading screen: open it, walk its screens and tabs, verify its cases | study | [Loading screen](Vita-Mahjong-·-Loading-screen) | external |  |
 | Study Home screen: open it, walk its screens and tabs, verify its cases | study | [Home screen](Vita-Mahjong-·-Home-screen) | external |  |
@@ -35,20 +35,24 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Study Settings: open it, walk its screens and tabs, verify its cases | study | [Settings](Vita-Mahjong-·-Settings) | external |  |
 | Study Tray mahjong level: open it, walk its screens and tabs, verify its cases | study | [Tray mahjong level](Vita-Mahjong-·-Tray-mahjong-level) | external |  |
 | Study IQ score: open it, walk its screens and tabs, verify its cases | study | [IQ score](Vita-Mahjong-·-IQ-score) | external |  |
-| Study Face-down tiles: open it, walk its screens and tabs, verify its cases | study | [Face-down tiles](Vita-Mahjong-·-Face-down-tiles) | external |  |
 | Study In-level Options: open it, walk its screens and tabs, verify its cases | study | [In-level Options](Vita-Mahjong-·-In-level-Options) | external |  |
 | Study No Ads purchase: open it, walk its screens and tabs, verify its cases | study | [No Ads purchase](Vita-Mahjong-·-No-Ads-purchase) | external |  |
 | Study How to Play: open it, walk its screens and tabs, verify its cases | study | [How to Play](Vita-Mahjong-·-How-to-Play) | external |  |
 | Study Hard level: open it, walk its screens and tabs, verify its cases | study | [Hard level](Vita-Mahjong-·-Hard-level) | external |  |
 | Tile set vs board: find whether the chosen tile set or the level decides the board's faces and face-down color | experiment | [Theme (tiles and background)](Vita-Mahjong-·-Theme-tiles-and-background) | knowledge gap |  |
-| Reach a level loss on purpose and record the lose screen (tray full), its continue offer and retry cost | experiment | [Tray mahjong level](Vita-Mahjong-·-Tray-mahjong-level) | knowledge gap |  |
 | Look for the booster refill: what Shuffle, Hint or Undo offer when a count is 0 (rewarded ad, coins, shop) | experiment | [Boosters: Shuffle, Hint, Undo](Vita-Mahjong-·-Boosters-Shuffle,-Hint,-Undo) | knowledge gap |  |
 | Look for daily rewards or a daily challenge: open the game on a new day and check the home and launch popups | experiment | [Home screen](Vita-Mahjong-·-Home-screen) | knowledge gap |  |
-| Find whether every relaunch starts the game at Level 1 with the age and saved-game prompts, and whether Sync always restores the current level | experiment | [Saved game sync](Vita-Mahjong-·-Saved-game-sync) | knowledge gap |  |
 | Find what an age bracket changes: pick 55+ on the age popup when it shows on a relaunch and compare the home and the next level to the X-closed runs | experiment | [Age selection](Vita-Mahjong-·-Age-selection) | knowledge gap |  |
 | Find whether Shuffle turns face-down tiles face up (count the backs before and after one Shuffle) | experiment | [Boosters: Shuffle, Hint, Undo](Vita-Mahjong-·-Boosters-Shuffle,-Hint,-Undo) | knowledge gap |  |
 | Find what set the board's tiles on L19: purple backs in 195050, cream faces with red backs in 231804, no theme change in between | experiment | [Theme (tiles and background)](Vita-Mahjong-·-Theme-tiles-and-background) | knowledge gap |  |
-| Does a relaunch or restore regenerate the L19 board (layout and back art changed between 231301 shot 22 and 231804 shot 8)? | experiment | [Tray mahjong level](Vita-Mahjong-·-Tray-mahjong-level) | knowledge gap |  |
+| Find why Hard level appeared: level 10 was marked Hard in earlier sessions on 3.39.1; not reseen on 3.40.1 | experiment | [Hard level](Vita-Mahjong-·-Hard-level) | knowledge gap |  |
+| Reach and study a Hard level (L10 was Hard on 3.39.1; reach L20+ on 3.40.1) | unlock | [Hard level](Vita-Mahjong-·-Hard-level) | knowledge gap |  |
+| Win a level: win screen, rewards (needs solver for core-match) | experiment | [Tray mahjong level](Vita-Mahjong-·-Tray-mahjong-level) | knowledge gap |  |
+| Find why IQ bonus tiles appeared: tiles with a blue IQ+N banner (IQ+6, IQ+9 on L19, frames 6, 19); seen from level 8 in 20260930-225122 (IQ+10), first level not seen | experiment | IQ bonus tiles | knowledge gap |  |
+| Study the home leaf counter: tap it, mark what opens, and record what leaves are for | study | Leaf counter (home) | knowledge gap |  |
+| Study IQ bonus tiles: match an IQ+N tile pair and record how much the IQ score grows | experiment | IQ bonus tiles | knowledge gap |  |
+| Find what Revive in the Out of space window costs (badge 5: a rewarded video or free revives) | experiment | [Tray mahjong level](Vita-Mahjong-·-Tray-mahjong-level) | knowledge gap |  |
+| Find what earns leaves: compare the home leaf counter (x0) before and after a won level | experiment | Leaf counter (home) | knowledge gap |  |
 
 ## Waiting
 
@@ -67,6 +71,10 @@ The agent cannot do these tasks until it is given a suitable phone.
 
 | Task | Closed | By | Note |
 |---|---|---|---|
+| Find whether every relaunch starts the game at Level 1 with the age and saved-game prompts, and whether Sync always restores the current level | 2026-10-05 00:31:23 | 20261005-002327-chrono-2FYKPJ#10 | Both launches of 002327 (frames 3 and 15) opened on Level 1 with the saved-game popup and Sync Data returned Level 19; the age popup did NOT show on either launch (it did in earlier sessions) |
+| Reach a level loss on purpose and record the lose screen (tray full), its continue offer and retry cost | 2026-10-05 00:31:22 | 20261005-002327-chrono-2FYKPJ#13 | Out of space at 4 distinct tiles in the tray (frames 8-10): Revive (badge 5), -4 to revive (4 Undo), Restart free; chk-loss, chk-retry closed, out-of-space is an outcome |
+| Does a relaunch or restore regenerate the L19 board (layout and back art changed between 231301 shot 22 and 231804 shot 8)? | 2026-10-05 00:31:22 | 20261005-002327-chrono-2FYKPJ#13 | Restart from Out of space (frame 12) and force-stop + Sync (frame 19) both open a new L19 layout with a different tile/back set; board progress not kept |
+| Study Face-down tiles: open it, walk its screens and tabs, verify its cases | 2026-10-05 00:28:31 | 20261005-002327-chrono-2FYKPJ#13 | 6/7 cases; entry, rules, interactions, loss verified on L19 green set |
 | Study Terms consent: open it, walk its screens and tabs, verify its cases | 2026-10-03 23:20:26 | 20261003-231804-chrono-2FYKPJ#8 | Consent not shown this launch (only on first launch); cannot reverify now, needs a fresh install |
 | Study Saved game sync: open it, walk its screens and tabs, verify its cases | 2026-10-03 23:20:26 | 20261003-231804-chrono-2FYKPJ#8 | Prompt reappeared on a reset install; Start Over shows confirm, No kept level 19 (restored) |
 | Study Boosters: Shuffle, Hint, Undo: open it, walk its screens and tabs, verify its cases | 2026-10-03 23:20:25 | 20261003-231804-chrono-2FYKPJ#8 | Hint/Undo/Shuffle each used once, counts drop by 1; empty/refill left to booster-refill |
