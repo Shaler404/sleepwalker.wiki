@@ -1,18 +1,18 @@
-*Live: generated from the newest sessions on chrono at 2026-10-05 00:12. The reviewed copy in the repository ([`wiki/com.oakever.arrows/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.arrows/tasks.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-05 01:21. The reviewed copy in the repository ([`wiki/com.oakever.arrows/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.arrows/tasks.md)) comes with the nightly dream.*
 
 # Tasks: Amaze GO!
 
-Status: **▶️ active** — ready now: 19
+Status: **▶️ active** — ready now: 23
 
 Mode: **goals** — work through the session goals in order; play levels only as far as an unlock or experiment goal needs; register anything new you notice as a feature or a goal, do not pursue it now
 
-Progress reached: **level 5 hard** · last new feature found at: **level 3**
+Progress reached: **level 6** · last new feature found at: **level 3**
 
-Goals: study 3, unlock 4, experiment 12 · maps: ? — 8 new
+Goals: study 4, unlock 4, experiment 14 · maps: ? — 8 new
 
-Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Amaze-GO!-·-How-to-play)): **arrows-escape** — studying, manual, levels won 3, typical 1.8 min
+Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Amaze-GO!-·-How-to-play)): **arrows-escape** — studying, solver, levels won 4, typical 8.1 min
 
-Google Play version: **1.32.0** (checked 2026-10-03 19:29:54) · analyzed version: **1.33.0** · FTUE from a fresh install: **never**
+Google Play version: **1.32.0** (checked 2026-10-05 00:13:01) · analyzed version: **1.33.0** · FTUE from a fresh install: **never**
 
 Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.arrows/research.yaml) by `sw.py render`; do not edit by hand. Feature map: [features.md](Amaze-GO!-·-Features).
 
@@ -29,7 +29,6 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Study the core level: rules, HUD, win screen, every loss kind as an outcome, retry, restart, quit, exit-app (play levels 3-10) | study | [Level (arrows-escape board)](Amaze-GO!-·-Level-arrows-escape-board) | knowledge gap |  |
 | Study Settings: each option once (Sound, Vibration, Music, Feedback, Privacy, Terms links), set back after | study | [Settings](Amaze-GO!-·-Settings) | knowledge gap |  |
 | Look for economy and monetization: lives or energy, coins, boosters or hints, shop, no-ads, ads after levels | experiment |  | knowledge gap |  |
-| Guideline on: find what it draws on a board (nothing visible on idle level 3; try tapping a blocked/free arrow, larger levels) | experiment | [Guideline toggle](Amaze-GO!-·-Guideline-toggle) | knowledge gap |  |
 | Run each outcome once under Daily Streak: Out of lives, Restart from Out of Lives popup resets the board immediately, no confirmation, no life cost, Force-stop and relaunch mid-level | experiment | [Daily Streak](Amaze-GO!-·-Daily-Streak) | knowledge gap |  |
 | Theme picker: find whether the chosen theme stays after leaving the level and after an app restart | experiment | [Theme picker (palette icon in the level HUD)](Amaze-GO!-·-Theme-picker-palette-icon-in-the-level-HUD) | knowledge gap |  |
 | Find whether a free Continue after Out of Lives lowers the win result (stars, title, score, accuracy) against a clean win | experiment | [Level (arrows-escape board)](Amaze-GO!-·-Level-arrows-escape-board) | knowledge gap |  |
@@ -39,6 +38,11 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Find which level numbers are Hard up to level 20 (purple nodes on the level path) and whether the pattern is fixed | experiment | [Hard level (purple, larger zoomable board)](Amaze-GO!-·-Hard-level-purple,-larger-zoomable-board) | knowledge gap |  |
 | Hard levels: does a tap on a red (already blocked) arrow cost a drop or do nothing? | experiment | [Drops (mistake allowance in the level HUD)](Amaze-GO!-·-Drops-mistake-allowance-in-the-level-HUD) | knowledge gap | 20261003-233756-chrono-2FYKPJ#20 changed nothing |
 | Make Hard arrows levels fast: tap every visibly free arrow in each hint frame, one batched command per hint pair; measure on Hard L8 (L5 took 863 s) | experiment | [Hard level (purple, larger zoomable board)](Amaze-GO!-·-Hard-level-purple,-larger-zoomable-board) | knowledge gap |  |
+| Study Notification permission prompt: open it, walk its screens and tabs, verify its cases | study | Notification permission prompt | external |  |
+| Make the arrows-escape solver read normal boards (level 6 on): per-level grid pitch (about 61 px at 1080 on L6), arrow heads at the smaller pitch, mask the bottom-right guideline button; then play L6-L7 with solve --run | check | [Level (arrows-escape board)](Amaze-GO!-·-Level-arrows-escape-board) | from the game | L6 frame 20261005-010045-chrono-2FYKPJ shot 157: pitch 60.75 read right but 7 of 25 heads missed (long arrows at the top row and bottom), the grid button reads as arrow nodes |
+| Hard win cards give 2 stars and 'Great Start!' even with no drop lost? | experiment | [Hard level (purple, larger zoomable board)](Amaze-GO!-·-Hard-level-purple,-larger-zoomable-board) | knowledge gap |  |
+| Find whether Daily Streak resets every Monday (calendar week) or only on a missed day | experiment | [Daily Streak](Amaze-GO!-·-Daily-Streak) | knowledge gap |  |
+| Find whether the in-level grid button and the home Settings Guideline toggle are one setting, and whether it stays on across levels and restarts | experiment | [Guideline toggle](Amaze-GO!-·-Guideline-toggle) | knowledge gap |  |
 
 ## Waiting
 
@@ -59,6 +63,7 @@ The agent cannot do these tasks until it is given a suitable phone.
 
 | Task | Closed | By | Note |
 |---|---|---|---|
+| Guideline on: find what it draws on a board (nothing visible on idle level 3; try tapping a blocked/free arrow, larger levels) | 2026-10-05 01:20:42 | 20261005-010045-chrono-2FYKPJ#94 | The in-level grid button (bottom right, from level 6) turns the guideline on: a light tan line along every arrow's exit ray from its head to the screen edge; off again on the second tap (#95). Level 3 showed nothing because the in-level button and lines appear only from level 6 |
 | Run each outcome once under Hard level (purple, larger zoomable board): Win screen | 2026-10-04 00:33:35 | planner | every known outcome of the base level was run under Hard level (purple, larger zoomable board) |
 | Daily Streak day 2: win one level tomorrow and record the streak screen, the counter and any reward | 2026-10-04 00:33:24 | 20261004-001551-chrono-2FYKPJ#109 | Day 2 (Sun 4 Oct, first win of the day = Hard L5): streak screen before the win screen shows 2, SAT and SUN checked, text 'Well done! Your consistency is impressive.', Continue; no reward shown |
 | Does Hint run out (count or ad) after N uses? Used 8 on Hard L5 with no limit seen; check on Normal level and on win screen hints-used counter | 2026-10-04 00:33:24 | 20261004-001551-chrono-2FYKPJ#109 | About 55 hint uses on Hard L5 in one level: no counter, price, ad or popup ever; the bulb does not run out on Hard. Normal levels stay with exp-hint-on-normal |
