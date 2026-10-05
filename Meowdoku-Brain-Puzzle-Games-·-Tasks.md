@@ -1,16 +1,16 @@
-*Live: generated from the newest sessions on chrono at 2026-10-05 22:45. The reviewed copy in the repository ([`wiki/com.oakever.meowdoku/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.meowdoku/tasks.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-06 01:19. The reviewed copy in the repository ([`wiki/com.oakever.meowdoku/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.meowdoku/tasks.md)) comes with the nightly dream.*
 
 # Tasks: Meowdoku: Brain Puzzle Games
 
-Status: **▶️ active** — ready now: 16
+Status: **▶️ active** — ready now: 14
 
-Mode: **cases** — all features are found: study goals and checks only; do not advance
+Mode: **goals** — work through the session goals in order; play levels only as far as an unlock or experiment goal needs; register anything new you notice as a feature or a goal, do not pursue it now
 
-Progress reached: **L133 home visit** · last new feature found at: **level 129 home**
+Progress reached: **level 134** · last new feature found at: **level 134**
 
-Goals: study 2, unlock 1, experiment 15 · maps: level 127 home — 6 new · search for features closed: Home walked in full this session (avatar/profile, yarn/streak, gear/settings, podium/leaderboard, Level, Daily Challenge; none locked; 20261005-223641#7); every entry maps to a known feature; the one lock (cat-skins) has unlock-cat-skins; Profile, Settings and level screens show no shop, IAP, no-ads or offer entry across levels 127-133 and five sessions (the game monetizes by ads, all three ad kinds known); onboarding prompts are left to the ftue goal
+Goals: unlock 1, experiment 14 · maps: level 127 home — 6 new
 
-Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Meowdoku-Brain-Puzzle-Games-·-How-to-play)): **Cat placement on color regions (Queens-like)** — mastered, solver, levels won 7, typical 2.0 min
+Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Meowdoku-Brain-Puzzle-Games-·-How-to-play)): **Cat placement on color regions (Queens-like)** — mastered, solver, levels won 9, typical 1.5 min
 
 Google Play version: **1.18.0** (checked 2026-10-05 22:05:43) · analyzed version: **1.19.1** · FTUE from a fresh install: **never**
 
@@ -20,31 +20,30 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 
 | Task | Kind | Feature | Source | Note |
 |---|---|---|---|---|
-| Save your progress in Settings: what it offers (do not sign in) | experiment | [Settings](Meowdoku-Brain-Puzzle-Games-·-Settings) | knowledge gap |  |
-| Study Settings: open it, walk its screens and tabs, verify its cases | study | [Settings](Meowdoku-Brain-Puzzle-Games-·-Settings) | external |  |
 | Unlock Cat skins (7 locked): unknown: 7 locked silhouettes, tap shows no hint; Daily Challenge says a 3-fish clear unlocks a trial skin | unlock | [Cat skins (7 locked)](Meowdoku-Brain-Puzzle-Games-·-Cat-skins-7-locked) | knowledge gap | the lock seen on screen (feature --locked) |
 | Find how often the interstitial and banner show: play three levels in a row and mark which level starts show an interstitial and whether the banner is on every level | experiment | [Interstitial ad at level start](Meowdoku-Brain-Puzzle-Games-·-Interstitial-ad-at-level-start) | knowledge gap |  |
-| Study the Rate Us popup: what X and Rate Us do (Rate Us leads to the store: back at once, no rating) and after which win it comes back | study | [Rate Us popup](Meowdoku-Brain-Puzzle-Games-·-Rate-Us-popup) | knowledge gap |  |
 | Use the hint booster down to 0 and see what refills it: confirmed when the badge at 0 and its refill (video, timer, level win) are marked | experiment | [Hint booster (bulb)](Meowdoku-Brain-Puzzle-Games-·-Hint-booster-bulb) | knowledge gap |  |
 | Toggle Pattern Mode in the in-level settings once: confirmed when the board with Pattern Mode on is marked and the toggle is set back | experiment | [Main level (cat placement board)](Meowdoku-Brain-Puzzle-Games-·-Main-level-cat-placement-board) | knowledge gap |  |
 | What decides the score a placed cat gives (+576 on L128, +672 on L130)? | experiment | [Main level (cat placement board)](Meowdoku-Brain-Puzzle-Games-·-Main-level-cat-placement-board) | knowledge gap |  |
 | Daily Streak interrupted: try Restore (video) once and record the day-7 gift | experiment | [Daily Streak](Meowdoku-Brain-Puzzle-Games-·-Daily-Streak) | knowledge gap |  |
 | Find what the Daily Streak break popup counts: confirmed when the number in 'N days interrupted' is matched to the current streak, the best streak or the days lost | experiment | [Daily Streak](Meowdoku-Brain-Puzzle-Games-·-Daily-Streak) | knowledge gap |  |
-| Open Terms of Service and Privacy Policy from Settings: done when each link's destination (browser, in-app page) and the way back are marked | experiment | [Terms consent popup](Meowdoku-Brain-Puzzle-Games-·-Terms-consent-popup) | knowledge gap |  |
 | Is the trial skin granted only for a 3-fish daily clear, and what happens when its 24h trial ends | experiment | [Daily Challenge](Meowdoku-Brain-Puzzle-Games-·-Daily-Challenge) | knowledge gap |  |
 | What the Daily Streak day-7 gift gives | experiment | [Daily Streak](Meowdoku-Brain-Puzzle-Games-·-Daily-Streak) | knowledge gap |  |
 | Watch the Daily Challenge Retry ad once after a clear: done when what Retry gives (the same board or a new one, timer reset, best time kept or replaced, another trial skin or none) is marked | experiment | [Daily Challenge](Meowdoku-Brain-Puzzle-Games-·-Daily-Challenge) | knowledge gap |  |
 | Hearts on leaderboard rows: watch after a win what gives hearts and if tapping does anything | experiment | [Fish leaderboard](Meowdoku-Brain-Puzzle-Games-·-Fish-leaderboard) | knowledge gap |  |
 | Read the own condition of each Leaderboard frame (5, 15, 30, 50): done when each frame's tooltip is marked | experiment | [Profile (name, avatar, frame, skins)](Meowdoku-Brain-Puzzle-Games-·-Profile-name,-avatar,-frame,-skins) | knowledge gap |  |
+| Run each outcome once under Golden Fish bonus board: Win, Out of fishes, Settings gear > Restart restarts the SAME board (same layout, cat bar order shuffled), cats cleared, score 0, hint count kept, no confirm, Back arrow in level goes straight Home, no confirm, may trigger interstitial, Android Back on Home opens Quit popup; X cancels | experiment | Golden Fish bonus board | knowledge gap |  |
+| Study the Golden Fish bonus board: on the next 4th-level win (L138) tap Golden Fish instead of Skip; done when the entry, the board (one fish, no Level in the header), any ad before it, its win screen and its reward are marked | check | Golden Fish bonus board | from the game |  |
 
 ## Waiting
 
 | Task | Not before | Kind | Feature |
 |---|---|---|---|
-| Watch a fish leaderboard period end with the game open: mark the results screen, the final rank and the reward paid (current period ends about 00:40 local on 2026-10-06) | 2026-10-06 00:25:00 | check | [Fish leaderboard](Meowdoku-Brain-Puzzle-Games-·-Fish-leaderboard) |
 | Leaderboard frames 5/15/30/50: verify they are given for top-N placement at period end | 2026-10-06 01:40:58 | experiment | [Profile (name, avatar, frame, skins)](Meowdoku-Brain-Puzzle-Games-·-Profile-name,-avatar,-frame,-skins) |
 | Find when the Daily Streak day rolls over: done when the yarn counter is marked before and after the first win of a new calendar day and the jump (or none) is explained | 2026-10-06 08:00:00 | experiment | [Daily Streak](Meowdoku-Brain-Puzzle-Games-·-Daily-Streak) |
 | Open the Daily Challenge on 2026-10-06: done when the renewed Home button (timer, check gone, skin) and the new dated board are marked; then skip one day and mark what a missed day shows | 2026-10-06 08:00:00 | check | [Daily Challenge](Meowdoku-Brain-Puzzle-Games-·-Daily-Challenge) |
+| Watch a fish leaderboard period end with the game open: period ends about 01:09 phone time on 2026-10-07 (timer read 23:55:49 at 01:13 on 10-06); open the leaderboard at 01:05 and stay past 01:09; mark results screen, final rank, reward | 2026-10-07 01:03:00 | check | [Fish leaderboard](Meowdoku-Brain-Puzzle-Games-·-Fish-leaderboard) |
+| Rate Us: wins of L133 and L134 did not bring it back; keep playing and note after which win it returns, then tap X and Rate Us (back at once) | 2026-10-07 01:16:44 | check | [Rate Us popup](Meowdoku-Brain-Puzzle-Games-·-Rate-Us-popup) |
 
 ## Needs a human
 
@@ -58,6 +57,11 @@ The agent cannot do these tasks until it is given a suitable phone.
 
 | Task | Closed | By | Note |
 |---|---|---|---|
+| Save your progress in Settings: what it offers (do not sign in) | 2026-10-06 01:19:00 | 20261006-010939-chrono-2FYKPJ#12 | Home gear > Save your progress opens a popup: Sign in with Facebook, Sign in with Google, Delete Account link; nothing tapped, X closes (shot 16) |
+| Open Terms of Service and Privacy Policy from Settings: done when each link's destination (browser, in-app page) and the way back are marked | 2026-10-06 01:18:55 | 20261006-010939-chrono-2FYKPJ#17 | ToS (step 17) and Privacy Policy (step 19) open Chrome pages on oakevergames.com; launch brings the game back with Settings open |
+| Study the Rate Us popup: what X and Rate Us do (Rate Us leads to the store: back at once, no rating) and after which win it comes back (cancelled) | 2026-10-06 01:16:52 | 20261006-010939-chrono-2FYKPJ#33 | popup did not return after L133/L134; replaced by followup study-rate-us-2 |
+| Watch a fish leaderboard period end with the game open: mark the results screen, the final rank and the reward paid (current period ends about 00:40 local on 2026-10-06) (cancelled) | 2026-10-06 01:16:51 | 20261006-010939-chrono-2FYKPJ#33 | period had already ended before the session opened (New Session popup on launch); new followup fish-event-end-open-2 set for 2026-10-07 |
+| Study Settings: open it, walk its screens and tabs, verify its cases | 2026-10-06 01:13:46 | 20261006-010939-chrono-2FYKPJ#22 | Walked Home settings (toggles, Save progress, Language 10 langs, Feedback=Helpshift, ToS/Privacy to Chrome) and in-level variant (Pattern Mode, Restart not tapped) |
 | Find what the red dot on the Home avatar points to after the trial skin was equipped: done when Profile > Skins is marked with the trial skin (owned/trial state, timer) and the dot's state after opening it | 2026-10-05 22:43:53 | 20261005-223641-chrono-2FYKPJ#13 | The Home avatar dot led to the Profile Skins tab dot (shot 15); opening Skins cleared both (shot 16). But the trial skin (red bow cat, worn on the L133 board, shot 9) is not in the Skins grid and no trial timer is shown, so the dot leads to the tab, not to a trial skin entry |
 | Study profile: skins, avatars, frames and how locked skins unlock | 2026-10-05 22:41:05 | 20261005-223641-chrono-2FYKPJ#21 | Walked Avatar, Skins, Frame tabs; locked frames show rank-1 tooltip; skins give no condition. exp-frame-rank-tiers set |
 | Study Home screen: open it, walk its screens and tabs, verify its cases | 2026-10-05 22:39:08 | 20261005-223641-chrono-2FYKPJ#11 | Home walked: entries, badges, yarn counter opens Daily Streak, gear opens Settings, podium opens leaderboard |
