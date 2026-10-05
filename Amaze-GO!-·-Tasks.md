@@ -1,16 +1,16 @@
-*Live: generated from the newest sessions on chrono at 2026-10-05 12:10. The reviewed copy in the repository ([`wiki/com.oakever.arrows/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.arrows/tasks.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-05 12:51. The reviewed copy in the repository ([`wiki/com.oakever.arrows/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.arrows/tasks.md)) comes with the nightly dream.*
 
 # Tasks: Amaze GO!
 
-Status: **▶️ active** — ready now: 23
+Status: **▶️ active** — ready now: 19
 
 Mode: **goals** — work through the session goals in order; play levels only as far as an unlock or experiment goal needs; register anything new you notice as a feature or a goal, do not pursue it now
 
-Progress reached: **level 11** · last new feature found at: **level 10 hard**
+Progress reached: **level 12** · last new feature found at: **level 10 hard**
 
-Goals: study 6, unlock 3, experiment 15 · maps: ? — 8 new
+Goals: study 3, unlock 3, experiment 14 · maps: ? — 8 new
 
-Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Amaze-GO!-·-How-to-play)): **arrows-escape** — mastered, solver, levels won 9, typical 2.3 min
+Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Amaze-GO!-·-How-to-play)): **arrows-escape** — mastered, solver, levels won 11, typical 2.6 min
 
 Google Play version: **1.32.0** (checked 2026-10-05 07:10:09) · analyzed version: **1.33.0** · FTUE from a fresh install: **never**
 
@@ -26,7 +26,6 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Zen Mode: what does the toggle change in a level? | experiment | [Zen Mode toggle](Amaze-GO!-·-Zen-Mode-toggle) | knowledge gap |  |
 | Study Zen Mode toggle: open it, walk its screens and tabs, verify its cases | study | [Zen Mode toggle](Amaze-GO!-·-Zen-Mode-toggle) | external |  |
 | Study Settings: each option once (Sound, Vibration, Music, Feedback, Privacy, Terms links), set back after | study | [Settings](Amaze-GO!-·-Settings) | knowledge gap |  |
-| Look for economy and monetization: lives or energy, coins, boosters or hints, shop, no-ads, ads after levels | experiment |  | knowledge gap |  |
 | Run each outcome once under Daily Streak: Out of lives, Restart from Out of Lives popup resets the board immediately, no confirmation, no life cost, Force-stop and relaunch mid-level | experiment | [Daily Streak](Amaze-GO!-·-Daily-Streak) | knowledge gap |  |
 | Theme picker: find whether the chosen theme stays after leaving the level and after an app restart | experiment | [Theme picker (palette icon in the level HUD)](Amaze-GO!-·-Theme-picker-palette-icon-in-the-level-HUD) | knowledge gap |  |
 | Find whether a free Continue after Out of Lives lowers the win result (stars, title, score, accuracy) against a clean win | experiment | [Level (arrows-escape board)](Amaze-GO!-·-Level-arrows-escape-board) | knowledge gap |  |
@@ -34,15 +33,12 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Find whether using hints lowers the win result (stars, title, score) against a win without hints | experiment | [Hint (bulb button in the level HUD)](Amaze-GO!-·-Hint-bulb-button-in-the-level-HUD) | knowledge gap |  |
 | Find which level numbers are Hard up to level 20 (purple nodes on the level path) and whether the pattern is fixed | experiment | [Hard level (purple, larger zoomable board)](Amaze-GO!-·-Hard-level-purple,-larger-zoomable-board) | knowledge gap |  |
 | Hard levels: does a tap on a red (already blocked) arrow cost a drop or do nothing? | experiment | [Drops (mistake allowance in the level HUD)](Amaze-GO!-·-Drops-mistake-allowance-in-the-level-HUD) | knowledge gap | 20261003-233756-chrono-2FYKPJ#20 changed nothing |
-| Study Notification permission prompt: open it, walk its screens and tabs, verify its cases | study | Notification permission prompt | external |  |
 | Find whether Daily Streak resets every Monday (calendar week) or only on a missed day | experiment | [Daily Streak](Amaze-GO!-·-Daily-Streak) | knowledge gap |  |
 | Find whether the in-level grid button and the home Settings Guideline toggle are one setting, and whether it stays on across levels and restarts | experiment | [Guideline toggle](Amaze-GO!-·-Guideline-toggle) | knowledge gap |  |
 | Study the Profile popup: rename, avatar and frame tabs, which items are locked and how they unlock | study | Profile (name, avatar, frame) | knowledge gap |  |
-| Gold arrows on boards after the league starts: do they add league points when cleared, and how many appear per level | experiment | Gold arrows (league tokens on the board) | knowledge gap |  |
-| Study the Bronze League: points per gold arrow, the (i) info, rewards per rank, promotion and demotion | study | [Bronze League](Amaze-GO!-·-Bronze-League) | knowledge gap |  |
-| Study Gold arrows (league tokens on the board): open it, walk its screens and tabs, verify its cases | study | Gold arrows (league tokens on the board) | external |  |
 | Find when the Rate Us popup comes back after wins (every N wins, once per day, or never after one dismissal) | experiment | [Rate Us](Amaze-GO!-·-Rate-Us) | knowledge gap |  |
 | Find whether win stars drop with the level time: 2 stars on a win with no mistake and no hint | experiment | [Hard level (purple, larger zoomable board)](Amaze-GO!-·-Hard-level-purple,-larger-zoomable-board) | knowledge gap |  |
+| Find whether gold arrows cleared before a quit or an out-of-lives give league points (points credited only on the win?) | experiment | [Bronze League](Amaze-GO!-·-Bronze-League) | knowledge gap |  |
 
 ## Waiting
 
@@ -59,11 +55,17 @@ The agent cannot do these tasks until it is given a suitable phone.
 |---|---|---|
 | Verify the first-time experience from level 1: on a fresh install try to dismiss the cloud-restore popup (back key) and play levels 1-2 with their tutorial | a phone with a fresh install: uninstall the game and install it again (or clear its data), then connect the phone | [Level (arrows-escape board)](Amaze-GO!-·-Level-arrows-escape-board) |
 | Study consent screen on a fresh install: buttons, links, answers | a phone with a fresh install: uninstall the game and install it again (or clear its data), then connect the phone | [Consent screen](Amaze-GO!-·-Consent-screen) |
+| Re-mark the notification prompt frame on a fresh install (the permission dialog cannot be re-triggered on a progressed phone) | a phone with a fresh install: uninstall the game and install it again (or clear its data), then connect the phone | Notification permission prompt |
 
 ## Done
 
 | Task | Closed | By | Note |
 |---|---|---|---|
+| Look for economy and monetization: lives or energy, coins, boosters or hints, shop, no-ads, ads after levels | 2026-10-05 12:50:49 | 20261005-124219-chrono-2FYKPJ#21 | No currency, booster price, shop, no-ads offer or ad seen through L12 (12 levels, sessions 20261003..20261005): hint is free and unlimited, Continue after Out of Lives is free, the only rewards are the league gifts for ranks 1-3, whose contents are unseen (league-end will show them) |
+| Gold arrows on boards after the league starts: do they add league points when cleared, and how many appear per level | 2026-10-05 12:50:47 | 20261005-124219-chrono-2FYKPJ#20 | 1 league point per gold arrow, credited on the win: L11 4 gold arrows 0->4 [#11, #16], L12 4 gold arrows 4->8 [#13 shot 21, #20]. The player's '5 gold on L12' was a miscount: the L12 board frame (shot 21) shows 4 gold arrows, so points = gold arrows cleared exactly |
+| Study Notification permission prompt: open it, walk its screens and tabs, verify its cases | 2026-10-05 12:48:41 | 20261005-124219-chrono-2FYKPJ#21 | Frames only from earlier session 20261003-232108#0; prompt cannot be re-triggered on progressed install; fresh re-mark task added |
+| Study the Bronze League: points per gold arrow, the (i) info, rewards per rank, promotion and demotion | 2026-10-05 12:48:41 | 20261005-124219-chrono-2FYKPJ#21 | Points 1 per gold arrow; (i) = how-to overlay only; tier carousel shows locked tiers (Gold labelled); league card after each win shows places climbed; demotion line under rank 30 of 50; gifts for top 3 not tappable; period timer 12h50m at start. Rewards values, promotion zone and period end unseen: league-end follow-up remains |
+| Study Gold arrows (league tokens on the board): open it, walk its screens and tabs, verify its cases | 2026-10-05 12:48:40 | 20261005-124219-chrono-2FYKPJ#21 | Gold arrows: ordinary arrows in gold, 1 league point each on a win (L11 4 arrows 0->4, L12 4->8 with 5 seen gold), blocked tap costs a drop as usual |
 | Make Hard arrows levels fast: tap every visibly free arrow in each hint frame, one batched command per hint pair; measure on Hard L8 (L5 took 863 s) | 2026-10-05 01:39:28 | 20261005-012010-chrono-2FYKPJ#16 | The arrows-escape solver (no hints) won Hard L8 in 168 s and Hard L10 in 268 s, against 863 s for L5 by hint loop |
 | Hard win cards give 2 stars and 'Great Start!' even with no drop lost? | 2026-10-05 01:39:28 | 20261005-012010-chrono-2FYKPJ#16 | Hard L8 (0 mistakes, 3 drops, 01:30) gave 3 stars 'Arrow Pro!' 1700, Hard L10 gave 3 stars 'Untouchable!' [#29]; Hard L5 2 stars came with a ~14 min solve, so stars likely drop with time or hints, not capped on Hard |
 | Study the core level: rules, HUD, win screen, every loss kind as an outcome, retry, restart, quit, exit-app (play levels 3-10) | 2026-10-05 01:35:51 | 20261005-012010-chrono-2FYKPJ#35 | All core-level cases closed: rules re-verified on L6-L10 (295 solver taps, 0 mistakes), the only loss kind is out-of-lives (free Continue, no timer), no level elements through L10; gold rank arrows start on L11 with the Bronze League (feature gold-arrows). Win cards: normal (stars, title, Difficulty, Time, Score, Today's Levels, accuracy/mistakes/hints) and Hard (purple, Time/Score/Today's Levels); Rate Us popup after the L6 win; Hard L10 opens with a 'beat 74.59% of players' banner. |
