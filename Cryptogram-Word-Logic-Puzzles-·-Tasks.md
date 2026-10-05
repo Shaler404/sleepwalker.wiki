@@ -1,18 +1,18 @@
-*Live: generated from the newest sessions on chrono at 2026-10-05 14:38. The reviewed copy in the repository ([`wiki/com.crypt.gram.puzz/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.crypt.gram.puzz/tasks.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-05 22:37. The reviewed copy in the repository ([`wiki/com.crypt.gram.puzz/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.crypt.gram.puzz/tasks.md)) comes with the nightly dream.*
 
 # Tasks: Cryptogram: Word Logic Puzzles
 
-Status: **▶️ active** — ready now: 13
+Status: **▶️ active** — ready now: 15
 
 Mode: **goals** — work through the session goals in order; play levels only as far as an unlock or experiment goal needs; register anything new you notice as a feature or a goal, do not pursue it now
 
-Progress reached: **level 2 won** · last new feature found at: **level 2 reached, 1 won**
+Progress reached: **level 3 won, next START LEVEL 4** · last new feature found at: **level 3**
 
-Goals: study 2, unlock 2, experiment 9 · maps: level 1 (fresh install, no level played) — 9 new
+Goals: study 4, unlock 4, experiment 7 · maps: level 1 (fresh install, no level played) — 9 new
 
-Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Cryptogram-Word-Logic-Puzzles-·-How-to-play)): **Number-coded quote** — mastered, solver, levels won 2, typical 1.8 min; **card-cryptogram** — studying, manual, levels won 0
+Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Cryptogram-Word-Logic-Puzzles-·-How-to-play)): **Number-coded quote** — mastered, solver, levels won 3, typical 1.9 min; **card-cryptogram** — studying, manual, levels won 0
 
-Google Play version: **3.6.1** (checked 2026-10-05 13:10:12) · analyzed version: **3.6.1** · FTUE from a fresh install: **never**
+Google Play version: **3.6.1** (checked 2026-10-05 22:05:43) · analyzed version: **3.6.1** · FTUE from a fresh install: **never**
 
 Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.crypt.gram.puzz/research.yaml) by `sw.py render`; do not edit by hand. Feature map: [features.md](Cryptogram-Word-Logic-Puzzles-·-Features).
 
@@ -21,18 +21,20 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Task | Kind | Feature | Source | Note |
 |---|---|---|---|---|
 | Unlock Daily Challenge: complete 15 levels (shown at level 1: 'Complete 15 more levels to unlock') | unlock | [Daily Challenge](Cryptogram-Word-Logic-Puzzles-·-Daily-Challenge) | knowledge gap | the lock seen on screen (feature --locked) |
-| Unlock Daily Tasks: complete 3 levels (shown: 'Complete 3 levels to unlock') | unlock | [Daily Tasks](Cryptogram-Word-Logic-Puzzles-·-Daily-Tasks) | knowledge gap | the lock seen on screen (feature --locked) |
 | Which home entry points appear after the first levels (earlier installs showed Chest Hunt keys, a secret level, a card event, hints) | experiment | [Home screen](Cryptogram-Word-Logic-Puzzles-·-Home-screen) | knowledge gap |  |
-| Study Settings: open it, walk its screens and tabs, verify its cases | study | [Settings](Cryptogram-Word-Logic-Puzzles-·-Settings) | external |  |
-| Study Support: open it, walk its screens and tabs, verify its cases | study | [Support](Cryptogram-Word-Logic-Puzzles-·-Support) | external |  |
 | Look for interstitial and rewarded-video ads: after which level wins and after a loss | experiment | Banner ad | knowledge gap |  |
-| Look for a shop, a no-ads purchase or a hint pack (genre checklist: monetization) | experiment | [Home screen](Cryptogram-Word-Logic-Puzzles-·-Home-screen) | knowledge gap |  |
-| Settings: tap Support, Privacy Policy, Terms of Use and Restore Purchases once each, return at once, record where each leads | experiment | [Settings](Cryptogram-Word-Logic-Puzzles-·-Settings) | knowledge gap |  |
 | Run the cryptogram solver on the recorded level-1 board after the word-list fix: does the stall at one ambiguous number go away? | experiment |  | knowledge gap | stall at 20261003-234451-chrono-2FYKPJ#13 |
-| Hint video: does the hint reward arrive after watching a rewarded ad to its end | experiment | Hints (bulb) | knowledge gap |  |
 | Loss popup REVIVE: what it costs and gives (a video for undoing the 3rd mistake, a heart kept?) | experiment | [Cryptogram level](Cryptogram-Word-Logic-Puzzles-·-Cryptogram-level) | knowledge gap |  |
 | Lives at 0: empty-state offers and any ways to get hearts (ad, daily reward) | experiment | [Lives (hearts)](Cryptogram-Word-Logic-Puzzles-·-Lives-hearts) | knowledge gap |  |
 | Mistakes counter and hints: does a hint after a wrong letter change the X count, and does a hint ever count as a mistake | experiment | Mistakes counter | knowledge gap |  |
+| Hint video retry: another ad creative, wait up to 3 min for a close X, then read the bulb count | experiment | Hints (bulb) | knowledge gap |  |
+| Unlock Leagues: complete 50 levels (47 more after level 3) | unlock | Leagues | knowledge gap | the lock seen on screen (feature --locked) |
+| Unlock Collection: complete 15 levels (12 more after level 3) | unlock | Collection | knowledge gap | the lock seen on screen (feature --locked) |
+| Unlock Album: complete 99 levels (96 more after level 3) | unlock | Album | knowledge gap | the lock seen on screen (feature --locked) |
+| Study IQ score: open it, walk its screens and tabs, verify its cases | study | IQ score | external |  |
+| Study Shop: open it, walk its screens and tabs, verify its cases | study | Shop | external |  |
+| Study Statistics: open it, walk its screens and tabs, verify its cases | study | Statistics | external |  |
+| Study Daily Tasks: complete its 3 tasks on level 4+ (any level, a 4+ letter word, 20 correct letters), mark each claim and the IQ gain, and what the 9-segment bar's star-wand reward gives | study | [Daily Tasks](Cryptogram-Word-Logic-Puzzles-·-Daily-Tasks) | knowledge gap | first-look-daily-tasks asked for a full study; card seen at 20261005-221933-chrono-2FYKPJ#36 (3 tasks, 9-segment bar, 3 segments already filled, star-wand at the end) |
 
 ## Waiting
 
@@ -48,6 +50,13 @@ None.
 
 | Task | Closed | By | Note |
 |---|---|---|---|
+| Look for a shop, a no-ads purchase or a hint pack (genre checklist: monetization) | 2026-10-05 22:33:20 | 20261005-221933-chrono-2FYKPJ#38 | Shop button appears in the home bottom bar after the 3rd level win (red badge 1); registered as feature shop, not opened this session |
+| First look at Daily Tasks: open it once, record what it is and decide whether it needs a full study | 2026-10-05 22:32:02 | 20261005-221933-chrono-2FYKPJ#35 | Unlocked after the 3rd level win: home card with day timer, info popup about IQ (100 IQ, smarter than 20%), 2 tasks with IQ rewards. Needs a full study: complete both tasks, see the claim and the IQ gain, check the reset |
+| Unlock Daily Tasks: complete 3 levels (shown: 'Complete 3 levels to unlock') | 2026-10-05 22:31:09 | planner | seen open at level 3 |
+| Hint video: does the hint reward arrive after watching a rewarded ad to its end | 2026-10-05 22:28:51 | 20261005-221933-chrono-2FYKPJ#28 | Bulb at zero -> rewarded video, then a playable end card with no close X after ~100 s (Back and launch ignored); force restart was the only exit, and after it the bulb still showed the play badge: no hint credited. The ad never finished on its own, so whether a completed ad pays is still unknown; a second ad creative might have a close X |
+| Study Support: open it, walk its screens and tabs, verify its cases | 2026-10-05 22:23:35 | 20261005-221933-chrono-2FYKPJ#17 | Need Help? popup: FAQ (Zendesk Help Center, 7 sections, articles, Get in touch chat) and Support (Conversations inbox, Get in touch); all in-app, X back to popup; nothing sent |
+| Settings: tap Support, Privacy Policy, Terms of Use and Restore Purchases once each, return at once, record where each leads | 2026-10-05 22:23:35 | 20261005-221933-chrono-2FYKPJ#17 | Support -> in-app Need Help? popup (Zendesk); Privacy Policy and Terms of Use -> Chrome joyteractive.com; Restore Purchases -> in-game success banner; launch returned to Settings each time |
+| Study Settings: open it, walk its screens and tabs, verify its cases | 2026-10-05 22:22:02 | 20261005-221933-chrono-2FYKPJ#9 | All rows verified: both toggles in place, Restore Purchases success banner, Support -> Need Help popup, Privacy/Terms -> Chrome joyteractive.com; Promo Code and How to play from earlier sessions |
 | Promo Code: APPLY with an empty and an invalid code; record the message | 2026-10-05 14:37:56 | 20261005-143208-chrono-2FYKPJ#8 | Empty APPLY: nothing visible; invalid code TEST123: Oops panel 'You have entered an incorrect code or your promo code has expired' (shot 10) |
 | Find whether the notification prompt returns after 'Don't allow' (and what the Settings Notifications toggle does then) | 2026-10-05 14:37:55 | 20261005-143208-chrono-2FYKPJ#11 | No re-prompt on any relaunch after Don't allow (sessions through this one); Settings Notifications toggle OFF then ON raised no system dialog (shots 13-14) |
 | Study Quote share (win card): open it, walk its screens and tabs, verify its cases | 2026-10-05 14:36:53 | 20261005-143208-chrono-2FYKPJ#18 | Share arrow on win card opens Android share sheet; Back returns |
