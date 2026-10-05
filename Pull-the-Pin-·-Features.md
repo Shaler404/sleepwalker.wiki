@@ -1,8 +1,8 @@
-*Live: generated from the newest sessions on chrono at 2026-10-05 14:33. The reviewed copy in the repository ([`wiki/com.maroieqrwlk.unpin/features.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.maroieqrwlk.unpin/features.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-05 15:00. The reviewed copy in the repository ([`wiki/com.maroieqrwlk.unpin/features.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.maroieqrwlk.unpin/features.md)) comes with the nightly dream.*
 
 # Features: Pull the Pin
 
-Version: **241.5.2** · features: **35**, documented: **2** · cases closed: **203 / 352** · all sections found: **no**
+Version: **241.5.2** · features: **35**, documented: **2** · cases closed: **205 / 354** · all sections found: **no**
 
 Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.maroieqrwlk.unpin/research.yaml) by `sw.py render`. Tasks: [tasks.md](Pull-the-Pin-·-Tasks).
 
@@ -21,7 +21,7 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | [Daily Rewards](Pull-the-Pin-·-Daily-Rewards) | level 4 (map shown after L3) | 🛠 in progress | 8 / 10 | Skip a day of Daily Rewards and check if the calendar resets; Find when the next Daily Rewards day opens: UTC midnight (02:00 local, UTC+2) |  |
 | [Win coin multiplier (video)](Pull-the-Pin-·-Win-coin-multiplier-video) | level 5 | 🛠 in progress | 8 / 13 | Check the multiplier reward is credited after the video and the plain Get N close path |  |
 | [Pull Fest Ranking (Bronze League)](Pull-the-Pin-·-Pull-Fest-Ranking-Bronze-League) | level 5 | 🛠 in progress | 6 / 11 | Study Pull Fest: leaderboard, league cups and their rewards, the period end; record what a tier-up gives (never compete or chat); Pull Fest league: record the end-of-period rewards and reset when Time Left (6d 1h on 2026-10-04 01:00) runs out |  |
-| [Map chest with timer](Pull-the-Pin-·-Map-chest-with-timer) | level 4 (map shown after L3) | 🛠 in progress | 4 / 10 | Open the map chest (OPEN after the 15 min timer); Open the map chest: about 4 min of map time left at 14:30 (timer runs on the map, seems paused in levels) |  |
+| [Map chest with timer](Pull-the-Pin-·-Map-chest-with-timer) | level 4 (map shown after L3) | 🛠 in progress | 6 / 12 | Open the map chest (OPEN after the 15 min timer); Open the map chest: about 4 min of map time left at 14:30 (timer runs on the map, seems paused in levels) |  |
 | [Jump to Level (video)](Pull-the-Pin-·-Jump-to-Level-video) | level 4 (map shown after L3) | ✅ documented | 7 / 7 |  | 241.5.2 |
 | [Multi Stage Level](Pull-the-Pin-·-Multi-Stage-Level) | level 5 | 🛠 in progress | 14 / 18 | Run each outcome once under Multi Stage Level: Balls fell out; Study Multi Stage Level: open it, walk its screens and tabs, verify its cases; Find whether multi stage levels come every 5th level (L15, L20); Get past L15: win all 4 stages (or, if the between-stage ad goes dead a third time, use Jump to Level) so the map reaches L16 |  |
 | [Keys on the map (key nodes, 3-key gate at L11-12)](Pull-the-Pin-·-Keys-on-the-map-key-nodes,-3-key-gate-at-L11-12) | level 5 | 🛠 in progress | 3 / 9 | Study keys: collect the key nodes (L9 done, next ones), watch the 3 slots fill, record what 3 keys open |  |

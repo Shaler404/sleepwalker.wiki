@@ -1,8 +1,8 @@
-*Live: generated from the newest sessions on chrono at 2026-10-05 14:33. The reviewed copy in the repository ([`wiki/com.maroieqrwlk.unpin/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.maroieqrwlk.unpin/tasks.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-05 15:00. The reviewed copy in the repository ([`wiki/com.maroieqrwlk.unpin/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.maroieqrwlk.unpin/tasks.md)) comes with the nightly dream.*
 
 # Tasks: Pull the Pin
 
-Status: **▶️ active** — ready now: 37
+Status: **▶️ active** — ready now: 38
 
 Mode: **goals** — work through the session goals in order; play levels only as far as an unlock or experiment goal needs; register anything new you notice as a feature or a goal, do not pursue it now
 
@@ -56,13 +56,13 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Reach 15 stars in Daily tasks and claim the first gift (+74 coins) | experiment | Daily tasks | knowledge gap |  |
 | Purple ! on a level circle means a special level type (multi-stage or new mode) | experiment | [Level path header](Pull-the-Pin-·-Level-path-header) | knowledge gap |  |
 | L15: does the between-stage interstitial always become a dead playable? Try waiting 60+ s or tapping Next after the timer | experiment | [Interstitial video ad after a win](Pull-the-Pin-·-Interstitial-video-ad-after-a-win) | knowledge gap |  |
+| Open the map chest: about 4 min of map time left at 14:30 (timer runs on the map, seems paused in levels) | check | [Map chest with timer](Pull-the-Pin-·-Map-chest-with-timer) | from the game |  |
 | Get past L15: win all 4 stages (or, if the between-stage ad goes dead a third time, use Jump to Level) so the map reaches L16 | experiment | [Multi Stage Level](Pull-the-Pin-·-Multi-Stage-Level) | knowledge gap |  |
 
 ## Waiting
 
 | Task | Not before | Kind | Feature |
 |---|---|---|---|
-| Open the map chest: about 4 min of map time left at 14:30 (timer runs on the map, seems paused in levels) | 2026-10-05 14:42:15 | check | [Map chest with timer](Pull-the-Pin-·-Map-chest-with-timer) |
 | Skip a day of Daily Rewards and check if the calendar resets | 2026-10-05 21:48:44 | check | [Daily Rewards](Pull-the-Pin-·-Daily-Rewards) |
 | Find when the next Daily Rewards day opens: UTC midnight (02:00 local, UTC+2) | 2026-10-06 00:20:00 | experiment | [Daily Rewards](Pull-the-Pin-·-Daily-Rewards) |
 | Daily tasks after local midnight: which tasks renew, are unclaimed stars or gifts kept | 2026-10-06 00:30:00 | check | Daily tasks |
