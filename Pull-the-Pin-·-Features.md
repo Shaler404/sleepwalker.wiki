@@ -1,8 +1,8 @@
-*Live: generated from the newest sessions on chrono at 2026-10-05 12:56. The reviewed copy in the repository ([`wiki/com.maroieqrwlk.unpin/features.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.maroieqrwlk.unpin/features.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-05 14:33. The reviewed copy in the repository ([`wiki/com.maroieqrwlk.unpin/features.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.maroieqrwlk.unpin/features.md)) comes with the nightly dream.*
 
 # Features: Pull the Pin
 
-Version: **241.5.2** · features: **35**, documented: **2** · cases closed: **195 / 347** · all sections found: **no**
+Version: **241.5.2** · features: **35**, documented: **2** · cases closed: **203 / 352** · all sections found: **no**
 
 Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.maroieqrwlk.unpin/research.yaml) by `sw.py render`. Tasks: [tasks.md](Pull-the-Pin-·-Tasks).
 
@@ -17,16 +17,16 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Intro comic and tutorial hand | level 3 | 🛠 in progress | 3 / 7 | Study the intro comic and tutorial: frame each panel and hand step, test skip and replay |  |
 | [Banner ad](Pull-the-Pin-·-Banner-ad) | level 1 | 🔁 recheck | 10 / 10 |  | 241.5.1 |
 | Notification permission prompt | level 1 | 🛠 in progress | 5 / 6 | Study the notification prompt: whether it comes back after Don't allow |  |
-| [Map tutorial tooltips](Pull-the-Pin-·-Map-tutorial-tooltips) | level 4 (map shown after L3) | 🛠 in progress | 5 / 7 | Study Map tutorial tooltips: open it, walk its screens and tabs, verify its cases |  |
+| [Map tutorial tooltips](Pull-the-Pin-·-Map-tutorial-tooltips) | level 4 (map shown after L3) | 🛠 in progress | 6 / 7 | Map tutorial: can it be skipped, and does it come back if the app is left mid-overlay |  |
 | [Daily Rewards](Pull-the-Pin-·-Daily-Rewards) | level 4 (map shown after L3) | 🛠 in progress | 8 / 10 | Skip a day of Daily Rewards and check if the calendar resets; Find when the next Daily Rewards day opens: UTC midnight (02:00 local, UTC+2) |  |
 | [Win coin multiplier (video)](Pull-the-Pin-·-Win-coin-multiplier-video) | level 5 | 🛠 in progress | 8 / 13 | Check the multiplier reward is credited after the video and the plain Get N close path |  |
 | [Pull Fest Ranking (Bronze League)](Pull-the-Pin-·-Pull-Fest-Ranking-Bronze-League) | level 5 | 🛠 in progress | 6 / 11 | Study Pull Fest: leaderboard, league cups and their rewards, the period end; record what a tier-up gives (never compete or chat); Pull Fest league: record the end-of-period rewards and reset when Time Left (6d 1h on 2026-10-04 01:00) runs out |  |
-| [Map chest with timer](Pull-the-Pin-·-Map-chest-with-timer) | level 4 (map shown after L3) | 🛠 in progress | 2 / 8 | Open the map chest (OPEN after the 15 min timer) |  |
+| [Map chest with timer](Pull-the-Pin-·-Map-chest-with-timer) | level 4 (map shown after L3) | 🛠 in progress | 4 / 10 | Open the map chest (OPEN after the 15 min timer); Open the map chest: about 4 min of map time left at 14:30 (timer runs on the map, seems paused in levels) |  |
 | [Jump to Level (video)](Pull-the-Pin-·-Jump-to-Level-video) | level 4 (map shown after L3) | ✅ documented | 7 / 7 |  | 241.5.2 |
-| [Multi Stage Level](Pull-the-Pin-·-Multi-Stage-Level) | level 5 | 🛠 in progress | 12 / 16 | Run each outcome once under Multi Stage Level: Balls fell out; Study Multi Stage Level: open it, walk its screens and tabs, verify its cases; Find whether multi stage levels come every 5th level (L15, L20) |  |
-| [Keys on the map (key nodes, 3-key gate at L11-12)](Pull-the-Pin-·-Keys-on-the-map-key-nodes,-3-key-gate-at-L11-12) | level 5 | 🔎 seen | 1 / 9 | Study keys: collect the key nodes (L9 done, next ones), watch the 3 slots fill, record what 3 keys open |  |
+| [Multi Stage Level](Pull-the-Pin-·-Multi-Stage-Level) | level 5 | 🛠 in progress | 14 / 18 | Run each outcome once under Multi Stage Level: Balls fell out; Study Multi Stage Level: open it, walk its screens and tabs, verify its cases; Find whether multi stage levels come every 5th level (L15, L20); Get past L15: win all 4 stages (or, if the between-stage ad goes dead a third time, use Jump to Level) so the map reaches L16 |  |
+| [Keys on the map (key nodes, 3-key gate at L11-12)](Pull-the-Pin-·-Keys-on-the-map-key-nodes,-3-key-gate-at-L11-12) | level 5 | 🛠 in progress | 3 / 9 | Study keys: collect the key nodes (L9 done, next ones), watch the 3 slots fill, record what 3 keys open |  |
 | [Puzzle piece collection](Pull-the-Pin-·-Puzzle-piece-collection) | level 6 | 🛠 in progress | 2 / 9 | Study puzzle pieces: the map puzzle nodes, the album in Collections, what completing a 3x3 picture gives |  |
-| [Interstitial video ad after a win](Pull-the-Pin-·-Interstitial-video-ad-after-a-win) | level 6 | 🛠 in progress | 15 / 15 | Interstitial skipped after a win shortly after a rewarded ad: is there a cooldown? |  |
+| [Interstitial video ad after a win](Pull-the-Pin-·-Interstitial-video-ad-after-a-win) | level 6 | 🛠 in progress | 16 / 16 | Interstitial skipped after a win shortly after a rewarded ad: is there a cooldown?; L15: does the between-stage interstitial always become a dead playable? Try waiting 60+ s or tapping Next after the timer |  |
 | [Collections](Pull-the-Pin-·-Collections) | level 10 | 🔁 recheck | 7 / 8 | Look for a win streak: Trails say 'Unlock by consecutive wins'; find the streak counter (win screen, map, level HUD) and what breaks it; Look for special events: every skin category has an 'Unlock in special events' section; find whether any event entry shows on the map | 241.5.1 |
 | [All You Can Play! (modes menu)](Pull-the-Pin-·-All-You-Can-Play!-modes-menu) | level 9 | 🔁 recheck | 7 / 10 |  | 241.5.1 |
 | [Hard levels (skull node)](Pull-the-Pin-·-Hard-levels-skull-node) | level 10 | 🛠 in progress | 11 / 14 | Run each outcome once under Hard levels (skull node): Restart icon opens 'You can do better!' (Restart / Continue); Continue closes it; Restart plays an interstitial (skip control opened the Play Store, launch returned) then reloads only the current stage, earlier stages stay ticked; no coin cost, Back arrow returns to the map at once, no confirmation, no cost; reopening via Play keeps the multi-stage progress (stage 4 of 4), The previous session left L10 at stage 4; after the app was closed and relaunched this session, L10 opened at stage 4 with stages 1-3 ticked |  |

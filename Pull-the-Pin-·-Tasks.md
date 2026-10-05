@@ -1,18 +1,18 @@
-*Live: generated from the newest sessions on chrono at 2026-10-05 12:56. The reviewed copy in the repository ([`wiki/com.maroieqrwlk.unpin/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.maroieqrwlk.unpin/tasks.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-05 14:33. The reviewed copy in the repository ([`wiki/com.maroieqrwlk.unpin/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.maroieqrwlk.unpin/tasks.md)) comes with the nightly dream.*
 
 # Tasks: Pull the Pin
 
-Status: **▶️ active** — ready now: 36
+Status: **▶️ active** — ready now: 37
 
 Mode: **goals** — work through the session goals in order; play levels only as far as an unlock or experiment goal needs; register anything new you notice as a feature or a goal, do not pursue it now
 
 Progress reached: **level 15** · last new feature found at: **level 15**
 
-Goals: study 12, unlock 8, experiment 18 · maps: level 3 — 6 new
+Goals: study 11, unlock 8, experiment 20 · maps: level 3 — 6 new
 
 Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Pull-the-Pin-·-How-to-play)): **pin-pull** — mastered, solver, levels won 16, typical 1.2 min
 
-Google Play version: **241.5.2** (checked 2026-10-05 07:10:09) · analyzed version: **241.5.2** · FTUE from a fresh install: **2026-10-03**
+Google Play version: **241.5.2** (checked 2026-10-05 13:10:12) · analyzed version: **241.5.2** · FTUE from a fresh install: **2026-10-03**
 
 Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.maroieqrwlk.unpin/research.yaml) by `sw.py render`; do not edit by hand. Feature map: [features.md](Pull-the-Pin-·-Features).
 
@@ -32,7 +32,6 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Study puzzle pieces: the map puzzle nodes, the album in Collections, what completing a 3x3 picture gives | study | [Puzzle piece collection](Pull-the-Pin-·-Puzzle-piece-collection) | knowledge gap |  |
 | Study keys: collect the key nodes (L9 done, next ones), watch the 3 slots fill, record what 3 keys open | study | [Keys on the map (key nodes, 3-key gate at L11-12)](Pull-the-Pin-·-Keys-on-the-map-key-nodes,-3-key-gate-at-L11-12) | knowledge gap |  |
 | Play a bonus level (character node) and record how it differs from a normal level | experiment | [Bonus levels (character node)](Pull-the-Pin-·-Bonus-levels-character-node) | knowledge gap |  |
-| Study Map tutorial tooltips: open it, walk its screens and tabs, verify its cases | study | [Map tutorial tooltips](Pull-the-Pin-·-Map-tutorial-tooltips) | external |  |
 | Study Multi Stage Level: open it, walk its screens and tabs, verify its cases | study | [Multi Stage Level](Pull-the-Pin-·-Multi-Stage-Level) | external |  |
 | Unlock Sketchman IQ Test: level 16 | unlock | [Sketchman IQ Test](Pull-the-Pin-·-Sketchman-IQ-Test) | knowledge gap | the lock seen on screen (feature --locked) |
 | Unlock Challenge: level 21 | unlock | [Challenge](Pull-the-Pin-·-Challenge) | knowledge gap | the lock seen on screen (feature --locked) |
@@ -56,11 +55,14 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Gumball: coin spin once the balance is 375 or more; does the price rise again? Is there a cap or cooldown on Spin with video? | experiment | [Gumball machine](Pull-the-Pin-·-Gumball-machine) | knowledge gap |  |
 | Reach 15 stars in Daily tasks and claim the first gift (+74 coins) | experiment | Daily tasks | knowledge gap |  |
 | Purple ! on a level circle means a special level type (multi-stage or new mode) | experiment | [Level path header](Pull-the-Pin-·-Level-path-header) | knowledge gap |  |
+| L15: does the between-stage interstitial always become a dead playable? Try waiting 60+ s or tapping Next after the timer | experiment | [Interstitial video ad after a win](Pull-the-Pin-·-Interstitial-video-ad-after-a-win) | knowledge gap |  |
+| Get past L15: win all 4 stages (or, if the between-stage ad goes dead a third time, use Jump to Level) so the map reaches L16 | experiment | [Multi Stage Level](Pull-the-Pin-·-Multi-Stage-Level) | knowledge gap |  |
 
 ## Waiting
 
 | Task | Not before | Kind | Feature |
 |---|---|---|---|
+| Open the map chest: about 4 min of map time left at 14:30 (timer runs on the map, seems paused in levels) | 2026-10-05 14:42:15 | check | [Map chest with timer](Pull-the-Pin-·-Map-chest-with-timer) |
 | Skip a day of Daily Rewards and check if the calendar resets | 2026-10-05 21:48:44 | check | [Daily Rewards](Pull-the-Pin-·-Daily-Rewards) |
 | Find when the next Daily Rewards day opens: UTC midnight (02:00 local, UTC+2) | 2026-10-06 00:20:00 | experiment | [Daily Rewards](Pull-the-Pin-·-Daily-Rewards) |
 | Daily tasks after local midnight: which tasks renew, are unclaimed stars or gifts kept | 2026-10-06 00:30:00 | check | Daily tasks |
@@ -75,11 +77,14 @@ The agent cannot do these tasks until it is given a suitable phone.
 | Task | What to provide | Feature |
 |---|---|---|
 | Study the intro comic and tutorial: frame each panel and hand step, test skip and replay | a phone with a fresh install: uninstall the game and install it again (or clear its data), then connect the phone | Intro comic and tutorial hand |
+| Map tutorial: can it be skipped, and does it come back if the app is left mid-overlay | a phone with a fresh install: uninstall the game and install it again (or clear its data), then connect the phone | [Map tutorial tooltips](Pull-the-Pin-·-Map-tutorial-tooltips) |
 
 ## Done
 
 | Task | Closed | By | Note |
 |---|---|---|---|
+| Map chest timer pauses outside the map? | 2026-10-05 14:33:05 | 20261005-141756-chrono-2FYKPJ#23 | Map-only stretch: 8m24s (shot 38) -> 3m41s (shot 42) over 283 s wall clock = 283 s of timer, runs at wall speed on the map. Mixed stretch with L15 play, ads and two restarts: 11m27s (shot 2) -> 8m24s (shot 38) over 416 s wall = only 183 s of timer. The timer pauses in levels/ads/outside the app. |
+| Study Map tutorial tooltips: open it, walk its screens and tabs, verify its cases | 2026-10-05 14:19:09 | 20261005-141756-chrono-2FYKPJ#3 | Settings has no help/replay; tutorial is one-time. chk-skip needs a fresh install: task map-tutorial-skip |
 | Study Level path header: open it, walk its screens and tabs, verify its cases | 2026-10-05 12:54:19 | 20261005-125008-chrono-2FYKPJ#13 | Header and map nodes walked; nothing tappable; badges: check on won, purple ! on special levels (exp-level-path-badge set) |
 | Study Daily tasks: open it, walk its screens and tabs, verify its cases | 2026-10-05 12:53:15 | 20261005-125008-chrono-2FYKPJ#8 | Screen, 5 tasks, 3 gifts (74 coins, 149 coins, skin at 15/30/50 stars), Skip by video verified; next-day/missed set as followup daily-tasks-next-day |
 | Recheck the features on version 241.5.2 | 2026-10-05 12:51:12 | 20261005-125008-chrono-2FYKPJ#1 | Phone already on 241.5.2 (start reply). Map entry points same as 241.5.1 plus the Daily tasks clipboard (shot 4); Daily Rewards day 3 claimed +100 (shot 3) |
