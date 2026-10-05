@@ -1,8 +1,8 @@
-*Live: generated from the newest sessions on chrono at 2026-10-05 14:55. The reviewed copy in the repository ([`wiki/com.oakever.arrows/features.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.arrows/features.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-05 23:12. The reviewed copy in the repository ([`wiki/com.oakever.arrows/features.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.arrows/features.md)) comes with the nightly dream.*
 
 # Features: Amaze GO!
 
-Version: **1.33.0** · features: **20**, documented: **5** · cases closed: **140 / 192** · all sections found: **no**
+Version: **1.33.0** · features: **24**, documented: **5** · cases closed: **157 / 236** · all sections found: **no**
 
 Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.arrows/research.yaml) by `sw.py render`. Tasks: [tasks.md](Amaze-GO!-·-Tasks).
 
@@ -11,20 +11,24 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | [Consent screen](Amaze-GO!-·-Consent-screen) |  | 🔎 seen | 1 / 6 | Study consent screen on a fresh install: buttons, links, answers |  |
 | [Home screen](Amaze-GO!-·-Home-screen) |  | 🛠 in progress | 6 / 6 |  |  |
 | [Bronze League](Amaze-GO!-·-Bronze-League) |  | 🛠 in progress | 7 / 10 | Open the Bronze League after its first period ends: results screen, rank reward, promotion; Find whether gold arrows cleared before a quit or an out-of-lives give league points (points credited only on the win?) |  |
-| [Shark Run](Amaze-GO!-·-Shark-Run) |  | 🔎 seen | 1 / 14 | Unlock Shark Run: level 70 |  |
+| [Shark Run](Amaze-GO!-·-Shark-Run) |  | 🔎 seen | 1 / 15 | Unlock Shark Run: level 70 |  |
 | [Daily Challenge](Amaze-GO!-·-Daily-Challenge) |  | 🛠 in progress | 2 / 9 | Unlock Daily Challenge: level 20 |  |
-| [Event Countryside Capers](Amaze-GO!-·-Event-Countryside-Capers) |  | 🔎 seen | 1 / 14 | Unlock Event Countryside Capers: level 16 |  |
+| [Event Countryside Capers](Amaze-GO!-·-Event-Countryside-Capers) |  | 🔎 seen | 1 / 15 | Unlock Event Countryside Capers: level 16 |  |
 | [Settings](Amaze-GO!-·-Settings) |  | ✅ documented | 7 / 7 |  | 1.33.0 |
 | [Zen Mode toggle](Amaze-GO!-·-Zen-Mode-toggle) |  | ✅ documented | 11 / 11 | What does Zen Mode change? Compare timer/score/drop behaviour with zen on vs off on a Hard level | 1.33.0 |
-| [Guideline toggle](Amaze-GO!-·-Guideline-toggle) |  | 🛠 in progress | 9 / 9 | Find whether the in-level grid button and the home Settings Guideline toggle are one setting, and whether it stays on across levels and restarts | 1.33.0 |
-| [Level (arrows-escape board)](Amaze-GO!-·-Level-arrows-escape-board) |  | 🛠 in progress | 15 / 15 | Verify the first-time experience from level 1: on a fresh install try to dismiss the cloud-restore popup (back key) and play levels 1-2 with their tutorial; Find whether a free Continue after Out of Lives lowers the win result (stars, title, score, accuracy) against a clean win |  |
+| [Guideline toggle](Amaze-GO!-·-Guideline-toggle) |  | 🛠 in progress | 9 / 9 |  | 1.33.0 |
+| [Level (arrows-escape board)](Amaze-GO!-·-Level-arrows-escape-board) |  | 🛠 in progress | 17 / 17 | Verify the first-time experience from level 1: on a fresh install try to dismiss the cloud-restore popup (back key) and play levels 1-2 with their tutorial; Solver taps 14 arrows with only 1 free on normal boards (L16): blocked taps lose drops; sparse-board pitch doubles (L15) |  |
 | [Save Your Progress (cloud save)](Amaze-GO!-·-Save-Your-Progress-cloud-save) |  | ✅ documented | 7 / 7 |  | 1.33.0 |
 | [Rate Us](Amaze-GO!-·-Rate-Us) |  | 🛠 in progress | 7 / 7 | Find when the Rate Us popup comes back after wins (every N wins, once per day, or never after one dismissal) |  |
 | [Theme picker (palette icon in the level HUD)](Amaze-GO!-·-Theme-picker-palette-icon-in-the-level-HUD) |  | ✅ documented | 6 / 6 | Theme picker: find whether the chosen theme stays after leaving the level and after an app restart | 1.33.0 |
-| [Drops (mistake allowance in the level HUD)](Amaze-GO!-·-Drops-mistake-allowance-in-the-level-HUD) |  | 🛠 in progress | 7 / 8 | Hard levels: does a tap on a red (already blocked) arrow cost a drop or do nothing? | 1.33.0 |
-| [Daily Streak](Amaze-GO!-·-Daily-Streak) | level 4 | 🛠 in progress | 9 / 15 | Run each outcome once under Daily Streak: Out of lives, Restart from Out of Lives popup resets the board immediately, no confirmation, no life cost, Force-stop and relaunch mid-level; Daily Streak: find what a missed day does to the streak (reset, a save offer and its price); Find whether Daily Streak resets every Monday (calendar week) or only on a missed day | 1.33.0 |
-| [Hard level (purple, larger zoomable board)](Amaze-GO!-·-Hard-level-purple,-larger-zoomable-board) | level 4 | 🛠 in progress | 15 / 16 | Find which level numbers are Hard up to level 20 (purple nodes on the level path) and whether the pattern is fixed; Find whether win stars drop with the level time: 2 stars on a win with no mistake and no hint |  |
-| [Hint (bulb button in the level HUD)](Amaze-GO!-·-Hint-bulb-button-in-the-level-HUD) | level 5 | 🛠 in progress | 8 / 11 | Find whether the hint bulb appears on Normal levels after Hard level 5 (level 6) and whether a used hint changes the win screen; Find whether using hints lowers the win result (stars, title, score) against a win without hints |  |
-| Notification permission prompt | level 3 | 🛠 in progress | 7 / 7 | Re-mark the notification prompt frame on a fresh install (the permission dialog cannot be re-triggered on a progressed phone) |  |
+| [Drops (mistake allowance in the level HUD)](Amaze-GO!-·-Drops-mistake-allowance-in-the-level-HUD) |  | 🛠 in progress | 7 / 8 | Hard levels: does a tap on a red (already blocked) arrow cost a drop or do nothing?; Find when the Out of Lives Continue is free vs needs an ad | 1.33.0 |
+| [Daily Streak](Amaze-GO!-·-Daily-Streak) | level 4 | 🛠 in progress | 9 / 16 | Run each outcome once under Daily Streak: Out of lives, Restart from Out of Lives popup resets the board immediately, no confirmation, no life cost, Force-stop and relaunch mid-level, Restart from the in-level gear popup (Restart board); Daily Streak: find what a missed day does to the streak (reset, a save offer and its price); Find whether Daily Streak resets every Monday (calendar week) or only on a missed day | 1.33.0 |
+| [Hard level (purple, larger zoomable board)](Amaze-GO!-·-Hard-level-purple,-larger-zoomable-board) | level 4 | 🛠 in progress | 17 / 17 | Find whether win stars drop with the level time: 2 stars on a win with no mistake and no hint |  |
+| [Hint (bulb button in the level HUD)](Amaze-GO!-·-Hint-bulb-button-in-the-level-HUD) | level 5 | 🛠 in progress | 9 / 12 | Find whether the hint bulb appears on Normal levels after Hard level 5 (level 6) and whether a used hint changes the win screen; Find whether using hints lowers the win result (stars, title, score) against a win without hints |  |
+| Notification permission prompt | level 3 | 🛠 in progress | 8 / 8 | Re-mark the notification prompt frame on a fresh install (the permission dialog cannot be re-triggered on a progressed phone); Find when the in-game Notifications popup comes back (every launch, daily, after N launches) and what its X does |  |
 | Profile (name, avatar, frame) | level 10 hard | ✅ documented | 6 / 6 |  | 1.33.0 |
 | Gold arrows (league tokens on the board) | level 10 hard | 🛠 in progress | 8 / 8 |  |  |
+| Red level node (level 20) | level 15 hard retry | 🔎 seen | 0 / 15 | Find why Red level node (level 20) appeared: level 20 node is red on the path after L15 win: probably a harder tier than purple Hard; Run each outcome once under Red level node (level 20): Back arrow top left leaves the level for home at once, no confirmation; drops were full, no cost seen; Play still shows the same level, Win screen, Out of lives, Restart from Out of Lives popup resets the board immediately, no confirmation, no life cost, Force-stop and relaunch mid-level, Restart from the in-level gear popup (Restart board); Study Red level node (level 20): open it, walk its screens and tabs, verify its cases |  |
+| Interstitial ad (after a gear-popup restart or a win) | level 15 hard retry | 🛠 in progress | 5 / 7 | Study Interstitial ad (after a gear-popup restart or a win): open it, walk its screens and tabs, verify its cases |  |
+| Rewarded ad for Continue (Out of Lives) | level 15 hard retry | 🛠 in progress | 4 / 7 | Study Rewarded ad for Continue (Out of Lives): open it, walk its screens and tabs, verify its cases |  |
+| Rewarded ad on the hint bulb (AD badge) | level 15 hard retry | 🛠 in progress | 2 / 7 | Study Rewarded ad on the hint bulb (AD badge): open it, walk its screens and tabs, verify its cases |  |

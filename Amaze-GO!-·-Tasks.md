@@ -1,18 +1,18 @@
-*Live: generated from the newest sessions on chrono at 2026-10-05 14:55. The reviewed copy in the repository ([`wiki/com.oakever.arrows/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.arrows/tasks.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-05 23:12. The reviewed copy in the repository ([`wiki/com.oakever.arrows/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.arrows/tasks.md)) comes with the nightly dream.*
 
 # Tasks: Amaze GO!
 
-Status: **▶️ active** — ready now: 16
+Status: **▶️ active** — ready now: 22
 
 Mode: **goals** — work through the session goals in order; play levels only as far as an unlock or experiment goal needs; register anything new you notice as a feature or a goal, do not pursue it now
 
-Progress reached: **level 12 zen on** · last new feature found at: **level 10 hard**
+Progress reached: **level 15 hard retry** · last new feature found at: **level 15 hard retry**
 
-Goals: unlock 3, experiment 14 · maps: ? — 8 new
+Goals: study 4, unlock 3, experiment 15 · maps: ? — 8 new
 
-Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Amaze-GO!-·-How-to-play)): **arrows-escape** — mastered, solver, levels won 12, typical 2.6 min
+Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Amaze-GO!-·-How-to-play)): **arrows-escape** — broken, solver, levels won 15, typical 2.6 min
 
-Google Play version: **1.32.0** (checked 2026-10-05 13:10:12) · analyzed version: **1.33.0** · FTUE from a fresh install: **never**
+Google Play version: **1.32.0** (checked 2026-10-05 22:05:43) · analyzed version: **1.33.0** · FTUE from a fresh install: **never**
 
 Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.arrows/research.yaml) by `sw.py render`; do not edit by hand. Feature map: [features.md](Amaze-GO!-·-Features).
 
@@ -23,19 +23,25 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Unlock Shark Run: level 70 | unlock | [Shark Run](Amaze-GO!-·-Shark-Run) | knowledge gap | the lock seen on screen (feature --locked) |
 | Unlock Daily Challenge: level 20 | unlock | [Daily Challenge](Amaze-GO!-·-Daily-Challenge) | knowledge gap | the lock seen on screen (feature --locked) |
 | Unlock Event Countryside Capers: level 16 | unlock | [Event Countryside Capers](Amaze-GO!-·-Event-Countryside-Capers) | knowledge gap | the lock seen on screen (feature --locked) |
-| Run each outcome once under Daily Streak: Out of lives, Restart from Out of Lives popup resets the board immediately, no confirmation, no life cost, Force-stop and relaunch mid-level | experiment | [Daily Streak](Amaze-GO!-·-Daily-Streak) | knowledge gap |  |
+| Run each outcome once under Daily Streak: Out of lives, Restart from Out of Lives popup resets the board immediately, no confirmation, no life cost, Force-stop and relaunch mid-level, Restart from the in-level gear popup (Restart board) | experiment | [Daily Streak](Amaze-GO!-·-Daily-Streak) | knowledge gap |  |
 | Theme picker: find whether the chosen theme stays after leaving the level and after an app restart | experiment | [Theme picker (palette icon in the level HUD)](Amaze-GO!-·-Theme-picker-palette-icon-in-the-level-HUD) | knowledge gap |  |
-| Find whether a free Continue after Out of Lives lowers the win result (stars, title, score, accuracy) against a clean win | experiment | [Level (arrows-escape board)](Amaze-GO!-·-Level-arrows-escape-board) | knowledge gap |  |
 | Find whether the hint bulb appears on Normal levels after Hard level 5 (level 6) and whether a used hint changes the win screen | experiment | [Hint (bulb button in the level HUD)](Amaze-GO!-·-Hint-bulb-button-in-the-level-HUD) | knowledge gap |  |
 | Find whether using hints lowers the win result (stars, title, score) against a win without hints | experiment | [Hint (bulb button in the level HUD)](Amaze-GO!-·-Hint-bulb-button-in-the-level-HUD) | knowledge gap |  |
-| Find which level numbers are Hard up to level 20 (purple nodes on the level path) and whether the pattern is fixed | experiment | [Hard level (purple, larger zoomable board)](Amaze-GO!-·-Hard-level-purple,-larger-zoomable-board) | knowledge gap |  |
 | Hard levels: does a tap on a red (already blocked) arrow cost a drop or do nothing? | experiment | [Drops (mistake allowance in the level HUD)](Amaze-GO!-·-Drops-mistake-allowance-in-the-level-HUD) | knowledge gap | 20261003-233756-chrono-2FYKPJ#20 changed nothing |
 | Find whether Daily Streak resets every Monday (calendar week) or only on a missed day | experiment | [Daily Streak](Amaze-GO!-·-Daily-Streak) | knowledge gap |  |
-| Find whether the in-level grid button and the home Settings Guideline toggle are one setting, and whether it stays on across levels and restarts | experiment | [Guideline toggle](Amaze-GO!-·-Guideline-toggle) | knowledge gap |  |
 | Find when the Rate Us popup comes back after wins (every N wins, once per day, or never after one dismissal) | experiment | [Rate Us](Amaze-GO!-·-Rate-Us) | knowledge gap |  |
 | Find whether win stars drop with the level time: 2 stars on a win with no mistake and no hint | experiment | [Hard level (purple, larger zoomable board)](Amaze-GO!-·-Hard-level-purple,-larger-zoomable-board) | knowledge gap |  |
 | Find whether gold arrows cleared before a quit or an out-of-lives give league points (points credited only on the win?) | experiment | [Bronze League](Amaze-GO!-·-Bronze-League) | knowledge gap |  |
 | What does Zen Mode change? Compare timer/score/drop behaviour with zen on vs off on a Hard level | experiment | [Zen Mode toggle](Amaze-GO!-·-Zen-Mode-toggle) | knowledge gap |  |
+| Find why Red level node (level 20) appeared: level 20 node is red on the path after L15 win: probably a harder tier than purple Hard | experiment | Red level node (level 20) | knowledge gap |  |
+| Run each outcome once under Red level node (level 20): Back arrow top left leaves the level for home at once, no confirmation; drops were full, no cost seen; Play still shows the same level, Win screen, Out of lives, Restart from Out of Lives popup resets the board immediately, no confirmation, no life cost, Force-stop and relaunch mid-level, Restart from the in-level gear popup (Restart board) | experiment | Red level node (level 20) | knowledge gap |  |
+| Find when the Out of Lives Continue is free vs needs an ad | experiment | [Drops (mistake allowance in the level HUD)](Amaze-GO!-·-Drops-mistake-allowance-in-the-level-HUD) | knowledge gap |  |
+| Solver taps 14 arrows with only 1 free on normal boards (L16): blocked taps lose drops; sparse-board pitch doubles (L15) | check | [Level (arrows-escape board)](Amaze-GO!-·-Level-arrows-escape-board) | from the game |  |
+| Study Red level node (level 20): open it, walk its screens and tabs, verify its cases | study | Red level node (level 20) | external |  |
+| Study Interstitial ad (after a gear-popup restart or a win): open it, walk its screens and tabs, verify its cases | study | Interstitial ad (after a gear-popup restart or a win) | external |  |
+| Study Rewarded ad for Continue (Out of Lives): open it, walk its screens and tabs, verify its cases | study | Rewarded ad for Continue (Out of Lives) | external |  |
+| Study Rewarded ad on the hint bulb (AD badge): open it, walk its screens and tabs, verify its cases | study | Rewarded ad on the hint bulb (AD badge) | external |  |
+| Find when the in-game Notifications popup comes back (every launch, daily, after N launches) and what its X does | experiment | Notification permission prompt | knowledge gap |  |
 
 ## Waiting
 
@@ -58,6 +64,11 @@ The agent cannot do these tasks until it is given a suitable phone.
 
 | Task | Closed | By | Note |
 |---|---|---|---|
+| Find what the red level 20 node is (Hard tier above purple?) and which later levels are red (cancelled) | 2026-10-05 23:11:57 | review-20261005 | duplicate: study-super-hard-level (its checklist: announce, differs, frequency of red levels) and appeared-super-hard-level cover the red L20 node |
+| Run each outcome once under Hard level (purple, larger zoomable board): Restart from the in-level gear popup (Restart board) | 2026-10-05 23:11:10 | planner | every known outcome of the base level was run under Hard level (purple, larger zoomable board) |
+| Find which level numbers are Hard up to level 20 (purple nodes on the level path) and whether the pattern is fixed | 2026-10-05 23:06:40 | 20261005-224323-chrono-2FYKPJ#50 | Purple (Hard) nodes seen on path: 5, 8, 10, 13, 15, 18; 14, 16, 17, 19 normal. Gaps alternate 3,2,3,2,3 (every 2.5 levels), next would be 20 by the rule but L20 node is RED, not purple (frame shot 77): a separate tier, registered as super-hard-level. Rule fits 5-18; 20 not verified as Hard, 21+ unseen. |
+| Find whether the in-level grid button and the home Settings Guideline toggle are one setting, and whether it stays on across levels and restarts | 2026-10-05 22:53:56 | 20261005-224323-chrono-2FYKPJ#34 | Not one persistent setting. In-level grid button turned lines on in L14; Settings Guideline row then showed on (Zen also showed on, unexpectedly). But reopening the same level showed no lines, and after force-stop restart Settings showed Guideline and Zen both on while an earlier zen-off had been set: Settings toggles look like they show default on and do not mirror the in-level state; in-level guideline resets per level entry. Both toggled off by hand at the end; L14 next entry had no lines. |
+| Find whether a free Continue after Out of Lives lowers the win result (stars, title, score, accuracy) against a clean win | 2026-10-05 22:53:50 | 20261005-224323-chrono-2FYKPJ#34 | Continue win L14: Comeback Win! title, 2 stars, accuracy 92%, 4 mistakes, score 1176. Clean wins L13 Hard: Lightning Fast 3 stars. Earlier L4 with 1 mistake without Continue was Perfect (stars to check). Title changes to Comeback Win; stars 2 but 4 mistakes confound: whether stars drop beyond mistake count needs a no-Continue win with 4+ mistakes (not possible, 3 drops). |
 | Zen Mode: what does the toggle change in a level? | 2026-10-05 14:55:33 | 20261005-144428-chrono-2FYKPJ#36 | Normal L12 with Zen on: same HUD (3 drops, hint, theme, guideline button), a blocked tap still cost a drop, normal win card (2 stars, 1 mistake, Time and Score shown). No visible effect on a Normal level; the follow-up on a Hard level is exp-zen-effect |
 | Study Zen Mode toggle: open it, walk its screens and tabs, verify its cases | 2026-10-05 14:53:17 | 20261005-144428-chrono-2FYKPJ#39 | Zen toggle persists, free; L12 played with it on: no visible difference, blocked tap still cost a drop |
 | Study Settings: each option once (Sound, Vibration, Music, Feedback, Privacy, Terms links), set back after | 2026-10-05 14:49:21 | 20261005-144428-chrono-2FYKPJ#25 | All toggles flipped and restored; Feedback = Helpshift help center; Privacy/Terms open Chrome on oakevergames.com |
@@ -75,7 +86,6 @@ The agent cannot do these tasks until it is given a suitable phone.
 | Write the arrows-escape solver (read arrows and heads from panned frames, free-ray test, ordered removal) and win Hard level 8 with it using no hints | 2026-10-05 01:27:24 | 20261005-012010-chrono-2FYKPJ#16 | Hard L8 won with the solver, no hints, 0 mistakes, 3 stars, 2.6 min logged (01:30 in-game), 6 solve rounds. The L8 board fit the screen at 35 px pitch (no panning); pitch search lowered to 26 px. |
 | Make the arrows-escape solver read normal boards (level 6 on): per-level grid pitch (about 61 px at 1080 on L6), arrow heads at the smaller pitch, mask the bottom-right guideline button; then play L6-L7 with solve --run | 2026-10-05 01:24:15 | 20261005-012010-chrono-2FYKPJ#9 | Fixed: pitch refined to 0.05 px (61.15 on L6, ~45 px on L7), head tip probe moved from 0.24 to 0.15 pitch (the triangle tip is only 0.23 pitch ahead of the node), guideline button masked as a white disc (its nodes unobserved). L6: 28 arrows, 2 rounds, 1.8 min, 3 stars. L7: 54 arrows, 4 rounds, 1.5 min, 3 stars, 0 mistakes. |
 | Guideline on: find what it draws on a board (nothing visible on idle level 3; try tapping a blocked/free arrow, larger levels) | 2026-10-05 01:20:42 | 20261005-010045-chrono-2FYKPJ#94 | The in-level grid button (bottom right, from level 6) turns the guideline on: a light tan line along every arrow's exit ray from its head to the screen edge; off again on the second tap (#95). Level 3 showed nothing because the in-level button and lines appear only from level 6 |
-| Run each outcome once under Hard level (purple, larger zoomable board): Win screen | 2026-10-04 00:33:35 | planner | every known outcome of the base level was run under Hard level (purple, larger zoomable board) |
 | Daily Streak day 2: win one level tomorrow and record the streak screen, the counter and any reward | 2026-10-04 00:33:24 | 20261004-001551-chrono-2FYKPJ#109 | Day 2 (Sun 4 Oct, first win of the day = Hard L5): streak screen before the win screen shows 2, SAT and SUN checked, text 'Well done! Your consistency is impressive.', Continue; no reward shown |
 | Does Hint run out (count or ad) after N uses? Used 8 on Hard L5 with no limit seen; check on Normal level and on win screen hints-used counter | 2026-10-04 00:33:24 | 20261004-001551-chrono-2FYKPJ#109 | About 55 hint uses on Hard L5 in one level: no counter, price, ad or popup ever; the bulb does not run out on Hard. Normal levels stay with exp-hint-on-normal |
 | Win Hard level 5 with pinch-zoom and record how Hard differs from Normal (board, drops, score, win screen), and which levels are Hard (5, 8, ...) | 2026-10-04 00:30:49 | 20261004-001551-chrono-2FYKPJ#110 | Won L5 with hint+pan (no pinch). Hard: purple label, huge board, 3 drops, Great Start result, 895 score, levels 5 and 8 are Hard. |
