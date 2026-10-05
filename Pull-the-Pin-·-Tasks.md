@@ -1,4 +1,4 @@
-*Live: generated from the newest sessions on chrono at 2026-10-05 01:53. The reviewed copy in the repository ([`wiki/com.maroieqrwlk.unpin/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.maroieqrwlk.unpin/tasks.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-05 12:10. The reviewed copy in the repository ([`wiki/com.maroieqrwlk.unpin/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.maroieqrwlk.unpin/tasks.md)) comes with the nightly dream.*
 
 # Tasks: Pull the Pin
 
@@ -12,7 +12,7 @@ Goals: study 14, unlock 8, experiment 15 · maps: level 3 — 6 new
 
 Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Pull-the-Pin-·-How-to-play)): **pin-pull** — mastered, solver, levels won 16, typical 1.2 min
 
-Google Play version: **241.5.2** (checked 2026-10-05 00:13:01) · analyzed version: **241.5.2** · FTUE from a fresh install: **2026-10-03**
+Google Play version: **241.5.2** (checked 2026-10-05 07:10:09) · analyzed version: **241.5.2** · FTUE from a fresh install: **2026-10-03**
 
 Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.maroieqrwlk.unpin/research.yaml) by `sw.py render`; do not edit by hand. Feature map: [features.md](Pull-the-Pin-·-Features).
 

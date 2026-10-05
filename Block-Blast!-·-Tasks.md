@@ -1,4 +1,4 @@
-*Live: generated from the newest sessions on chrono at 2026-10-05 02:01. The reviewed copy in the repository ([`wiki/com.block.juggle/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.block.juggle/tasks.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-05 12:10. The reviewed copy in the repository ([`wiki/com.block.juggle/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.block.juggle/tasks.md)) comes with the nightly dream.*
 
 # Tasks: Block Blast!
 
@@ -12,7 +12,7 @@ Goals: study 12, experiment 20 · maps: classic best 327 — 16 new
 
 Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Block-Blast!-·-How-to-play)): **classic** — studying, solver, levels won 0; **adventure** — mastered, solver, levels won 5, typical 3.1 min
 
-Google Play version: **10.8.0** (checked 2026-10-05 00:13:01) · analyzed version: **10.8.1** · FTUE from a fresh install: **never**
+Google Play version: **10.8.0** (checked 2026-10-05 07:10:09) · analyzed version: **10.8.1** · FTUE from a fresh install: **never**
 
 Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.block.juggle/research.yaml) by `sw.py render`; do not edit by hand. Feature map: [features.md](Block-Blast!-·-Features).
 

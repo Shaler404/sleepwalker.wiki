@@ -1,14 +1,14 @@
-*Live: generated from the newest sessions on chrono at 2026-10-05 08:32. The reviewed copy in the repository ([`wiki/com.oakever.akari/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.akari/tasks.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-05 12:10. The reviewed copy in the repository ([`wiki/com.oakever.akari/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.akari/tasks.md)) comes with the nightly dream.*
 
 # Tasks: MeowTrail
 
-Status: **▶️ active** — ready now: 13
+Status: **▶️ active** — ready now: 15
 
 Mode: **goals** — work through the session goals in order; play levels only as far as an unlock or experiment goal needs; register anything new you notice as a feature or a goal, do not pursue it now
 
 Progress reached: **level 21** · last new feature found at: **level 21**
 
-Goals: study 2, experiment 11 · maps: level 2 — 4 new
+Goals: study 4, experiment 11 · maps: level 2 — 4 new
 
 Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](MeowTrail-·-How-to-play)): **Cat placement (Light Up rules)** — mastered, solver, levels won 20, typical 0.4 min
 
@@ -33,6 +33,8 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Interstitial ads: which level starts show one from level 21 to 30, and how the ad closes (timer, cross, what follows) | experiment | Interstitial ads | knowledge gap |  |
 | Banner ad: on which screens it shows (level, win, Home), whether it has a close cross, and whether it was on levels before 16 | experiment | Banner ad on the level screen | knowledge gap |  |
 | Look for a remove-ads offer now that ads run from level 16 (Home, Settings, win screen, after an interstitial) | experiment | [Home screen](MeowTrail-·-Home-screen) | knowledge gap |  |
+| Study Interstitial ads: open it, walk its screens and tabs, verify its cases | study | Interstitial ads | external |  |
+| Study Banner ad on the level screen: open it, walk its screens and tabs, verify its cases | study | Banner ad on the level screen | external |  |
 
 ## Waiting
 

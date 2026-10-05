@@ -1,8 +1,8 @@
-*Live: generated from the newest sessions on chrono at 2026-10-05 07:34. The reviewed copy in the repository ([`wiki/com.king.candycrushsaga/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.king.candycrushsaga/tasks.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-05 12:10. The reviewed copy in the repository ([`wiki/com.king.candycrushsaga/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.king.candycrushsaga/tasks.md)) comes with the nightly dream.*
 
 # Tasks: Candy Crush Saga
 
-Status: **▶️ active** — ready now: 28
+Status: **▶️ active** — ready now: 29
 
 Mode: **goals** — work through the session goals in order; play levels only as far as an unlock or experiment goal needs; register anything new you notice as a feature or a goal, do not pursue it now
 
@@ -48,12 +48,12 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Find what the level 4 cap (colour-bomb icon) releases and when | experiment | Candy dispenser | knowledge gap |  |
 | Study Sweet gift (launch gift): open it, walk its screens and tabs, verify its cases | study | Sweet gift (launch gift) | external |  |
 | Fish combos: swap fish with striped/wrapped/colour bomb, fish as an order, fish in a loss | experiment | Fish candy | knowledge gap |  |
+| Check lives at 5 again: 3 lives at 07:26 with timer 30 min per life; expect 5/Full about 08:30 | check | [Lives](Candy-Crush-Saga-·-Lives) | from the game |  |
 
 ## Waiting
 
 | Task | Not before | Kind | Feature |
 |---|---|---|---|
-| Check lives at 5 again: 3 lives at 07:26 with timer 30 min per life; expect 5/Full about 08:30 | 2026-10-05 08:31:52 | check | [Lives](Candy-Crush-Saga-·-Lives) |
 | Sweet gift: launch the next day and note whether the gift comes again, what it gives and at what hour (calendar or one-off) | 2026-10-06 00:30:00 | check | Sweet gift (launch gift) |
 
 ## Needs a human

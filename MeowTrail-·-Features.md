@@ -1,4 +1,4 @@
-*Live: generated from the newest sessions on chrono at 2026-10-05 08:32. The reviewed copy in the repository ([`wiki/com.oakever.akari/features.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.akari/features.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-05 12:10. The reviewed copy in the repository ([`wiki/com.oakever.akari/features.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.akari/features.md)) comes with the nightly dream.*
 
 # Features: MeowTrail
 
@@ -19,5 +19,5 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | [Notification permission prompt](MeowTrail-·-Notification-permission-prompt) | first launch, before level 1 | 🛠 in progress | 6 / 6 |  |  |
 | Hard levels | level 3 | ✅ documented | 13 / 15 | Run each outcome once under Hard levels: Back arrow leaves for Home at once, Force-stop and relaunch mid-level (1 cat placed) lands on Home with the same Level N button, no penalty seen; whether the board keeps the placed cat was not checked (exp-exit-app-board) | 1.0.2 |
 | Rate us prompt | level 9 | 🛠 in progress | 3 / 6 | Study the Rate us prompt (after level 9): stars, Rate Us, X, whether it returns |  |
-| Interstitial ads | level 21 | 🛠 in progress | 5 / 7 | Interstitial ads: which level starts show one from level 21 to 30, and how the ad closes (timer, cross, what follows) |  |
-| Banner ad on the level screen | level 21 | 🛠 in progress | 5 / 7 | Banner ad: on which screens it shows (level, win, Home), whether it has a close cross, and whether it was on levels before 16 |  |
+| Interstitial ads | level 21 | 🛠 in progress | 5 / 7 | Interstitial ads: which level starts show one from level 21 to 30, and how the ad closes (timer, cross, what follows); Study Interstitial ads: open it, walk its screens and tabs, verify its cases |  |
+| Banner ad on the level screen | level 21 | 🛠 in progress | 5 / 7 | Banner ad: on which screens it shows (level, win, Home), whether it has a close cross, and whether it was on levels before 16; Study Banner ad on the level screen: open it, walk its screens and tabs, verify its cases |  |

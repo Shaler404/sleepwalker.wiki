@@ -1,4 +1,4 @@
-*Live: generated from the newest sessions on chrono at 2026-10-05 00:46. The reviewed copy in the repository ([`wiki/com.oakever.meowdoku/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.meowdoku/tasks.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-05 12:10. The reviewed copy in the repository ([`wiki/com.oakever.meowdoku/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.meowdoku/tasks.md)) comes with the nightly dream.*
 
 # Tasks: Meowdoku: Brain Puzzle Games
 
@@ -12,7 +12,7 @@ Goals: study 11, unlock 1, experiment 8 · maps: level 127 home — 6 new
 
 Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Meowdoku-Brain-Puzzle-Games-·-How-to-play)): **Cat placement on color regions (Queens-like)** — mastered, solver, levels won 4, typical 2.4 min
 
-Google Play version: **1.18.0** (checked 2026-10-05 00:13:01) · analyzed version: **1.19.1** · FTUE from a fresh install: **never**
+Google Play version: **1.18.0** (checked 2026-10-05 07:10:09) · analyzed version: **1.19.1** · FTUE from a fresh install: **never**
 
 Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.meowdoku/research.yaml) by `sw.py render`; do not edit by hand. Feature map: [features.md](Meowdoku-Brain-Puzzle-Games-·-Features).
 

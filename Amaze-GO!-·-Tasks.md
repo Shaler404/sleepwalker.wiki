@@ -1,4 +1,4 @@
-*Live: generated from the newest sessions on chrono at 2026-10-05 01:40. The reviewed copy in the repository ([`wiki/com.oakever.arrows/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.arrows/tasks.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-05 12:10. The reviewed copy in the repository ([`wiki/com.oakever.arrows/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.arrows/tasks.md)) comes with the nightly dream.*
 
 # Tasks: Amaze GO!
 
@@ -12,7 +12,7 @@ Goals: study 6, unlock 3, experiment 15 · maps: ? — 8 new
 
 Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Amaze-GO!-·-How-to-play)): **arrows-escape** — mastered, solver, levels won 9, typical 2.3 min
 
-Google Play version: **1.32.0** (checked 2026-10-05 00:13:01) · analyzed version: **1.33.0** · FTUE from a fresh install: **never**
+Google Play version: **1.32.0** (checked 2026-10-05 07:10:09) · analyzed version: **1.33.0** · FTUE from a fresh install: **never**
 
 Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.arrows/research.yaml) by `sw.py render`; do not edit by hand. Feature map: [features.md](Amaze-GO!-·-Features).
 
