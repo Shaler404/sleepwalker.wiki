@@ -1,18 +1,18 @@
-*Live: generated from the newest sessions on chrono at 2026-10-05 12:51. The reviewed copy in the repository ([`wiki/com.oakever.arrows/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.arrows/tasks.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-05 14:55. The reviewed copy in the repository ([`wiki/com.oakever.arrows/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.arrows/tasks.md)) comes with the nightly dream.*
 
 # Tasks: Amaze GO!
 
-Status: **▶️ active** — ready now: 19
+Status: **▶️ active** — ready now: 16
 
 Mode: **goals** — work through the session goals in order; play levels only as far as an unlock or experiment goal needs; register anything new you notice as a feature or a goal, do not pursue it now
 
-Progress reached: **level 12** · last new feature found at: **level 10 hard**
+Progress reached: **level 12 zen on** · last new feature found at: **level 10 hard**
 
-Goals: study 3, unlock 3, experiment 14 · maps: ? — 8 new
+Goals: unlock 3, experiment 14 · maps: ? — 8 new
 
-Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Amaze-GO!-·-How-to-play)): **arrows-escape** — mastered, solver, levels won 11, typical 2.6 min
+Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Amaze-GO!-·-How-to-play)): **arrows-escape** — mastered, solver, levels won 12, typical 2.6 min
 
-Google Play version: **1.32.0** (checked 2026-10-05 07:10:09) · analyzed version: **1.33.0** · FTUE from a fresh install: **never**
+Google Play version: **1.32.0** (checked 2026-10-05 13:10:12) · analyzed version: **1.33.0** · FTUE from a fresh install: **never**
 
 Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.arrows/research.yaml) by `sw.py render`; do not edit by hand. Feature map: [features.md](Amaze-GO!-·-Features).
 
@@ -23,9 +23,6 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Unlock Shark Run: level 70 | unlock | [Shark Run](Amaze-GO!-·-Shark-Run) | knowledge gap | the lock seen on screen (feature --locked) |
 | Unlock Daily Challenge: level 20 | unlock | [Daily Challenge](Amaze-GO!-·-Daily-Challenge) | knowledge gap | the lock seen on screen (feature --locked) |
 | Unlock Event Countryside Capers: level 16 | unlock | [Event Countryside Capers](Amaze-GO!-·-Event-Countryside-Capers) | knowledge gap | the lock seen on screen (feature --locked) |
-| Zen Mode: what does the toggle change in a level? | experiment | [Zen Mode toggle](Amaze-GO!-·-Zen-Mode-toggle) | knowledge gap |  |
-| Study Zen Mode toggle: open it, walk its screens and tabs, verify its cases | study | [Zen Mode toggle](Amaze-GO!-·-Zen-Mode-toggle) | external |  |
-| Study Settings: each option once (Sound, Vibration, Music, Feedback, Privacy, Terms links), set back after | study | [Settings](Amaze-GO!-·-Settings) | knowledge gap |  |
 | Run each outcome once under Daily Streak: Out of lives, Restart from Out of Lives popup resets the board immediately, no confirmation, no life cost, Force-stop and relaunch mid-level | experiment | [Daily Streak](Amaze-GO!-·-Daily-Streak) | knowledge gap |  |
 | Theme picker: find whether the chosen theme stays after leaving the level and after an app restart | experiment | [Theme picker (palette icon in the level HUD)](Amaze-GO!-·-Theme-picker-palette-icon-in-the-level-HUD) | knowledge gap |  |
 | Find whether a free Continue after Out of Lives lowers the win result (stars, title, score, accuracy) against a clean win | experiment | [Level (arrows-escape board)](Amaze-GO!-·-Level-arrows-escape-board) | knowledge gap |  |
@@ -35,10 +32,10 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Hard levels: does a tap on a red (already blocked) arrow cost a drop or do nothing? | experiment | [Drops (mistake allowance in the level HUD)](Amaze-GO!-·-Drops-mistake-allowance-in-the-level-HUD) | knowledge gap | 20261003-233756-chrono-2FYKPJ#20 changed nothing |
 | Find whether Daily Streak resets every Monday (calendar week) or only on a missed day | experiment | [Daily Streak](Amaze-GO!-·-Daily-Streak) | knowledge gap |  |
 | Find whether the in-level grid button and the home Settings Guideline toggle are one setting, and whether it stays on across levels and restarts | experiment | [Guideline toggle](Amaze-GO!-·-Guideline-toggle) | knowledge gap |  |
-| Study the Profile popup: rename, avatar and frame tabs, which items are locked and how they unlock | study | Profile (name, avatar, frame) | knowledge gap |  |
 | Find when the Rate Us popup comes back after wins (every N wins, once per day, or never after one dismissal) | experiment | [Rate Us](Amaze-GO!-·-Rate-Us) | knowledge gap |  |
 | Find whether win stars drop with the level time: 2 stars on a win with no mistake and no hint | experiment | [Hard level (purple, larger zoomable board)](Amaze-GO!-·-Hard-level-purple,-larger-zoomable-board) | knowledge gap |  |
 | Find whether gold arrows cleared before a quit or an out-of-lives give league points (points credited only on the win?) | experiment | [Bronze League](Amaze-GO!-·-Bronze-League) | knowledge gap |  |
+| What does Zen Mode change? Compare timer/score/drop behaviour with zen on vs off on a Hard level | experiment | [Zen Mode toggle](Amaze-GO!-·-Zen-Mode-toggle) | knowledge gap |  |
 
 ## Waiting
 
@@ -61,6 +58,10 @@ The agent cannot do these tasks until it is given a suitable phone.
 
 | Task | Closed | By | Note |
 |---|---|---|---|
+| Zen Mode: what does the toggle change in a level? | 2026-10-05 14:55:33 | 20261005-144428-chrono-2FYKPJ#36 | Normal L12 with Zen on: same HUD (3 drops, hint, theme, guideline button), a blocked tap still cost a drop, normal win card (2 stars, 1 mistake, Time and Score shown). No visible effect on a Normal level; the follow-up on a Hard level is exp-zen-effect |
+| Study Zen Mode toggle: open it, walk its screens and tabs, verify its cases | 2026-10-05 14:53:17 | 20261005-144428-chrono-2FYKPJ#39 | Zen toggle persists, free; L12 played with it on: no visible difference, blocked tap still cost a drop |
+| Study Settings: each option once (Sound, Vibration, Music, Feedback, Privacy, Terms links), set back after | 2026-10-05 14:49:21 | 20261005-144428-chrono-2FYKPJ#25 | All toggles flipped and restored; Feedback = Helpshift help center; Privacy/Terms open Chrome on oakevergames.com |
+| Study the Profile popup: rename, avatar and frame tabs, which items are locked and how they unlock | 2026-10-05 14:46:56 | 20261005-144428-chrono-2FYKPJ#14 | Profile: avatar tab 20 avatars, frame tab 12 frames, none locked; rename via pencil+OK; Save applies to Home button |
 | Look for economy and monetization: lives or energy, coins, boosters or hints, shop, no-ads, ads after levels | 2026-10-05 12:50:49 | 20261005-124219-chrono-2FYKPJ#21 | No currency, booster price, shop, no-ads offer or ad seen through L12 (12 levels, sessions 20261003..20261005): hint is free and unlimited, Continue after Out of Lives is free, the only rewards are the league gifts for ranks 1-3, whose contents are unseen (league-end will show them) |
 | Gold arrows on boards after the league starts: do they add league points when cleared, and how many appear per level | 2026-10-05 12:50:47 | 20261005-124219-chrono-2FYKPJ#20 | 1 league point per gold arrow, credited on the win: L11 4 gold arrows 0->4 [#11, #16], L12 4 gold arrows 4->8 [#13 shot 21, #20]. The player's '5 gold on L12' was a miscount: the L12 board frame (shot 21) shows 4 gold arrows, so points = gold arrows cleared exactly |
 | Study Notification permission prompt: open it, walk its screens and tabs, verify its cases | 2026-10-05 12:48:41 | 20261005-124219-chrono-2FYKPJ#21 | Frames only from earlier session 20261003-232108#0; prompt cannot be re-triggered on progressed install; fresh re-mark task added |
