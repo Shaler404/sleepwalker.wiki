@@ -1,18 +1,18 @@
-*Live: generated from the newest sessions on chrono at 2026-10-05 15:42. The reviewed copy in the repository ([`wiki/com.maroieqrwlk.unpin/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.maroieqrwlk.unpin/tasks.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-05 23:17. The reviewed copy in the repository ([`wiki/com.maroieqrwlk.unpin/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.maroieqrwlk.unpin/tasks.md)) comes with the nightly dream.*
 
 # Tasks: Pull the Pin
 
-Status: **▶️ active** — ready now: 36
+Status: **▶️ active** — ready now: 37
 
 Mode: **goals** — work through the session goals in order; play levels only as far as an unlock or experiment goal needs; register anything new you notice as a feature or a goal, do not pursue it now
 
 Progress reached: **level 17** · last new feature found at: **level 15**
 
-Goals: study 12, unlock 6, experiment 19 · maps: level 3 — 6 new
+Goals: study 12, unlock 6, experiment 21 · maps: level 3 — 6 new
 
 Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Pull-the-Pin-·-How-to-play)): **pin-pull** — mastered, solver, levels won 19, typical 2.0 min
 
-Google Play version: **241.5.2** (checked 2026-10-05 13:10:12) · analyzed version: **241.5.2** · FTUE from a fresh install: **2026-10-03**
+Google Play version: **241.5.2** (checked 2026-10-05 22:05:43) · analyzed version: **241.5.2** · FTUE from a fresh install: **2026-10-03**
 
 Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.maroieqrwlk.unpin/research.yaml) by `sw.py render`; do not edit by hand. Feature map: [features.md](Pull-the-Pin-·-Features).
 
@@ -48,23 +48,24 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Gumball: coin spin once the balance is 375 or more; does the price rise again? Is there a cap or cooldown on Spin with video? | experiment | [Gumball machine](Pull-the-Pin-·-Gumball-machine) | knowledge gap |  |
 | Reach 15 stars in Daily tasks and claim the first gift (+74 coins) | experiment | Daily tasks | knowledge gap |  |
 | Purple ! on a level circle means a special level type (multi-stage or new mode) | experiment | [Level path header](Pull-the-Pin-·-Level-path-header) | knowledge gap |  |
-| First look at Sketchman IQ Test: open it once, record what it is and decide whether it needs a full study | study | [Sketchman IQ Test](Pull-the-Pin-·-Sketchman-IQ-Test) | knowledge gap | seen open at level 15 (locked: level 16) |
 | Run each outcome once under Win streak meter: Restart icon opens 'You can do better!' (Restart / Continue); Continue closes it; Restart plays an interstitial (skip control opened the Play Store, launch returned) then reloads only the current stage, earlier stages stay ticked; no coin cost, Back arrow returns to the map at once, no confirmation, no cost; reopening via Play keeps the multi-stage progress (stage 4 of 4), The previous session left L10 at stage 4; after the app was closed and relaunched this session, L10 opened at stage 4 with stages 1-3 ticked, Balls fell out | experiment | Win streak meter | knowledge gap |  |
 | Study the win streak: what fills the gauge, timer 8h, rewards, how it breaks | study | Win streak meter | knowledge gap |  |
-| Open the map chest (showed OPEN at 15:33, second cycle): record the prize, compare with 241 coins | check | [Map chest with timer](Pull-the-Pin-·-Map-chest-with-timer) | from the game |  |
 | Win streak gauge stayed 0 after L15+L16 wins: what fills it | experiment | Win streak meter | knowledge gap |  |
 | Find whether map character nodes are mode unlocks, not bonus levels: the granny node at L21-22 | experiment | [Bonus levels (character node)](Pull-the-Pin-·-Bonus-levels-character-node) | knowledge gap |  |
 | Reach the granny character node after level 21 and see what it opens | unlock | [Bonus levels (character node)](Pull-the-Pin-·-Bonus-levels-character-node) | knowledge gap |  |
 | Find whether the map chest timer runs during a level: read it before and after a timed level | experiment | [Map chest with timer](Pull-the-Pin-·-Map-chest-with-timer) | knowledge gap |  |
+| Study Sketchman IQ Test: win L1, IQ score, reward 250, how L2 unlocks free vs video | study | [Sketchman IQ Test](Pull-the-Pin-·-Sketchman-IQ-Test) | knowledge gap |  |
+| Find whether chest and level puzzle pieces fill the same 3x3 picture, and what Get Another (video) adds | experiment | [Puzzle piece collection](Pull-the-Pin-·-Puzzle-piece-collection) | knowledge gap |  |
+| Find what unlocks Sketchman IQ Test level 2 for free ('Keep playing to unlock free!') | experiment | [Sketchman IQ Test](Pull-the-Pin-·-Sketchman-IQ-Test) | knowledge gap |  |
 
 ## Waiting
 
 | Task | Not before | Kind | Feature |
 |---|---|---|---|
-| Skip a day of Daily Rewards and check if the calendar resets | 2026-10-05 21:48:44 | check | [Daily Rewards](Pull-the-Pin-·-Daily-Rewards) |
 | Find when the next Daily Rewards day opens: UTC midnight (02:00 local, UTC+2) | 2026-10-06 00:20:00 | experiment | [Daily Rewards](Pull-the-Pin-·-Daily-Rewards) |
 | Daily tasks after local midnight: which tasks renew, are unclaimed stars or gifts kept | 2026-10-06 00:30:00 | check | Daily tasks |
 | Skip one whole local day of Daily tasks and see what is lost (unclaimed stars, gifts, task list) | 2026-10-07 00:30:00 | check | Daily tasks |
+| Daily Rewards after a missed day: with day 4 claimed on 6 Oct, launch no earlier than 8 Oct 02:05 local and see if the calendar resets to day 1 or offers day 5 | 2026-10-08 02:05:00 | check | [Daily Rewards](Pull-the-Pin-·-Daily-Rewards) |
 | Pull Fest league: record the end-of-period rewards and reset when Time Left (6d 1h on 2026-10-04 01:00) runs out | 2026-10-10 02:00:00 | check | [Pull Fest Ranking (Bronze League)](Pull-the-Pin-·-Pull-Fest-Ranking-Bronze-League) |
 | Check whether pins and golden pins reset when the league week ends (5d 1h left on 2026-10-05 01:50) | 2026-10-10 04:00:00 | check | [Golden pins (league score)](Pull-the-Pin-·-Golden-pins-league-score) |
 
@@ -81,6 +82,10 @@ The agent cannot do these tasks until it is given a suitable phone.
 
 | Task | Closed | By | Note |
 |---|---|---|---|
+| Daily Rewards: open the game on 2026-10-07 or later without opening it on 2026-10-06, check if the calendar resets to day 1 (day 3 claimed 2026-10-05) (cancelled) | 2026-10-05 23:16:57 | review-20261005 | conflicts with exp-daily-rewards-utc-reset and daily-tasks-next-day, which need launches on 6 Oct; replaced by daily-rewards-missed-shared, which shares the skipped 7 Oct with daily-tasks-missed |
+| Skip a day of Daily Rewards and check if the calendar resets (cancelled) | 2026-10-05 23:14:37 | 20261005-230946-chrono-2FYKPJ#10 | cannot skip a day within one session; day 3 claimed today, no popup at launch; replaced by daily-rewards-missed-check (not before 2026-10-07) |
+| Open the map chest (showed OPEN at 15:33, second cycle): record the prize, compare with 241 coins | 2026-10-05 23:14:29 | 20261005-230946-chrono-2FYKPJ#10 | Second cycle chest: Congrats! You collected a chest > tap > Puzzle Piece Found! (centre piece of a 3x3 pancake puzzle), not coins (first chest: 241 coins). Options: Get Another (video) or Tap to continue. Coins unchanged at 1781. Timer restarted at about 15:00 (14m29s seen). Prize varies between coins and puzzle pieces. |
+| First look at Sketchman IQ Test: open it once, record what it is and decide whether it needs a full study | 2026-10-05 23:13:11 | 20261005-230946-chrono-2FYKPJ#6 | Mode in All You Can Play (NEW card, Level 1, IQ Level gauge ???). Grid of numbered Sketchman levels: L1 open, Reward 250 coins; L2+ 'Keep playing to unlock free!' or UNLOCK & PLAY by video. Board = pin-pull variant (hourglass, 7 pins, one cup with % fill) with an IQ Score gauge starting at 25. X asks Leave/Stay (progress lost); leaving gave an interstitial then main L18. Needs a full study: win flow, IQ score growth, free unlock rule, video unlock. |
 | Add L17 (hard skull level) to the pin-pull solver library from the hand order won in 20261005-151039-chrono-2FYKPJ (cancelled) | 2026-10-05 15:42:12 | 20261005-151039-chrono-2FYKPJ#33 | lab work, not a play goal: L17 is behind the progress; the inbox handoff already asks to add it to the solver library |
 | Find what starts the win streak count: it showed 0 after 2 wins (L15, L16); win L18-L20 in a row without a loss or quit and read the gauge after each (cancelled) | 2026-10-05 15:42:11 | 20261005-151039-chrono-2FYKPJ#37 | duplicate of exp-win-streak-counter set in the session |
 | Unlock Bonus levels (character node): reach the node after level 16 (cancelled) | 2026-10-05 15:41:32 | 20261005-151039-chrono-2FYKPJ#17 | Node after L16 passed: it was the IQ Test mode marker; lock moved to the granny node at L21 |
@@ -127,7 +132,3 @@ The agent cannot do these tasks until it is given a suitable phone.
 | Study Bronze League leaderboard: open it, walk its screens and tabs, verify its cases (cancelled) | 2026-10-03 21:26:40 | review-20261003 | Duplicate: Bronze League is the pull-fest league (pull-fest is named 'Pull Fest Ranking (Bronze League)'; same timer and pins score) [20261003-211035-chrono-2FYKPJ#15]; study it under study-pull-fest |
 | Study the win coin multiplier: on which win screens it appears, how the moving x2-x5 bar picks the factor, and the close path | 2026-10-03 21:23:50 | 20261003-211035-chrono-2FYKPJ#23 | Seen on the L10 multi stage win after puzzle piece and league screens: base +19, bar x2-x5 sweeps, factor locks on tap (x5=95). Credit after the video not verified: the ad end card hung and the restart reverted the win; exp-multiplier-credit added |
 | Study Bonus levels (character node): open it, walk its screens and tabs, verify its cases | 2026-10-03 21:12:23 | 20261003-211035-chrono-2FYKPJ#4 | Not studiable at L10: node after L16 is inert when tapped; lock recorded at 16 so the planner sets the unlock goal; study it after L16 is won |
-| Study the jar icon on the map: open it, record what it holds, how it fills and what it gives | 2026-10-03 21:12:08 | 20261003-211035-chrono-2FYKPJ#3 | Jar icon = 'All You Can Play!' modes menu; 5 locked modes registered (L16,21,22,30,50); no filling or reward; tap on locked card does nothing; badge clears on first open |
-| Find whether interstitial or rewarded ads come after level wins | 2026-10-03 21:07:51 | 20261003-203702-chrono-2FYKPJ#42 | Interstitial video after every win from L6 on (L6, L7, L8, L9), on Tap to continue; feature interstitial |
-| First look at Gift unlock progress bar: open it once, record what it is and decide whether it needs a full study | 2026-10-03 21:07:51 | 20261003-203702-chrono-2FYKPJ#46 | Gift bar filled at L9: gift box opened = cup skin Space, Get Another One (video); a skin-reward bar, study via study-collections |
-| Look for a shop, skins or daily rewards (genre checklist) while playing to level 10 | 2026-10-03 21:07:50 | 20261003-203702-chrono-2FYKPJ#60 | By level 10: Daily Rewards (map, 2nd Play after L3), Collections with skins (Themes, Trails, Walls, Pins, Balls) and gumball machine from the map box button; no IAP shop besides No Ads |
