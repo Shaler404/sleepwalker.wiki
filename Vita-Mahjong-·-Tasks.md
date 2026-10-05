@@ -1,16 +1,16 @@
-*Live: generated from the newest sessions on chrono at 2026-10-05 13:36. The reviewed copy in the repository ([`wiki/com.vitastudio.mahjong/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.vitastudio.mahjong/tasks.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-05 14:03. The reviewed copy in the repository ([`wiki/com.vitastudio.mahjong/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.vitastudio.mahjong/tasks.md)) comes with the nightly dream.*
 
 # Tasks: Vita Mahjong
 
-Status: **▶️ active** — ready now: 33
+Status: **▶️ active** — ready now: 34
 
 Mode: **goals** — work through the session goals in order; play levels only as far as an unlock or experiment goal needs; register anything new you notice as a feature or a goal, do not pursue it now
 
-Progress reached: **level 20 (Hard), L19 won** · last new feature found at: **level 20 (Hard), L19 won**
+Progress reached: **level 21 (Hard L20 won)** · last new feature found at: **level 21 (Hard L20 won)**
 
-Goals: study 15, unlock 1, experiment 17 · maps: level 19 (restored by Sync Data) — 11 new
+Goals: study 14, unlock 1, experiment 19 · maps: level 19 (restored by Sync Data) — 11 new
 
-Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Vita-Mahjong-·-How-to-play)): **core-match** — broken, solver, levels won 1, typical 14.9 min
+Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Vita-Mahjong-·-How-to-play)): **core-match** — broken, solver, levels won 2, typical 16.2 min
 
 Google Play version: **3.40.1** (checked 2026-10-05 13:10:12) · analyzed version: **3.40.1** · FTUE from a fresh install: **never**
 
@@ -20,10 +20,9 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 
 | Task | Kind | Feature | Source | Note |
 |---|---|---|---|---|
-| Find why Level avatar frames appeared: earned at level milestones: a frame badged 10 is owned at level 19, so likely one frame per 10 levels | experiment | [Level avatar frames](Vita-Mahjong-·-Level-avatar-frames) | knowledge gap |  |
 | What Auto Complete does at the end of a level | experiment | [Auto Complete](Vita-Mahjong-·-Auto-Complete) | knowledge gap |  |
 | Unlock Name colors: 8 achievement points for color 2 | unlock | [Name colors](Vita-Mahjong-·-Name-colors) | knowledge gap | the lock seen on screen (feature --locked) |
-| Run each outcome once under Hard level: Win, Restart in the Out of space window, Force-stop after one pair cleared (IQ 40.4), Out of space | experiment | [Hard level](Vita-Mahjong-·-Hard-level) | knowledge gap |  |
+| Run each outcome once under Hard level: Restart in the Out of space window, Force-stop after one pair cleared (IQ 40.4) | experiment | [Hard level](Vita-Mahjong-·-Hard-level) | knowledge gap |  |
 | Which home buttons appear as levels go up (shop, daily, events)? | experiment | [Home screen](Vita-Mahjong-·-Home-screen) | knowledge gap |  |
 | Study Loading screen: open it, walk its screens and tabs, verify its cases | study | [Loading screen](Vita-Mahjong-·-Loading-screen) | external |  |
 | Study Profile: open it, walk its screens and tabs, verify its cases | study | [Profile](Vita-Mahjong-·-Profile) | external |  |
@@ -43,22 +42,25 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Find why IQ bonus tiles appeared: tiles with a blue IQ+N banner (IQ+6, IQ+9 on L19, frames 6, 19); seen from level 8 in 20260930-225122 (IQ+10), first level not seen | experiment | IQ bonus tiles | knowledge gap |  |
 | Study IQ bonus tiles: match an IQ+N tile pair and record how much the IQ score grows | experiment | IQ bonus tiles | knowledge gap |  |
 | Find what Revive in the Out of space window costs (badge 5: a rewarded video or free revives) | experiment | [Tray mahjong level](Vita-Mahjong-·-Tray-mahjong-level) | knowledge gap |  |
-| Run each outcome once under Daily Victories streak: Restart in the Out of space window, Force-stop after one pair cleared (IQ 40.4), Out of space | experiment | Daily Victories streak | knowledge gap |  |
+| Run each outcome once under Daily Victories streak: Restart in the Out of space window, Force-stop after one pair cleared (IQ 40.4) | experiment | Daily Victories streak | knowledge gap |  |
 | Study Daily Victories: chests at 10/20/30, earn leaves by winning daily | study | Daily Victories streak | knowledge gap |  |
 | Daily Victories: see what the 10-day chest gives (a tap on the chest shows nothing) | experiment | Daily Victories streak | knowledge gap |  |
-| Win Hard Level 20: its win screen and reward vs the base; then L21 and whether Hard repeats every 10 levels | study | [Hard level](Vita-Mahjong-·-Hard-level) | knowledge gap |  |
-| Study Level progress chest: open it, walk its screens and tabs, verify its cases | study | Level progress chest | external |  |
-| Open the level progress chest: win Level 20 and mark what the chest gives and how the bar restarts | experiment | Level progress chest | knowledge gap |  |
 | See what Shuffle and Undo offer at 0 (as Hint: a video for 2?) | experiment | [Boosters: Shuffle, Hint, Undo](Vita-Mahjong-·-Boosters-Shuffle,-Hint,-Undo) | knowledge gap |  |
 | Find why Picture tiles (framed art, zodiac, blank card) appeared: ordinary pairs among tile faces; framed art first noted on L12-L19 | experiment | Picture tiles (framed art, zodiac, blank card) | knowledge gap |  |
 | Study Picture tiles (framed art, zodiac, blank card): open it, walk its screens and tabs, verify its cases | study | Picture tiles (framed art, zodiac, blank card) | external |  |
-| First look at Leagues: open it once, record what it is and decide whether it needs a full study | study | [Leagues](Vita-Mahjong-·-Leagues) | knowledge gap | seen open at level 20 (Hard), L19 won (locked: not read on screen) |
+| Hard every 10 levels: check that Level 30 is Hard (and L22-29 are not) | experiment | [Hard level](Vita-Mahjong-·-Hard-level) | knowledge gap |  |
+| Study spinning tiles (L21): how the spin works, what stops it | study | Spinning tiles | knowledge gap |  |
+| Solver: read the 5th tile set (white faces, blue backs, Hard L20 of session 133525) - it read 'purple' and found no pair on shots 00005-00045 | experiment | [Tray mahjong level](Vita-Mahjong-·-Tray-mahjong-level) | knowledge gap |  |
+| Study Leagues: open the home badge, mark the full board and the rewards per rank, promotion and relegation | study | [Leagues](Vita-Mahjong-·-Leagues) | knowledge gap |  |
+| Study Combo: what breaks the streak (a pause, a tray tile), whether a tier gives anything beyond the win-screen number, its first level | experiment | Combo streak | knowledge gap |  |
+| Rate Us prompt: after closing it with X, does it come back on later wins (which level)? | experiment | Rate us button | knowledge gap |  |
 
 ## Waiting
 
 | Task | Not before | Kind | Feature |
 |---|---|---|---|
 | Daily Victories: win a level tomorrow and see whether the streak shows 2 and how a missed day looks — day 1 of 2 | 2026-10-06 07:59:09 | daily | Daily Victories streak |
+| Leagues: after the period ends (about 24h from 13:56 on 2026-10-05) mark the results screen, the reward and the new league | 2026-10-06 14:00:00 | check | [Leagues](Vita-Mahjong-·-Leagues) |
 | Daily Victories: win a level tomorrow and see whether the streak shows 2 and how a missed day looks — day 2 of 2 | 2026-10-07 07:59:09 | daily | Daily Victories streak |
 
 ## Needs a human
@@ -74,6 +76,11 @@ The agent cannot do these tasks until it is given a suitable phone.
 
 | Task | Closed | By | Note |
 |---|---|---|---|
+| First look at Leagues: open it once, record what it is and decide whether it needs a full study | 2026-10-05 14:02:36 | 20261005-133525-chrono-2FYKPJ#41 | Leagues: Bronze of 5 tiers, groups of 50, 福 tiles = points (Hard x2), ~24h period, home badge entry; needs a full study (rewards, end of period) |
+| Find why Level avatar frames appeared: earned at level milestones: a frame badged 10 is owned at level 19, so likely one frame per 10 levels | 2026-10-05 14:02:17 | planner | the trigger is recorded as a fact: the level chest at L20 gave a 'Level 20' avatar frame: frames come from the 10-level chests [20261005-133525-chrono-2FYKPJ#46] |
+| Study Level progress chest: open it, walk its screens and tabs, verify its cases | 2026-10-05 14:02:17 | 20261005-133525-chrono-2FYKPJ#47 | All checklist items closed: earned per won level, chest every 10 levels, L20 contents Hint/frame/Undo, Collect x2 by video |
+| Open the level progress chest: win Level 20 and mark what the chest gives and how the bar restarts | 2026-10-05 14:02:14 | 20261005-133525-chrono-2FYKPJ#46 | Bar filled on the L20 win (one segment per won level, chest at the 10th); chest gave Hint x1, Level-20 avatar frame, Undo x1 (Collect x2 by rewarded video); bar resets to 'Reach Level 30' [20261005-133525-chrono-2FYKPJ#45-47] |
+| Win Hard Level 20: its win screen and reward vs the base; then L21 and whether Hard repeats every 10 levels | 2026-10-05 13:56:50 | 20261005-133525-chrono-2FYKPJ#49 | Hard L20 won (steps ~5-46): post-win order = league standing (rank 18, +8 福 since Hard tag x2) > notification pitch > Daily Victories panel > win screen 'Legendary!' with 'You cleared HARD level so fast' (Time/IQ/Combo) > Rate Us > level chest (Hint, L20 avatar frame, Undo; Collect x2 by video). Next chest 'Reach Level 30'. L21 is a normal level (orange button, no Hard) with a new element: spinning tiles. Hard seen at L10 and L20: every 10 levels is likely, L30 to confirm (task hard-l30). |
 | Find why Leagues appeared: not seen on the home screen at level 19; the Achievements screen lists League Reached and 1st-place finishes, so leagues open later, probably at a level threshold | 2026-10-05 13:36:02 | planner | the trigger is recorded as a fact: popup on the first launch after winning L19 (progress level 20 Hard) [20261005-133525-chrono-2FYKPJ#0] |
 | Unlock Leagues: not shown; guess about level 30 | 2026-10-05 13:36:02 | planner | seen open at level 20 (Hard), L19 won |
 | Study Face-down backs (flip tiles): open it, walk its screens and tabs, verify its cases (cancelled) | 2026-10-05 13:35:54 | review-20261005 | Duplicate: face-down-backs is the face-down-tiles feature (documented) registered again by session 20261005-133404-chrono-2FYKPJ#0 |
