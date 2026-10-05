@@ -1,16 +1,16 @@
-*Live: generated from the newest sessions on chrono at 2026-10-05 23:52. The reviewed copy in the repository ([`wiki/com.oakever.arrows/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.arrows/tasks.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-06 01:56. The reviewed copy in the repository ([`wiki/com.oakever.arrows/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.arrows/tasks.md)) comes with the nightly dream.*
 
 # Tasks: Amaze GO!
 
-Status: **▶️ active** — ready now: 22
+Status: **▶️ active** — ready now: 24
 
 Mode: **goals** — work through the session goals in order; play levels only as far as an unlock or experiment goal needs; register anything new you notice as a feature or a goal, do not pursue it now
 
-Progress reached: **level 17 continue-ad test** · last new feature found at: **level 15 hard retry**
+Progress reached: **level 17 continue-ad test** · last new feature found at: **level 17 continue-ad test**
 
-Goals: study 3, unlock 2, experiment 18 · maps: ? — 8 new
+Goals: study 1, unlock 2, experiment 22 · maps: ? — 8 new
 
-Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Amaze-GO!-·-How-to-play)): **arrows-escape** — broken, solver, levels won 17, typical 5.5 min
+Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Amaze-GO!-·-How-to-play)): **arrows-escape** — broken, solver, levels won 17, typical 5.5 min; **worms-escape** — studying, manual, levels won 1, typical 4.5 min
 
 Google Play version: **1.32.0** (checked 2026-10-05 22:05:43) · analyzed version: **1.33.0** · FTUE from a fresh install: **never**
 
@@ -36,19 +36,21 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Run each outcome once under Red level node (level 20): Back arrow top left leaves the level for home at once, no confirmation; drops were full, no cost seen; Play still shows the same level, Win screen, Out of lives, Restart from Out of Lives popup resets the board immediately, no confirmation, no life cost, Force-stop and relaunch mid-level, Restart from the in-level gear popup (Restart board) | experiment | Red level node (level 20) | knowledge gap |  |
 | Find when the Out of Lives Continue is free vs needs an ad | experiment | [Drops (mistake allowance in the level HUD)](Amaze-GO!-·-Drops-mistake-allowance-in-the-level-HUD) | knowledge gap |  |
 | Study Red level node (level 20): open it, walk its screens and tabs, verify its cases | study | Red level node (level 20) | external |  |
-| Study Rewarded ad on the hint bulb (AD badge): open it, walk its screens and tabs, verify its cases | study | Rewarded ad on the hint bulb (AD badge) | external |  |
 | Find when the in-game Notifications popup comes back (every launch, daily, after N launches) and what its X does | experiment | Notification permission prompt | knowledge gap |  |
-| Run each outcome once under Event Countryside Capers: Back arrow top left leaves the level for home at once, no confirmation; drops were full, no cost seen; Play still shows the same level, Win screen, Out of lives, Restart from Out of Lives popup resets the board immediately, no confirmation, no life cost, Force-stop and relaunch mid-level, Restart from the in-level gear popup (Restart board) | experiment | [Event Countryside Capers](Amaze-GO!-·-Event-Countryside-Capers) | knowledge gap |  |
-| Study Event Countryside Capers: (i) rules, event levels, timer, rewards | study | [Event Countryside Capers](Amaze-GO!-·-Event-Countryside-Capers) | knowledge gap |  |
+| Run each outcome once under Event Countryside Capers: Out of lives, Restart from Out of Lives popup resets the board immediately, no confirmation, no life cost, Force-stop and relaunch mid-level, Restart from the in-level gear popup (Restart board) | experiment | [Event Countryside Capers](Amaze-GO!-·-Event-Countryside-Capers) | knowledge gap |  |
 | Interstitials skip a win soon after a rewarded ad and start at about L15 | experiment | Interstitial ad (after a gear-popup restart or a win) | knowledge gap |  |
 | Look for a Remove Ads offer, shop or VIP now that interstitials run (from L15) | experiment | Interstitial ad (after a gear-popup restart or a win) | knowledge gap |  |
+| Finish a league period in the top 3 to see the gift reward | experiment | Silver League | knowledge gap |  |
+| Countryside Caper: is there any reward or end? Hypothesis: a reward appears only when the whole path (~28 levels) is cleared, and the event has no timer | experiment | [Event Countryside Capers](Amaze-GO!-·-Event-Countryside-Capers) | knowledge gap |  |
+| Adapt the arrows solver to the Countryside Caper worm boards (beads, eyed heads, tapered tails; L2 is ~28x28 and zooms out to fit after a resume) | experiment | [Event Countryside Capers](Amaze-GO!-·-Event-Countryside-Capers) | knowledge gap |  |
+| Why was the L17 win of 20261005-233140 not saved? Hypothesis: the session ended on the win card or its interstitial before the game wrote progress | experiment | [Level (arrows-escape board)](Amaze-GO!-·-Level-arrows-escape-board) | knowledge gap |  |
 
 ## Waiting
 
 | Task | Not before | Kind | Feature |
 |---|---|---|---|
-| Open the Bronze League after its first period ends: results screen, rank reward, promotion | 2026-10-06 01:35:50 | check | [Bronze League](Amaze-GO!-·-Bronze-League) |
 | Daily Streak: find what a missed day does to the streak (reset, a save offer and its price) | 2026-10-06 09:00:00 | experiment | [Daily Streak](Amaze-GO!-·-Daily-Streak) |
+| Open the Silver League after its first period ends: end card, rank, promotion or demotion, any reward; and the points a gold arrow gives in Silver | 2026-10-07 01:40:00 | check | Silver League |
 
 ## Needs a human
 
@@ -64,6 +66,9 @@ The agent cannot do these tasks until it is given a suitable phone.
 
 | Task | Closed | By | Note |
 |---|---|---|---|
+| Study Event Countryside Capers: (i) rules, event levels, timer, rewards | 2026-10-06 01:53:17 | 20261006-013740-chrono-2FYKPJ#42 | Path screen (nodes 1..~28, no rewards, no timer), (i) = join popup only, in-level worm skin (hearts, AD hint), win flow (Daily Streak -> green win card with one Continue -> interstitial), win advances the path one node, quit keeps the board (Continue Level N). Open: timer/end (none shown anywhere), rewards (none shown on path or win card), progress after a loss -> tasks exp-caper-end-reward and outcomes-countryside-capers. |
+| Study Rewarded ad on the hint bulb (AD badge): open it, walk its screens and tabs, verify its cases | 2026-10-06 01:52:15 | 20261006-013740-chrono-2FYKPJ#39 | AD bulb tap starts a rewarded video at once (no offer screen). Use 1 (event L2): single video, no close in ~35 s, opened the Play Store by itself at ~45 s, launch returned with the hint applied (board pans to a free worm, green exit line). Use 2 in the same level: 2-ad pod, 'Reward granted X' top right at ~30 s, hint applied. Every hint needs its own ad; badge stays AD. |
+| Open the Bronze League after its first period ends: results screen, rank reward, promotion | 2026-10-06 01:39:52 | 20261006-013740-chrono-2FYKPJ#7 | Bronze League End card on launch (01:37, 2026-10-06): 'Ranked 8, promoted to Silver level!' (rank 8 with 8 points), Tap to Continue -> 'You have joined the Silver League!' intro (Start opens the current level L17). No reward for rank 8 (gifts only on ranks 1-3, their content not shown; gift taps do nothing). Silver League: 24 h timer, 6 rows at start (5 bots at 4 pts, player 0). New feature silver-league registered. |
 | Study Interstitial ad (after a gear-popup restart or a win): open it, walk its screens and tabs, verify its cases | 2026-10-05 23:48:19 | 20261005-233140-chrono-2FYKPJ#49 | Marked screen (video with skip icon top left, app card, (i)), end card (Play Now, no X after 45 s), Back closes it to the win card with the win kept. Shown after the L16 win by itself ~3 s after the win card; not after the L17 win that followed a rewarded Continue (cooldown hypothesis: exp-interstitial-cooldown). |
 | Study Rewarded ad for Continue (Out of Lives): open it, walk its screens and tabs, verify its cases | 2026-10-05 23:48:19 | 20261005-233140-chrono-2FYKPJ#49 | L17 Out of Lives (3 deliberate blocked taps): Continue with video icon -> a 2-ad pod ('Ad 1 of 2', then a second video), ~35 s, end card with 'X Reward granted' top left; X returns to the board with 3 drops, board kept, blocked arrows stay red. Level then won by the solver: Clutch Comeback! 2 stars. |
 | Solver taps 14 arrows with only 1 free on normal boards (L16): blocked taps lose drops; sparse-board pitch doubles (L15) | 2026-10-05 23:40:30 | 20261005-233140-chrono-2FYKPJ#23 | L16 won (Last Life Win!, 1 star, 2 mistakes) with the lab chain budget: round 4 (5 free + 4 chained) lost 2 drops. Frames 11-12: the round's first tap, on a free arrow (the hooked left-pointing arrow at col 463), was IGNORED (no red, still on the board), and the two taps that depended on it turned red (2 drops). Cause = ignored taps on free parents, not a logic error. Rounds 5-17 tapped only free arrows: no drop lost, level done in 3.6 min. Fix: chain budget forced to 0 in solvers/arrows-escape.py. Pitch stayed right all level (memory pitch). Verify on L17. |
@@ -111,5 +116,3 @@ The agent cannot do these tasks until it is given a suitable phone.
 | Study Guideline toggle: open it, walk its screens and tabs, verify its cases | 2026-10-03 23:23:20 | 20261003-232108-chrono-2FYKPJ#13 | Toggle in home settings only, persists; no visible effect on idle level 3; experiment added |
 | Study Save Your Progress (cloud save): open it, walk its screens and tabs, verify its cases | 2026-10-03 23:23:20 | 20261003-232108-chrono-2FYKPJ#13 | Settings > Save Your Progress opens popup with Facebook/Google sign-in, Delete Account, X; observed only |
 | Find why Zen Mode toggle appeared: setting toggle, off by default; effect unknown | 2026-10-03 20:05:16 | planner | the trigger is recorded as a fact: present in Settings on the first visit after a fresh install (progress cloud-restored to level 3) [20261003-200141-chrono-2FYKPJ#5] |
-| Find why Guideline toggle appeared: setting toggle, off by default; probably grid guide on board | 2026-10-03 20:05:16 | planner | the trigger is recorded as a fact: present in Settings on the first visit after a fresh install (progress cloud-restored to level 3) [20261003-200141-chrono-2FYKPJ#5] |
-| Map the game: play until the main menu and every entry point is visible; list each entry point as open (a study goal), locked with its unlock condition (an unlock goal) or unclear (an experiment) | 2026-10-03 20:03:42 | 20261003-200141-chrono-2FYKPJ#6 | Home: carousel of 4 locked cards (Bronze League 11, Countryside Capers 16, Daily Challenge 20, Shark Run 70), Play Level 3 (cloud restored to L3), settings gear. Fresh install with cloud restore. |
