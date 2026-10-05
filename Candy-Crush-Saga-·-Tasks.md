@@ -1,14 +1,14 @@
-*Live: generated from the newest sessions on chrono at 2026-10-05 22:12. The reviewed copy in the repository ([`wiki/com.king.candycrushsaga/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.king.candycrushsaga/tasks.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-06 00:17. The reviewed copy in the repository ([`wiki/com.king.candycrushsaga/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.king.candycrushsaga/tasks.md)) comes with the nightly dream.*
 
 # Tasks: Candy Crush Saga
 
-Status: **▶️ active** — ready now: 25
+Status: **▶️ active** — ready now: 30
 
 Mode: **goals** — work through the session goals in order; play levels only as far as an unlock or experiment goal needs; register anything new you notice as a feature or a goal, do not pursue it now
 
-Progress reached: **level 1** · last new feature found at: **level 4 reached, on map**
+Progress reached: **level 1** · last new feature found at: **level 1**
 
-Goals: study 8, unlock 2, experiment 15 · maps: level 1 won, on map before level 2 — 11 new
+Goals: study 5, unlock 6, experiment 19 · maps: level 1 won, on map before level 2 — 11 new
 
 Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Candy-Crush-Saga-·-How-to-play)): **core-match** — mastered, manual, levels won 4, typical 4.4 min
 
@@ -22,13 +22,9 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 |---|---|---|---|---|
 | Unlock Candy Teams: level 20 | unlock | [Candy Teams](Candy-Crush-Saga-·-Candy-Teams) | knowledge gap | the lock seen on screen (feature --locked) |
 | Unlock Boosters (hand, lollipop hammer etc.): not shown, about level 3-10 | unlock | [Boosters (hand, lollipop hammer etc.)](Candy-Crush-Saga-·-Boosters-hand,-lollipop-hammer-etc.) | knowledge gap | the lock seen on screen (feature --locked) |
-| Find what unlocks boosters: locks seen in level bottom bar and profile inventory, level not shown | experiment | [Boosters (hand, lollipop hammer etc.)](Candy-Crush-Saga-·-Boosters-hand,-lollipop-hammer-etc.) | knowledge gap |  |
 | Find why Mailbox icon appeared: envelope icon in the top bar of the map from the start; tap did nothing (inbox empty or needs account) | experiment | [Mailbox icon](Candy-Crush-Saga-·-Mailbox-icon) | knowledge gap |  |
 | Mailbox envelope tap does nothing: test again after a few levels or when it shows a badge | experiment | [Mailbox icon](Candy-Crush-Saga-·-Mailbox-icon) | knowledge gap |  |
-| Study Pins collection: open it, walk its screens and tabs, verify its cases | study | [Pins collection](Candy-Crush-Saga-·-Pins-collection) | external |  |
 | Study Shop: open it, walk its screens and tabs, verify its cases | study | [Shop](Candy-Crush-Saga-·-Shop) | external |  |
-| Study Profile and inventory: open it, walk its screens and tabs, verify its cases | study | [Profile and inventory](Candy-Crush-Saga-·-Profile-and-inventory) | external |  |
-| Study Settings: open it, walk its screens and tabs, verify its cases | study | [Settings](Candy-Crush-Saga-·-Settings) | external |  |
 | Run each outcome once under Events tab: Order done, Gear > Settings > Quit level > confirm 'Play on' / 'Quit -1 heart'; shows Level failed with Score and Retry, X goes to map; life 5->4, Out of moves, Force-stop mid level, No Restart button in the in-level settings (sound, Audio, Save progress, Quit level); restart only by quit and replay from map popup | experiment | [Events tab](Candy-Crush-Saga-·-Events-tab) | knowledge gap |  |
 | Study Striped candy: open it, walk its screens and tabs, verify its cases | study | Striped candy | external |  |
 | Study Terms of Use consent: open it, walk its screens and tabs, verify its cases | study | Terms of Use consent | external |  |
@@ -45,6 +41,15 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Fish combos: swap fish with striped/wrapped/colour bomb, fish as an order, fish in a loss | experiment | Fish candy | knowledge gap |  |
 | Reach 0 lives and record the out-of-lives screen and its refill offers | experiment | [Lives](Candy-Crush-Saga-·-Lives) | knowledge gap |  |
 | Win level 4 and keep winning up to level 10: progress recorded past level 3, boosters lock watched | experiment | [Level (core match-3)](Candy-Crush-Saga-·-Level-core-match-3) | knowledge gap | Progress stuck: 6 quits on L4 across sessions 20261003-225003..20261005-220615, no win since L3; unlock-candy-teams (L20), unlock-boosters, boosters-lock-exp, lives-zero and look-genre-features all wait on it |
+| Pins: win more levels and re-open Pins to see when the first pin appears and what earns it | experiment | [Pins collection](Candy-Crush-Saga-·-Pins-collection) | knowledge gap |  |
+| Profile inventory slots unlock at levels 7, 10, 20: re-check profile after reaching them | experiment | [Profile and inventory](Candy-Crush-Saga-·-Profile-and-inventory) | knowledge gap |  |
+| Settings > Account & Help: open Help center and Forum links and see where they lead (launch back at once) | experiment | [Settings](Candy-Crush-Saga-·-Settings) | knowledge gap |  |
+| Unlock Lollipop hammer booster: level 7 | unlock | Lollipop hammer booster | knowledge gap | the lock seen on screen (feature --locked) |
+| Unlock Colour bomb booster (inventory): level 10 | unlock | Colour bomb booster (inventory) | knowledge gap | the lock seen on screen (feature --locked) |
+| Unlock Striped + wrapped booster: level 20 | unlock | Striped + wrapped booster | knowledge gap | the lock seen on screen (feature --locked) |
+| Unlock Round candy booster (inventory row 2 #1): level 65 | unlock | Round candy booster (inventory row 2 #1) | knowledge gap | the lock seen on screen (feature --locked) |
+| Profile inventory: read the Unlocks at level N tooltip of the 6 slots not tapped yet (row 2 #2-4, row 3 #1-3) | experiment | [Profile and inventory](Candy-Crush-Saga-·-Profile-and-inventory) | knowledge gap |  |
+| Profile Edit > Frames: find what the locked frame with the 20000 badge needs (tap it and read the tooltip) | experiment | [Profile and inventory](Candy-Crush-Saga-·-Profile-and-inventory) | knowledge gap |  |
 
 ## Waiting
 
@@ -64,6 +69,10 @@ The agent cannot do these tasks until it is given a suitable phone.
 
 | Task | Closed | By | Note |
 |---|---|---|---|
+| Find what unlocks boosters: locks seen in level bottom bar and profile inventory, level not shown | 2026-10-06 00:17:13 | 20261006-000939-chrono-2FYKPJ#10 | Profile inventory tooltips give the unlock levels: lollipop hammer 7, colour bomb 10, striped+wrapped 20, row 2 #1 round candy 65; 6 slots not tapped (inventory-tooltips-rest). Each slot is its own feature with an unlock goal |
+| Study Settings: open it, walk its screens and tabs, verify its cases | 2026-10-06 00:14:24 | 20261006-000939-chrono-2FYKPJ#31 | General, More Audio, Features, Accessibility, Account & Help walked; links left to settings-links |
+| Study Pins collection: open it, walk its screens and tabs, verify its cases | 2026-10-06 00:14:23 | 20261006-000939-chrono-2FYKPJ#31 | Collection empty (keep passing levels), Awards coming soon; items/earn/use/complete need later levels (task pins-unlock-items) |
+| Study Profile and inventory: open it, walk its screens and tabs, verify its cases | 2026-10-06 00:14:23 | 20261006-000939-chrono-2FYKPJ#31 | Profile popup, name prompt, avatar card, Edit Avatars/Frames, inventory lock tooltips levels 7/10/20 checked |
 | Study Notification permission prompt: open it, walk its screens and tabs, verify its cases | 2026-10-05 22:10:07 | 20261005-220615-chrono-2FYKPJ#12 | Prompt cannot be opened on a progressed install (no return after relaunch); cases left open, moved to fresh-install task notif-prompt-fresh |
 | Study Meringue blocker: make or meet it in a level, mark it, verify its cases | 2026-10-05 22:10:07 | 20261005-220615-chrono-2FYKPJ#12 | L4 meringue: bomb+green took 59 to 21 layers; cases closed |
 | Study Level map: open it, walk its screens and tabs, verify its cases | 2026-10-05 22:10:06 | 20261005-220615-chrono-2FYKPJ#12 | Map walked: scrolled both ends, node popup, lives timer; all 5 cases closed |
