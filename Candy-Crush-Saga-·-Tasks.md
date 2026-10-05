@@ -1,18 +1,18 @@
-*Live: generated from the newest sessions on chrono at 2026-10-05 13:34. The reviewed copy in the repository ([`wiki/com.king.candycrushsaga/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.king.candycrushsaga/tasks.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-05 22:12. The reviewed copy in the repository ([`wiki/com.king.candycrushsaga/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.king.candycrushsaga/tasks.md)) comes with the nightly dream.*
 
 # Tasks: Candy Crush Saga
 
-Status: **▶️ active** — ready now: 27
+Status: **▶️ active** — ready now: 25
 
 Mode: **goals** — work through the session goals in order; play levels only as far as an unlock or experiment goal needs; register anything new you notice as a feature or a goal, do not pursue it now
 
 Progress reached: **level 1** · last new feature found at: **level 4 reached, on map**
 
-Goals: study 11, unlock 2, experiment 14 · maps: level 1 won, on map before level 2 — 11 new
+Goals: study 8, unlock 2, experiment 15 · maps: level 1 won, on map before level 2 — 11 new
 
 Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Candy-Crush-Saga-·-How-to-play)): **core-match** — mastered, manual, levels won 4, typical 4.4 min
 
-Google Play version: **1.337.0.2** (checked 2026-10-05 13:10:12) · analyzed version: **1.337.0.2** · FTUE from a fresh install: **never**
+Google Play version: **1.337.0.2** (checked 2026-10-05 22:05:43) · analyzed version: **1.337.0.2** · FTUE from a fresh install: **never**
 
 Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.king.candycrushsaga/research.yaml) by `sw.py render`; do not edit by hand. Feature map: [features.md](Candy-Crush-Saga-·-Features).
 
@@ -29,24 +29,22 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Study Shop: open it, walk its screens and tabs, verify its cases | study | [Shop](Candy-Crush-Saga-·-Shop) | external |  |
 | Study Profile and inventory: open it, walk its screens and tabs, verify its cases | study | [Profile and inventory](Candy-Crush-Saga-·-Profile-and-inventory) | external |  |
 | Study Settings: open it, walk its screens and tabs, verify its cases | study | [Settings](Candy-Crush-Saga-·-Settings) | external |  |
-| Study Level map: open it, walk its screens and tabs, verify its cases | study | [Level map](Candy-Crush-Saga-·-Level-map) | external |  |
 | Run each outcome once under Events tab: Order done, Gear > Settings > Quit level > confirm 'Play on' / 'Quit -1 heart'; shows Level failed with Score and Retry, X goes to map; life 5->4, Out of moves, Force-stop mid level, No Restart button in the in-level settings (sound, Audio, Save progress, Quit level); restart only by quit and replay from map popup | experiment | [Events tab](Candy-Crush-Saga-·-Events-tab) | knowledge gap |  |
 | Study Striped candy: open it, walk its screens and tabs, verify its cases | study | Striped candy | external |  |
 | Study Terms of Use consent: open it, walk its screens and tabs, verify its cases | study | Terms of Use consent | external |  |
-| Study Notification permission prompt: open it, walk its screens and tabs, verify its cases | study | Notification permission prompt | external |  |
 | Find what the 3 Select boosters slots in the level start popup do at 0 balance (free trial, gold bars, or locked) | experiment | [Boosters (hand, lollipop hammer etc.)](Candy-Crush-Saga-·-Boosters-hand,-lollipop-hammer-etc.) | knowledge gap |  |
 | Look for typical features not seen yet: daily reward or login calendar, starter or limited-time offer popups, rewarded ads, piggy bank, season pass, language option | experiment |  | knowledge gap |  |
 | Colour bomb combined with striped, wrapped and another colour bomb | experiment | [Colour bomb](Candy-Crush-Saga-·-Colour-bomb) | knowledge gap |  |
 | Lose a level by running out of moves and record the fail screen, retry and life cost | experiment | [Level (core match-3)](Candy-Crush-Saga-·-Level-core-match-3) | knowledge gap |  |
 | Record the full win sequence: Sugar Crush with moves left, final stars, score and any reward on Level completed | experiment | [Level (core match-3)](Candy-Crush-Saga-·-Level-core-match-3) | knowledge gap |  |
 | Study Wrapped candy: make or meet it in a level, mark it, verify its cases | study | Wrapped candy | knowledge gap |  |
-| Study Meringue blocker: make or meet it in a level, mark it, verify its cases | study | Meringue blocker | knowledge gap |  |
 | Tap the mail and gold-bar icons from the Map tab (not the Shop tab) and record what opens | experiment | Gold bars | knowledge gap |  |
 | Find why Sweet gift (launch gift) appeared: popup on the first launch after about 25 h away (last session 2026-10-03 23:09, this launch 2026-10-05 00:19): a daily or comeback gift; not seen at the earlier launches of 2026-10-03 | experiment | Sweet gift (launch gift) | knowledge gap |  |
 | Find what the level 4 cap (colour-bomb icon) releases and when | experiment | Candy dispenser | knowledge gap |  |
 | Study Sweet gift (launch gift): open it, walk its screens and tabs, verify its cases | study | Sweet gift (launch gift) | external |  |
 | Fish combos: swap fish with striped/wrapped/colour bomb, fish as an order, fish in a loss | experiment | Fish candy | knowledge gap |  |
 | Reach 0 lives and record the out-of-lives screen and its refill offers | experiment | [Lives](Candy-Crush-Saga-·-Lives) | knowledge gap |  |
+| Win level 4 and keep winning up to level 10: progress recorded past level 3, boosters lock watched | experiment | [Level (core match-3)](Candy-Crush-Saga-·-Level-core-match-3) | knowledge gap | Progress stuck: 6 quits on L4 across sessions 20261003-225003..20261005-220615, no win since L3; unlock-candy-teams (L20), unlock-boosters, boosters-lock-exp, lives-zero and look-genre-features all wait on it |
 
 ## Waiting
 
@@ -58,12 +56,17 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 
 The agent cannot do these tasks until it is given a suitable phone.
 
-None.
+| Task | What to provide | Feature |
+|---|---|---|
+| Study the notification permission prompt on a fresh install: screen, both answers, whether it returns | a phone with a fresh install: uninstall the game and install it again (or clear its data), then connect the phone | Notification permission prompt |
 
 ## Done
 
 | Task | Closed | By | Note |
 |---|---|---|---|
+| Study Notification permission prompt: open it, walk its screens and tabs, verify its cases | 2026-10-05 22:10:07 | 20261005-220615-chrono-2FYKPJ#12 | Prompt cannot be opened on a progressed install (no return after relaunch); cases left open, moved to fresh-install task notif-prompt-fresh |
+| Study Meringue blocker: make or meet it in a level, mark it, verify its cases | 2026-10-05 22:10:07 | 20261005-220615-chrono-2FYKPJ#12 | L4 meringue: bomb+green took 59 to 21 layers; cases closed |
+| Study Level map: open it, walk its screens and tabs, verify its cases | 2026-10-05 22:10:06 | 20261005-220615-chrono-2FYKPJ#12 | Map walked: scrolled both ends, node popup, lives timer; all 5 cases closed |
 | Study Mailbox icon: open it, walk its screens and tabs, verify its cases | 2026-10-05 13:32:56 | 20261005-133157-chrono-2FYKPJ#3 | Envelope inert and greyed on map at L4; no screens |
 | Study Lives: open it, walk its screens and tabs, verify its cases | 2026-10-05 13:32:39 | 20261005-133157-chrono-2FYKPJ#2 | Popup walked at 5/Full; all cases closed except chk-empty (task lives-zero) |
 | Check lives at 5 again: 3 lives at 07:26 with timer 30 min per life; expect 5/Full about 08:30 | 2026-10-05 13:32:15 | 20261005-133157-chrono-2FYKPJ#0 | Lives 5/Full on map at 13:32 (frame 1), cap is 5 |
