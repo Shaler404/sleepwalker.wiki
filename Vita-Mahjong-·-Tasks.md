@@ -1,14 +1,14 @@
-*Live: generated from the newest sessions on chrono at 2026-10-05 22:15. The reviewed copy in the repository ([`wiki/com.vitastudio.mahjong/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.vitastudio.mahjong/tasks.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-06 00:21. The reviewed copy in the repository ([`wiki/com.vitastudio.mahjong/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.vitastudio.mahjong/tasks.md)) comes with the nightly dream.*
 
 # Tasks: Vita Mahjong
 
-Status: **▶️ active** — ready now: 33
+Status: **▶️ active** — ready now: 31
 
 Mode: **goals** — work through the session goals in order; play levels only as far as an unlock or experiment goal needs; register anything new you notice as a feature or a goal, do not pursue it now
 
 Progress reached: **level 21 (Hard L20 won)** · last new feature found at: **level 21 (Hard L20 won)**
 
-Goals: study 13, unlock 1, experiment 19 · maps: level 19 (restored by Sync Data) — 11 new
+Goals: study 10, unlock 1, experiment 20 · maps: level 19 (restored by Sync Data) — 11 new
 
 Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Vita-Mahjong-·-How-to-play)): **core-match** — broken, solver, levels won 2, typical 16.2 min
 
@@ -29,10 +29,8 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Study Level avatar frames: open it, walk its screens and tabs, verify its cases | study | [Level avatar frames](Vita-Mahjong-·-Level-avatar-frames) | external |  |
 | Study Theme (tiles and background): open it, walk its screens and tabs, verify its cases | study | [Theme (tiles and background)](Vita-Mahjong-·-Theme-tiles-and-background) | external |  |
 | Study Settings: open it, walk its screens and tabs, verify its cases | study | [Settings](Vita-Mahjong-·-Settings) | external |  |
-| Study IQ score: open it, walk its screens and tabs, verify its cases | study | [IQ score](Vita-Mahjong-·-IQ-score) | external |  |
 | Study In-level Options: open it, walk its screens and tabs, verify its cases | study | [In-level Options](Vita-Mahjong-·-In-level-Options) | external |  |
 | Study No Ads purchase: open it, walk its screens and tabs, verify its cases | study | [No Ads purchase](Vita-Mahjong-·-No-Ads-purchase) | external |  |
-| Study Hard level: open it, walk its screens and tabs, verify its cases | study | [Hard level](Vita-Mahjong-·-Hard-level) | external |  |
 | Tile set vs board: find whether the chosen tile set or the level decides the board's faces and face-down color | experiment | [Theme (tiles and background)](Vita-Mahjong-·-Theme-tiles-and-background) | knowledge gap |  |
 | Look for daily rewards or a daily challenge: open the game on a new day and check the home and launch popups | experiment | [Home screen](Vita-Mahjong-·-Home-screen) | knowledge gap |  |
 | Find what an age bracket changes: pick 55+ on the age popup when it shows on a relaunch and compare the home and the next level to the X-closed runs | experiment | [Age selection](Vita-Mahjong-·-Age-selection) | knowledge gap |  |
@@ -49,10 +47,10 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Hard every 10 levels: check that Level 30 is Hard (and L22-29 are not) | experiment | [Hard level](Vita-Mahjong-·-Hard-level) | knowledge gap |  |
 | Study spinning tiles (L21): how the spin works, what stops it | study | Spinning tiles | knowledge gap |  |
 | Solver: read the 5th tile set (white faces, blue backs, Hard L20 of session 133525) - it read 'purple' and found no pair on shots 00005-00045 | experiment | [Tray mahjong level](Vita-Mahjong-·-Tray-mahjong-level) | knowledge gap |  |
-| Study Leagues: open the home badge, mark the full board and the rewards per rank, promotion and relegation | study | [Leagues](Vita-Mahjong-·-Leagues) | knowledge gap |  |
 | Study Combo: what breaks the streak (a pause, a tray tile), whether a tier gives anything beyond the win-screen number, its first level | experiment | Combo streak | knowledge gap |  |
 | Rate Us prompt: after closing it with X, does it come back on later wins (which level)? | experiment | Rate us button | knowledge gap |  |
 | Study Notification prompt: open it, walk its screens and tabs, verify its cases | study | Notification prompt | external |  |
+| Find what the x2 league tag on a normal Level button means: win L21 and count the 福 league points it adds | experiment | [Leagues](Vita-Mahjong-·-Leagues) | knowledge gap |  |
 
 ## Waiting
 
@@ -75,6 +73,9 @@ The agent cannot do these tasks until it is given a suitable phone.
 
 | Task | Closed | By | Note |
 |---|---|---|---|
+| Study Hard level: open it, walk its screens and tabs, verify its cases | 2026-10-06 00:19:21 | 20261006-001538-chrono-2FYKPJ#13 | Hard L20 screens/cases were already marked earlier; chk-loss, retry, restart, exit-app, frequency need another Hard level (hard-l30 task, outcomes-hard-level). Today: L21 shows x2 tag but is a normal level |
+| Study IQ score: open it, walk its screens and tabs, verify its cases | 2026-10-06 00:18:59 | 20261006-001538-chrono-2FYKPJ#12 | IQ counter: tap does nothing, +1.9 for first pair on L21 (40 to 41.9); no tiers/rewards seen |
+| Study Leagues: open the home badge, mark the full board and the rewards per rank, promotion and relegation | 2026-10-06 00:17:57 | 20261006-001538-chrono-2FYKPJ#8 | Board, info pages, trophy carousel marked; end-of-period contents left to leagues-period-end |
 | Study How to Play: open it, walk its screens and tabs, verify its cases | 2026-10-05 22:13:40 | 20261005-221108-chrono-2FYKPJ#9 | Re-walked on 3.40.1 (L21 Options): 2 pages, X closes to level, matches wiki; marked page 1/2. |
 | Study Daily Victories: chests at 10/20/30, earn leaves by winning daily | 2026-10-05 22:12:38 | 20261005-221108-chrono-2FYKPJ#3 | Re-walked screen: streak 1, 10/20/30 chests, chest tap gives no preview, month arrow no change. Rewards/break/save still need days (dv-chest-10, dv-day2). |
 | First look at Leagues: open it once, record what it is and decide whether it needs a full study | 2026-10-05 14:02:36 | 20261005-133525-chrono-2FYKPJ#41 | Leagues: Bronze of 5 tiers, groups of 50, 福 tiles = points (Hard x2), ~24h period, home badge entry; needs a full study (rewards, end of period) |

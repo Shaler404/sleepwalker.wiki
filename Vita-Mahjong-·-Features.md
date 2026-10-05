@@ -1,8 +1,8 @@
-*Live: generated from the newest sessions on chrono at 2026-10-05 22:15. The reviewed copy in the repository ([`wiki/com.vitastudio.mahjong/features.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.vitastudio.mahjong/features.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-06 00:21. The reviewed copy in the repository ([`wiki/com.vitastudio.mahjong/features.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.vitastudio.mahjong/features.md)) comes with the nightly dream.*
 
 # Features: Vita Mahjong
 
-Version: **3.40.1** · features: **31**, documented: **6** · cases closed: **169 / 252** · all sections found: **no**
+Version: **3.40.1** · features: **31**, documented: **6** · cases closed: **177 / 252** · all sections found: **no**
 
 Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.vitastudio.mahjong/research.yaml) by `sw.py render`. Tasks: [tasks.md](Vita-Mahjong-·-Tasks).
 
@@ -19,7 +19,7 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | [Settings](Vita-Mahjong-·-Settings) | level 19 (restored by Sync Data) | 🛠 in progress | 3 / 6 | Study Settings: open it, walk its screens and tabs, verify its cases |  |
 | [Tray mahjong level](Vita-Mahjong-·-Tray-mahjong-level) | level 19 (restored by Sync Data) | 🛠 in progress | 12 / 13 | Find what Revive in the Out of space window costs (badge 5: a rewarded video or free revives); Solver: read the 5th tile set (white faces, blue backs, Hard L20 of session 133525) - it read 'purple' and found no pair on shots 00005-00045 |  |
 | [Boosters: Shuffle, Hint, Undo](Vita-Mahjong-·-Boosters-Shuffle,-Hint,-Undo) | level 19 (restored by Sync Data) | 🛠 in progress | 9 / 12 | Find whether Shuffle turns face-down tiles face up (count the backs before and after one Shuffle); See what Shuffle and Undo offer at 0 (as Hint: a video for 2?) | 3.40.1 |
-| [IQ score](Vita-Mahjong-·-IQ-score) | level 19 (restored by Sync Data) | 🔎 seen | 1 / 8 | Study IQ score: open it, walk its screens and tabs, verify its cases |  |
+| [IQ score](Vita-Mahjong-·-IQ-score) | level 19 (restored by Sync Data) | 🛠 in progress | 8 / 8 |  |  |
 | [Face-down tiles](Vita-Mahjong-·-Face-down-tiles) | level 19 (restored by Sync Data) | ✅ documented | 7 / 7 |  | 3.40.1 |
 | [In-level Options](Vita-Mahjong-·-In-level-Options) | level 19 (restored by Sync Data) | 🛠 in progress | 3 / 6 | Study In-level Options: open it, walk its screens and tabs, verify its cases |  |
 | [No Ads purchase](Vita-Mahjong-·-No-Ads-purchase) | level 19 (restored by Sync Data) | 🛠 in progress | 2 / 8 | Study No Ads purchase: open it, walk its screens and tabs, verify its cases |  |
@@ -27,9 +27,9 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | [How to Play](Vita-Mahjong-·-How-to-Play) | level 19 (restored by Sync Data) | ✅ documented | 7 / 7 |  | 3.40.1 |
 | Rate us button | level 19 (restored by Sync Data) | 🛠 in progress | 7 / 7 | Rate Us prompt: after closing it with X, does it come back on later wins (which level)? |  |
 | [Achievements](Vita-Mahjong-·-Achievements) | level 19 (restored by Sync Data) | ✅ documented | 8 / 8 |  | 3.40.1 |
-| [Leagues](Vita-Mahjong-·-Leagues) | level 19 (restored by Sync Data) | 🛠 in progress | 6 / 8 | Study Leagues: open the home badge, mark the full board and the rewards per rank, promotion and relegation; Leagues: after the period ends (about 24h from 13:56 on 2026-10-05) mark the results screen, the reward and the new league |  |
+| [Leagues](Vita-Mahjong-·-Leagues) | level 19 (restored by Sync Data) | 🛠 in progress | 7 / 8 | Leagues: after the period ends (about 24h from 13:56 on 2026-10-05) mark the results screen, the reward and the new league; Find what the x2 league tag on a normal Level button means: win L21 and count the 福 league points it adds |  |
 | [Name colors](Vita-Mahjong-·-Name-colors) | level 19 (restored by Sync Data) | 🔎 seen | 1 / 8 | Unlock Name colors: 8 achievement points for color 2 |  |
-| [Hard level](Vita-Mahjong-·-Hard-level) | level 19 (restored by Sync Data) | 🛠 in progress | 9 / 14 | Run each outcome once under Hard level: Restart in the Out of space window, Force-stop after one pair cleared (IQ 40.4); Study Hard level: open it, walk its screens and tabs, verify its cases; Hard every 10 levels: check that Level 30 is Hard (and L22-29 are not) |  |
+| [Hard level](Vita-Mahjong-·-Hard-level) | level 19 (restored by Sync Data) | 🛠 in progress | 9 / 14 | Run each outcome once under Hard level: Restart in the Out of space window, Force-stop after one pair cleared (IQ 40.4); Hard every 10 levels: check that Level 30 is Hard (and L22-29 are not) |  |
 | IQ bonus tiles | level 19 (restored from the cloud save on a fresh install) | 🛠 in progress | 2 / 7 | Find why IQ bonus tiles appeared: tiles with a blue IQ+N banner (IQ+6, IQ+9 on L19, frames 6, 19); seen from level 8 in 20260930-225122 (IQ+10), first level not seen; Study IQ bonus tiles: match an IQ+N tile pair and record how much the IQ score grows |  |
 | Leaf counter (home) | level 19 (restored from the cloud save on a fresh install) | 🛠 in progress | 5 / 9 |  |  |
 | Daily Victories streak | level 19 (restored from the cloud save on a fresh install) | 🛠 in progress | 11 / 16 | Run each outcome once under Daily Victories streak: Restart in the Out of space window, Force-stop after one pair cleared (IQ 40.4); Daily Victories: see what the 10-day chest gives (a tap on the chest shows nothing); Daily Victories: win a level tomorrow and see whether the streak shows 2 and how a missed day looks — day 1 of 2; Daily Victories: win a level tomorrow and see whether the streak shows 2 and how a missed day looks — day 2 of 2 |  |
