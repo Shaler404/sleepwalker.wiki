@@ -1,16 +1,16 @@
-*Live: generated from the newest sessions on chrono at 2026-10-05 12:10. The reviewed copy in the repository ([`wiki/com.oakever.meowdoku/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.meowdoku/tasks.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-05 12:43. The reviewed copy in the repository ([`wiki/com.oakever.meowdoku/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.meowdoku/tasks.md)) comes with the nightly dream.*
 
 # Tasks: Meowdoku: Brain Puzzle Games
 
-Status: **▶️ active** — ready now: 20
+Status: **▶️ active** — ready now: 17
 
 Mode: **goals** — work through the session goals in order; play levels only as far as an unlock or experiment goal needs; register anything new you notice as a feature or a goal, do not pursue it now
 
-Progress reached: **level 130** · last new feature found at: **level 129 home**
+Progress reached: **level 131** · last new feature found at: **level 129 home**
 
-Goals: study 11, unlock 1, experiment 8 · maps: level 127 home — 6 new
+Goals: study 8, unlock 1, experiment 8 · maps: level 127 home — 6 new
 
-Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Meowdoku-Brain-Puzzle-Games-·-How-to-play)): **Cat placement on color regions (Queens-like)** — mastered, solver, levels won 4, typical 2.4 min
+Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Meowdoku-Brain-Puzzle-Games-·-How-to-play)): **Cat placement on color regions (Queens-like)** — mastered, solver, levels won 5, typical 2.7 min
 
 Google Play version: **1.18.0** (checked 2026-10-05 07:10:09) · analyzed version: **1.19.1** · FTUE from a fresh install: **never**
 
@@ -25,21 +25,18 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Study daily streak rewards and break rule | study | [Daily Streak](Meowdoku-Brain-Puzzle-Games-·-Daily-Streak) | knowledge gap |  |
 | Study Daily Challenge incl. trial skin on 3-fish clear | study | [Daily Challenge](Meowdoku-Brain-Puzzle-Games-·-Daily-Challenge) | knowledge gap |  |
 | Save your progress in Settings: what it offers (do not sign in) | experiment | [Settings](Meowdoku-Brain-Puzzle-Games-·-Settings) | knowledge gap |  |
-| Study Terms consent popup: open it, walk its screens and tabs, verify its cases | study | [Terms consent popup](Meowdoku-Brain-Puzzle-Games-·-Terms-consent-popup) | external |  |
 | Study Home screen: open it, walk its screens and tabs, verify its cases | study | [Home screen](Meowdoku-Brain-Puzzle-Games-·-Home-screen) | external |  |
 | Study Settings: open it, walk its screens and tabs, verify its cases | study | [Settings](Meowdoku-Brain-Puzzle-Games-·-Settings) | external |  |
 | Study Fish leaderboard: open it, walk its screens and tabs, verify its cases | study | [Fish leaderboard](Meowdoku-Brain-Puzzle-Games-·-Fish-leaderboard) | external |  |
 | Unlock Cat skins (7 locked): unknown: 7 locked silhouettes, tap shows no hint; Daily Challenge says a 3-fish clear unlocks a trial skin | unlock | [Cat skins (7 locked)](Meowdoku-Brain-Puzzle-Games-·-Cat-skins-7-locked) | knowledge gap | the lock seen on screen (feature --locked) |
-| Study Mouse booster: open it, walk its screens and tabs, verify its cases | study | [Mouse booster](Meowdoku-Brain-Puzzle-Games-·-Mouse-booster) | external |  |
 | Find how often the interstitial and banner show: play three levels in a row and mark which level starts show an interstitial and whether the banner is on every level | experiment | [Interstitial ad at level start](Meowdoku-Brain-Puzzle-Games-·-Interstitial-ad-at-level-start) | knowledge gap |  |
 | Study the Rate Us popup: what X and Rate Us do (Rate Us leads to the store: back at once, no rating) and after which win it comes back | study | [Rate Us popup](Meowdoku-Brain-Puzzle-Games-·-Rate-Us-popup) | knowledge gap |  |
-| Study rewarded videos: every place that offers one (streak restore, booster at 0, others) and what each gives after a full watch | study | [Rewarded video (streak restore, booster refill)](Meowdoku-Brain-Puzzle-Games-·-Rewarded-video-streak-restore,-booster-refill) | knowledge gap |  |
-| Watch the Get 3 Fishes ad on Out of Fishes once: confirmed when the level continues with the placed cats kept and 3 fish back | experiment | [Rewarded video (streak restore, booster refill)](Meowdoku-Brain-Puzzle-Games-·-Rewarded-video-streak-restore,-booster-refill) | knowledge gap |  |
 | Use the hint booster down to 0 and see what refills it: confirmed when the badge at 0 and its refill (video, timer, level win) are marked | experiment | [Hint booster (bulb)](Meowdoku-Brain-Puzzle-Games-·-Hint-booster-bulb) | knowledge gap |  |
 | Toggle Pattern Mode in the in-level settings once: confirmed when the board with Pattern Mode on is marked and the toggle is set back | experiment | [Main level (cat placement board)](Meowdoku-Brain-Puzzle-Games-·-Main-level-cat-placement-board) | knowledge gap |  |
 | What decides the score a placed cat gives (+576 on L128, +672 on L130)? | experiment | [Main level (cat placement board)](Meowdoku-Brain-Puzzle-Games-·-Main-level-cat-placement-board) | knowledge gap |  |
 | Daily Streak interrupted: try Restore (video) once and record the day-7 gift | experiment | [Daily Streak](Meowdoku-Brain-Puzzle-Games-·-Daily-Streak) | knowledge gap |  |
 | Find what the Daily Streak break popup counts: confirmed when the number in 'N days interrupted' is matched to the current streak, the best streak or the days lost | experiment | [Daily Streak](Meowdoku-Brain-Puzzle-Games-·-Daily-Streak) | knowledge gap |  |
+| Open Terms of Service and Privacy Policy from Settings: done when each link's destination (browser, in-app page) and the way back are marked | experiment | [Terms consent popup](Meowdoku-Brain-Puzzle-Games-·-Terms-consent-popup) | knowledge gap |  |
 
 ## Waiting
 
@@ -59,6 +56,10 @@ The agent cannot do these tasks until it is given a suitable phone.
 
 | Task | Closed | By | Note |
 |---|---|---|---|
+| Watch the Get 3 Fishes ad on Out of Fishes once: confirmed when the level continues with the placed cats kept and 3 fish back | 2026-10-05 12:43:00 | 20261005-123456-chrono-2FYKPJ#11 | L132: 3 wrong cats -> Out of Fishes (shot 22); Get 3 Fishes ad ~40 s, 'Reward granted' + X top-left; back on the same board with the 3 wrong-cat X marks kept and 3 fish (shot 26). No correct cat had been placed, so keeping placed cats is inferred from the board being kept, not seen |
+| Study Terms consent popup: open it, walk its screens and tabs, verify its cases | 2026-10-05 12:40:49 | 20261005-123456-chrono-2FYKPJ#14 | Popup is first-launch only (fresh install); on this progressed phone only the Settings links remain; marked, links not opened |
+| Study rewarded videos: every place that offers one (streak restore, booster at 0, others) and what each gives after a full watch | 2026-10-05 12:40:19 | 20261005-123456-chrono-2FYKPJ#11 | Watched in full: mouse booster at 0 (+1 charge) and Out of Fishes Get 3 Fishes (+3 fish, board kept, Reward granted + X). Streak Restore not reachable today (exp-streak-restore covers) |
+| Study Mouse booster: open it, walk its screens and tabs, verify its cases | 2026-10-05 12:37:24 | 20261005-123456-chrono-2FYKPJ#4 | Mouse at 0: tap -> rewarded video, +1 charge, use puts mouse and X on a cell, back to video badge |
 | Find why Banner ad under the level board appeared: shown on every level from some level on; first seen on level 128 (not checked on level 127) | 2026-10-05 00:45:58 | planner | the trigger is recorded as a fact: on the first level board played on this install (L127, Gossip Harbor banner under the boosters); on every level board since, never on Home or popups [20261003-201915-chrono-2FYKPJ#2] |
 | Study Interstitial ad at level start: open it, walk its screens and tabs, verify its cases | 2026-10-05 00:44:08 | 20261005-003925-chrono-2FYKPJ#14 | Video then end card after win -> next level; none on reopening same level; close via launch |
 | Study Banner ad under the level board: open it, walk its screens and tabs, verify its cases | 2026-10-05 00:44:07 | 20261005-003925-chrono-2FYKPJ#14 | Banner Royal Match under boosters on level board, persistent, absent elsewhere |
