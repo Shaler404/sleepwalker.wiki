@@ -1,16 +1,16 @@
-*Live: generated from the newest sessions on chrono at 2026-10-06 00:13. The reviewed copy in the repository ([`wiki/com.maroieqrwlk.unpin/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.maroieqrwlk.unpin/tasks.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-06 01:39. The reviewed copy in the repository ([`wiki/com.maroieqrwlk.unpin/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.maroieqrwlk.unpin/tasks.md)) comes with the nightly dream.*
 
 # Tasks: Pull the Pin
 
-Status: **▶️ active** — ready now: 43
+Status: **▶️ active** — ready now: 41
 
 Mode: **goals** — work through the session goals in order; play levels only as far as an unlock or experiment goal needs; register anything new you notice as a feature or a goal, do not pursue it now
 
-Progress reached: **level 20** · last new feature found at: **level 15**
+Progress reached: **level 21** · last new feature found at: **level 15**
 
-Goals: study 14, unlock 5, experiment 26 · maps: level 3 — 6 new
+Goals: study 13, unlock 4, experiment 25 · maps: level 3 — 6 new
 
-Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Pull-the-Pin-·-How-to-play)): **pin-pull** — broken, solver, levels won 22, typical 1.7 min
+Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Pull-the-Pin-·-How-to-play)): **pin-pull** — mastered, solver, levels won 24, typical 1.0 min
 
 Google Play version: **241.5.2** (checked 2026-10-05 22:05:43) · analyzed version: **241.5.2** · FTUE from a fresh install: **2026-10-03**
 
@@ -30,7 +30,6 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Study puzzle pieces: the map puzzle nodes, the album in Collections, what completing a 3x3 picture gives | study | [Puzzle piece collection](Pull-the-Pin-·-Puzzle-piece-collection) | knowledge gap |  |
 | Study keys: collect the key nodes (L9 done, next ones), watch the 3 slots fill, record what 3 keys open | study | [Keys on the map (key nodes, 3-key gate at L11-12)](Pull-the-Pin-·-Keys-on-the-map-key-nodes,-3-key-gate-at-L11-12) | knowledge gap |  |
 | Study Multi Stage Level: open it, walk its screens and tabs, verify its cases | study | [Multi Stage Level](Pull-the-Pin-·-Multi-Stage-Level) | external |  |
-| Unlock Challenge: level 21 | unlock | [Challenge](Pull-the-Pin-·-Challenge) | knowledge gap | the lock seen on screen (feature --locked) |
 | Unlock Merge Balls: level 22 | unlock | [Merge Balls](Pull-the-Pin-·-Merge-Balls) | knowledge gap | the lock seen on screen (feature --locked) |
 | Unlock Protect The Balloon: level 30 | unlock | [Protect The Balloon](Pull-the-Pin-·-Protect-The-Balloon) | knowledge gap | the lock seen on screen (feature --locked) |
 | Unlock Dark Levels: level 50 | unlock | [Dark Levels](Pull-the-Pin-·-Dark-Levels) | knowledge gap | the lock seen on screen (feature --locked) |
@@ -39,7 +38,7 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Study the weekly trophy chest: find what earns a trophy tier (check the tab before and after a few level wins), tap the chest and 'Catch up on missed chests', record the reward | study | [Weekly trophy chest](Pull-the-Pin-·-Weekly-trophy-chest) | knowledge gap |  |
 | Look for special events: every skin category has an 'Unlock in special events' section; find whether any event entry shows on the map | experiment | [Collections](Pull-the-Pin-·-Collections) | knowledge gap |  |
 | Interstitial skipped after a win shortly after a rewarded ad: is there a cooldown? | experiment | [Interstitial video ad after a win](Pull-the-Pin-·-Interstitial-video-ad-after-a-win) | knowledge gap |  |
-| Run each outcome once under Level race: Win screen, Restart icon opens 'You can do better!' (Restart / Continue); Continue closes it; Restart plays an interstitial (skip control opened the Play Store, launch returned) then reloads only the current stage, earlier stages stay ticked; no coin cost, The previous session left L10 at stage 4; after the app was closed and relaunched this session, L10 opened at stage 4 with stages 1-3 ticked, Balls fell out | experiment | [Level race](Pull-the-Pin-·-Level-race) | knowledge gap |  |
+| Run each outcome once under Level race: Restart icon opens 'You can do better!' (Restart / Continue); Continue closes it; Restart plays an interstitial (skip control opened the Play Store, launch returned) then reloads only the current stage, earlier stages stay ticked; no coin cost, The previous session left L10 at stage 4; after the app was closed and relaunched this session, L10 opened at stage 4 with stages 1-3 ticked, Balls fell out | experiment | [Level race](Pull-the-Pin-·-Level-race) | knowledge gap |  |
 | Study Level race: open it, walk its screens and tabs, verify its cases | study | [Level race](Pull-the-Pin-·-Level-race) | external |  |
 | Lose a level by a grey ball and by a bomb in the cup; register each as a core-level outcome | experiment | [Pin-pull level](Pull-the-Pin-·-Pin-pull-level) | knowledge gap |  |
 | Find what Skip (video) on the 'Level failed' screen does: skips to the next level or not | experiment | [Pin-pull level](Pull-the-Pin-·-Pin-pull-level) | knowledge gap |  |
@@ -47,29 +46,26 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Gumball: coin spin once the balance is 375 or more; does the price rise again? Is there a cap or cooldown on Spin with video? | experiment | [Gumball machine](Pull-the-Pin-·-Gumball-machine) | knowledge gap |  |
 | Reach 15 stars in Daily tasks and claim the first gift (+74 coins) | experiment | Daily tasks | knowledge gap |  |
 | Purple ! on a level circle means a special level type (multi-stage or new mode) | experiment | [Level path header](Pull-the-Pin-·-Level-path-header) | knowledge gap |  |
+| Find when the next Daily Rewards day opens: UTC midnight (02:00 local, UTC+2) | experiment | [Daily Rewards](Pull-the-Pin-·-Daily-Rewards) | knowledge gap |  |
 | Run each outcome once under Win streak meter: Restart icon opens 'You can do better!' (Restart / Continue); Continue closes it; Restart plays an interstitial (skip control opened the Play Store, launch returned) then reloads only the current stage, earlier stages stay ticked; no coin cost, Back arrow returns to the map at once, no confirmation, no cost; reopening via Play keeps the multi-stage progress (stage 4 of 4), The previous session left L10 at stage 4; after the app was closed and relaunched this session, L10 opened at stage 4 with stages 1-3 ticked, Balls fell out | experiment | Win streak meter | knowledge gap |  |
 | Study the win streak: what fills the gauge, timer 8h, rewards, how it breaks | study | Win streak meter | knowledge gap |  |
 | Win streak gauge stayed 0 after L15+L16 wins: what fills it | experiment | Win streak meter | knowledge gap |  |
-| Find whether map character nodes are mode unlocks, not bonus levels: the granny node at L21-22 | experiment | [Bonus levels (character node)](Pull-the-Pin-·-Bonus-levels-character-node) | knowledge gap |  |
-| Reach the granny character node after level 21 and see what it opens | unlock | [Bonus levels (character node)](Pull-the-Pin-·-Bonus-levels-character-node) | knowledge gap |  |
 | Find whether the map chest timer runs during a level: read it before and after a timed level | experiment | [Map chest with timer](Pull-the-Pin-·-Map-chest-with-timer) | knowledge gap |  |
 | Find whether chest and level puzzle pieces fill the same 3x3 picture, and what Get Another (video) adds | experiment | [Puzzle piece collection](Pull-the-Pin-·-Puzzle-piece-collection) | knowledge gap |  |
 | Find what unlocks Sketchman IQ Test level 2 for free ('Keep playing to unlock free!') | experiment | [Sketchman IQ Test](Pull-the-Pin-·-Sketchman-IQ-Test) | knowledge gap |  |
 | How many main levels until Sketchman L2 unlocks free | experiment | [Sketchman IQ Test](Pull-the-Pin-·-Sketchman-IQ-Test) | knowledge gap |  |
-| Lose a Sketchman level once: fail screen, IQ, retry offers | study | [Sketchman IQ Test](Pull-the-Pin-·-Sketchman-IQ-Test) | knowledge gap |  |
-| L20 Color Bucket: library order B M Y lost (mixed), B-wait-M-Y stalls at 98% yellow | experiment | Color Bucket Level | knowledge gap |  |
 | Study post-win-gift: open it, walk its screens and tabs, verify its cases | study | Post-win gift meter | external |  |
-| Run each outcome once under Color Bucket Level: Win screen, Restart icon opens 'You can do better!' (Restart / Continue); Continue closes it; Restart plays an interstitial (skip control opened the Play Store, launch returned) then reloads only the current stage, earlier stages stay ticked; no coin cost, The previous session left L10 at stage 4; after the app was closed and relaunched this session, L10 opened at stage 4 with stages 1-3 ticked, Balls fell out | experiment | Color Bucket Level | knowledge gap |  |
-| Study Color Bucket Level: win L20, record its win screen and reward, and which later levels are colour-bucket | study | Color Bucket Level | knowledge gap |  |
+| Run each outcome once under Color Bucket Level: Restart icon opens 'You can do better!' (Restart / Continue); Continue closes it; Restart plays an interstitial (skip control opened the Play Store, launch returned) then reloads only the current stage, earlier stages stay ticked; no coin cost, The previous session left L10 at stage 4; after the app was closed and relaunched this session, L10 opened at stage 4 with stages 1-3 ticked, Balls fell out | experiment | Color Bucket Level | knowledge gap |  |
 | Open the post-win gift by video once: record what the box gives and how many wins refill the meter | experiment | Post-win gift meter | knowledge gap |  |
-| Find why L20 stalled at 98% yellow with no end screen | experiment | Color Bucket Level | knowledge gap |  |
+| Study Challenge mode: unlock Challenge 1 for 100 coins, play it, record win/loss screens and the 300 reward | study | [Challenge](Pull-the-Pin-·-Challenge) | knowledge gap |  |
+| Sketchman reward scales with the cup share (71% -> IQ 122 / 179 coins, 0% -> IQ 50 / 0): check one more share to fit the formula | experiment | [Sketchman IQ Test](Pull-the-Pin-·-Sketchman-IQ-Test) | knowledge gap |  |
+| Find what a map puzzle-piece node gives: the node beside L21 vanished after the L20 win with no piece screen | experiment | [Puzzle piece collection](Pull-the-Pin-·-Puzzle-piece-collection) | knowledge gap |  |
+| Reach the stickman character node between L26 and L27 and see whether it opens a bonus level or vanishes as a mode marker | unlock | [Bonus levels (character node)](Pull-the-Pin-·-Bonus-levels-character-node) | knowledge gap | Before passing it, tap the node and mark; the two earlier character nodes (L16-17, L21-22) were mode markers; the next listed mode (Protect The Balloon) is at L30, so this one may be a real bonus level |
 
 ## Waiting
 
 | Task | Not before | Kind | Feature |
 |---|---|---|---|
-| Find when the next Daily Rewards day opens: UTC midnight (02:00 local, UTC+2) | 2026-10-06 00:20:00 | experiment | [Daily Rewards](Pull-the-Pin-·-Daily-Rewards) |
-| Daily tasks after local midnight: which tasks renew, are unclaimed stars or gifts kept | 2026-10-06 00:30:00 | check | Daily tasks |
 | Skip one whole local day of Daily tasks and see what is lost (unclaimed stars, gifts, task list) | 2026-10-07 00:30:00 | check | Daily tasks |
 | Daily Rewards after a missed day: with day 4 claimed on 6 Oct, launch no earlier than 8 Oct 02:05 local and see if the calendar resets to day 1 or offers day 5 | 2026-10-08 02:05:00 | check | [Daily Rewards](Pull-the-Pin-·-Daily-Rewards) |
 | Pull Fest league: record the end-of-period rewards and reset when Time Left (6d 1h on 2026-10-04 01:00) runs out | 2026-10-10 02:00:00 | check | [Pull Fest Ranking (Bronze League)](Pull-the-Pin-·-Pull-Fest-Ranking-Bronze-League) |
@@ -88,6 +84,15 @@ The agent cannot do these tasks until it is given a suitable phone.
 
 | Task | Closed | By | Note |
 |---|---|---|---|
+| Reach the granny character node after level 21 and see what it opens (cancelled) | 2026-10-06 01:39:00 | 20261006-012240-chrono-2FYKPJ#18 | The granny node at L21-22 was the Challenge mode marker: it vanished with the L20 win, no bonus level; lock moved to the stickman node between L26 and L27 |
+| Find whether map character nodes are mode unlocks, not bonus levels: the granny node at L21-22 | 2026-10-06 01:38:48 | 20261006-012240-chrono-2FYKPJ#18 | Granny node beside L21-22 (shot 2) vanished when Challenge unlocked after the L20 win (shot 32), no bonus level played; character nodes mark mode unlocks so far |
+| First look at Challenge: open it once, record what it is and decide whether it needs a full study | 2026-10-06 01:35:00 | 20261006-012240-chrono-2FYKPJ#20 | A grid of challenges bought with coins (100-1100 for 1-8, 9th at level 31), reward 300 for Level 1; flame badges. Needs a full study: unlock one for 100 coins, play it (10-move challenge boards, see playbook), win/lose screens. |
+| Unlock Challenge: level 21 | 2026-10-06 01:34:59 | 20261006-012240-chrono-2FYKPJ#20 | Opened with the L20 win (map at L21), as the lock said: NEW Challenge card in All You Can Play (shot 33) |
+| Find why L20 stalled at 98% yellow with no end screen | 2026-10-06 01:34:21 | 20261006-012240-chrono-2FYKPJ#18 | The 98% stall came with Y pulled 0.5 s after M (rod still leaving / yellow arriving early). With 6 s between M and Y the yellow cup filled and the win flow started within 5 s. A partial cup (98%) did not trigger a fail screen within 15 s; not re-tested. |
+| L20 Color Bucket: library order B M Y lost (mixed), B-wait-M-Y stalls at 98% yellow | 2026-10-06 01:34:20 | 20261006-012240-chrono-2FYKPJ#18 | The library order B M Y is right; it needs time: B, wait until blue is all in its cup, M, then Y 5-6 s later. Won first try (shots 26-28). |
+| Study Color Bucket Level: win L20, record its win screen and reward, and which later levels are colour-bucket | 2026-10-06 01:34:19 | 20261006-012240-chrono-2FYKPJ#18 | L20 won first try (55 s) with B, 6 s, M, 6 s, Y. Win flow = base level: league board, 'Wonderful! Level completed!' with streak gauge, +22 coins with gift meter and x2-x5 video bar. Later colour-bucket levels per map bubbles: L25, L26, and one near L29-30. Shots 28-32. |
+| Lose a Sketchman level once: fail screen, IQ, retry offers | 2026-10-06 01:30:34 | 20261006-012240-chrono-2FYKPJ#14 | No fail screen in Sketchman: the result screen scales with the share of balls in the cup (71% -> 'Amazing!' IQ 122, 179 coins; 0% -> 'Phenomenal!' IQ 50, 0 coins). Retry is 'Try again!' by video; Get leaves to the main level L20. Shots 14, 22, 24. |
+| Daily tasks after local midnight: which tasks renew, are unclaimed stars or gifts kept | 2026-10-06 01:23:49 | 20261006-012240-chrono-2FYKPJ#2 | Reset at 00:00 local (countdown 22:36 at 01:23). New task list with different targets and star values; star bar back at 0 (yesterday's stars and any unclaimed gift not carried over: bar empty, no gift waiting); gifts stay 15/30/50. Progress made after midnight counts for the new list. Collect claims 10 stars to the bar (shots 3-4). |
 | First look at Color Bucket Level: open it once, record what it is and decide whether it needs a full study | 2026-10-06 00:13:08 | 20261005-235042-chrono-2FYKPJ#35 | Opened L20 three times: two hoppers and two colour cups, each colour to its own cup; lost by mixing colours (fail screen as the base). Needs a full study: win screen and frequency still open, L20 not won yet (l20-color-bucket-fix) |
 | Unlock Color Bucket Level: reach the 'Color Bucket Level' node (level 19) | 2026-10-06 00:13:07 | 20261005-235042-chrono-2FYKPJ#35 | Reached and played: the Color Bucket Level is L20 (map bubble), opened at progress 20 |
 | Find why Post-win gift meter appeared: unknown | 2026-10-06 00:12:05 | planner | the trigger is recorded as a fact: after the L18 win: the gift meter on the Level completed screen filled and 'Congrats! You won a gift, open it!' offered a box (Open by video / No Thanks) [20261005-235042-chrono-2FYKPJ#6] |
@@ -129,12 +134,3 @@ The agent cannot do these tasks until it is given a suitable phone.
 | Study Hard levels (skull node): open it, walk its screens and tabs, verify its cases | 2026-10-04 01:11:23 | 20261004-005453-chrono-2FYKPJ#9 | Entry, screen, announce, win, differs and frequency closed from L12 (shots 17, 23, 25). The only open items, chk-loss and chk-retry, need a deliberate loss on a skull level; that run is the balls-out cell of outcomes-hard-levels, which stays open |
 | Study Interstitial video ad after a win: open it, walk its screens and tabs, verify its cases | 2026-10-04 01:06:59 | 20261004-005453-chrono-2FYKPJ#12 | Marked entry (Tap to continue -> ad-loading logo), screen (video), end card with only the skip icon (opened the Play Store, launch returned to the map with the win kept), a second network's variant with 'Google Play >>' and a playable end card closed by the faint X (683,70). Interstitials after both L11 and L12 wins ~3 min apart (no cooldown between wins) |
 | Lose a pin-pull level on purpose and record each loss kind as an outcome of core-level | 2026-10-04 00:55:31 | 20261004-004411-chrono-2FYKPJ#23 | L11 lost twice (not on purpose): fail screen 'Pretty Close! Level failed!', tip 'Balls fell out of the level'; outcome balls-out registered; retry offers Skip (video) / Retry. Other loss kinds (grey or bomb in the cup) left to exp-loss-other-kinds |
-| Win L10 stage 4 and reach L12: if the pin-pull solver sees no rings on the Space theme, equip the default theme in Collections > Skins > Themes and retry | 2026-10-04 00:55:30 | 20261004-004411-chrono-2FYKPJ#16 | L10 stage 4 won by the solver on the default theme (25 s); map shows L11. Reaching L12 is left to the pin-pull handoff (L11 lost twice) |
-| Study Gumball machine: open it, walk its screens and tabs, verify its cases | 2026-10-04 00:46:50 | 20261004-004411-chrono-2FYKPJ#6 | entry (Collections box on map), screen, video spin result marked; video spin reward confirmed: skin Line; coin price 350->375 |
-| Gumball Spin with video: what the reward is after the rewarded ad | 2026-10-04 00:46:49 | 20261004-004411-chrono-2FYKPJ#6 | video spin gives one ball skin (Line), coin price then 375 |
-| See what a gumball video spin gives | 2026-10-04 00:46:49 | 20261004-004411-chrono-2FYKPJ#6 | 3rd try: ad ~30 s, Google 'Reward granted' sheet with X; X -> spin -> skin Line (NEW). Earlier failures were the ad end cards, not the feature |
-| Find why Gumball machine appeared: present on the Collections gumball tab from the first Collections visit (L3+) | 2026-10-04 00:44:30 | planner | the trigger is recorded as a fact: with Collections on the first visit after L3: the gumball tab opens first with a free Spin! badge [20261003-203702-chrono-2FYKPJ#53] |
-| Spin the gumball machine once (video spin) and record the reward (cancelled) | 2026-10-04 00:16:19 | 20261004-001002-chrono-2FYKPJ#2 | duplicate of exp-gumball-video-spin (same video spin, reward still unseen; that goal sits on the gumball feature with the ad timing in its plan) |
-| Run restart, quit and exit-app once on a level | 2026-10-03 22:24:05 | 20261003-214021-chrono-2FYKPJ#29 | restart (cancel and confirm), quit and exit-app all run on L10 stage 4 |
-| Study Daily Rewards: open it, walk its screens and tabs, verify its cases | 2026-10-03 21:48:45 | 20261003-214021-chrono-2FYKPJ#30 | entry checked: popup-only, no map button; same-day relaunch shows nothing; next day in daily-rewards-d2-d1, missed day in daily-rewards-missed |
-| Study Pin-pull level: open it, walk its screens and tabs, verify its cases | 2026-10-03 21:48:07 | 20261003-214021-chrono-2FYKPJ#29 | HUD, restart (cancel and confirm, interstitial), quit, exit-app verified; loss and retry left to exp-loss |
