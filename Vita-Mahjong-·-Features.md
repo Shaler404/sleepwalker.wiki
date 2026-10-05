@@ -1,8 +1,8 @@
-*Live: generated from the newest sessions on chrono at 2026-10-05 12:10. The reviewed copy in the repository ([`wiki/com.vitastudio.mahjong/features.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.vitastudio.mahjong/features.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-05 13:36. The reviewed copy in the repository ([`wiki/com.vitastudio.mahjong/features.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.vitastudio.mahjong/features.md)) comes with the nightly dream.*
 
 # Features: Vita Mahjong
 
-Version: **3.40.1** · features: **26**, documented: **4** · cases closed: **128 / 212** · all sections found: **no**
+Version: **3.40.1** · features: **28**, documented: **5** · cases closed: **136 / 226** · all sections found: **no**
 
 Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.vitastudio.mahjong/research.yaml) by `sw.py render`. Tasks: [tasks.md](Vita-Mahjong-·-Tasks).
 
@@ -17,7 +17,7 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | [Level avatar frames](Vita-Mahjong-·-Level-avatar-frames) | level 19 (restored by Sync Data) | 🔎 seen | 0 / 8 | Find why Level avatar frames appeared: earned at level milestones: a frame badged 10 is owned at level 19, so likely one frame per 10 levels; Study Level avatar frames: open it, walk its screens and tabs, verify its cases |  |
 | [Theme (tiles and background)](Vita-Mahjong-·-Theme-tiles-and-background) | level 19 (restored by Sync Data) | 🛠 in progress | 4 / 7 | Study Theme (tiles and background): open it, walk its screens and tabs, verify its cases; Tile set vs board: find whether the chosen tile set or the level decides the board's faces and face-down color; Find what set the board's tiles on L19: purple backs in 195050, cream faces with red backs in 231804, no theme change in between |  |
 | [Settings](Vita-Mahjong-·-Settings) | level 19 (restored by Sync Data) | 🛠 in progress | 3 / 6 | Study Settings: open it, walk its screens and tabs, verify its cases |  |
-| [Tray mahjong level](Vita-Mahjong-·-Tray-mahjong-level) | level 19 (restored by Sync Data) | 🛠 in progress | 12 / 13 | Find what Revive in the Out of space window costs (badge 5: a rewarded video or free revives); List the level elements of the tray level (face-down backs, picture tiles, IQ+ tiles) as level-element features with their first level |  |
+| [Tray mahjong level](Vita-Mahjong-·-Tray-mahjong-level) | level 19 (restored by Sync Data) | 🛠 in progress | 12 / 13 | Find what Revive in the Out of space window costs (badge 5: a rewarded video or free revives) |  |
 | [Boosters: Shuffle, Hint, Undo](Vita-Mahjong-·-Boosters-Shuffle,-Hint,-Undo) | level 19 (restored by Sync Data) | 🛠 in progress | 8 / 11 | Find whether Shuffle turns face-down tiles face up (count the backs before and after one Shuffle); See what Shuffle and Undo offer at 0 (as Hint: a video for 2?) | 3.40.1 |
 | [IQ score](Vita-Mahjong-·-IQ-score) | level 19 (restored by Sync Data) | 🔎 seen | 1 / 8 | Study IQ score: open it, walk its screens and tabs, verify its cases |  |
 | [Face-down tiles](Vita-Mahjong-·-Face-down-tiles) | level 19 (restored by Sync Data) | ✅ documented | 7 / 7 |  | 3.40.1 |
@@ -27,10 +27,12 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | [How to Play](Vita-Mahjong-·-How-to-Play) | level 19 (restored by Sync Data) | 🛠 in progress | 3 / 7 | Study How to Play: open it, walk its screens and tabs, verify its cases |  |
 | Rate us button | level 19 (restored by Sync Data) | 🛠 in progress | 6 / 6 |  |  |
 | [Achievements](Vita-Mahjong-·-Achievements) | level 19 (restored by Sync Data) | ✅ documented | 8 / 8 |  | 3.40.1 |
-| [Leagues](Vita-Mahjong-·-Leagues) | level 19 (restored by Sync Data) | 🔎 seen | 0 / 8 | Find why Leagues appeared: not seen on the home screen at level 19; the Achievements screen lists League Reached and 1st-place finishes, so leagues open later, probably at a level threshold; Unlock Leagues: not shown; guess about level 30 |  |
+| [Leagues](Vita-Mahjong-·-Leagues) | level 19 (restored by Sync Data) | 🔎 seen | 1 / 8 | First look at Leagues: open it once, record what it is and decide whether it needs a full study |  |
 | [Name colors](Vita-Mahjong-·-Name-colors) | level 19 (restored by Sync Data) | 🔎 seen | 1 / 8 | Unlock Name colors: 8 achievement points for color 2 |  |
 | [Hard level](Vita-Mahjong-·-Hard-level) | level 19 (restored by Sync Data) | 🛠 in progress | 6 / 14 | Run each outcome once under Hard level: Win, Restart in the Out of space window, Force-stop after one pair cleared (IQ 40.4), Out of space; Study Hard level: open it, walk its screens and tabs, verify its cases; Win Hard Level 20: its win screen and reward vs the base; then L21 and whether Hard repeats every 10 levels |  |
 | IQ bonus tiles | level 19 (restored from the cloud save on a fresh install) | 🛠 in progress | 2 / 7 | Find why IQ bonus tiles appeared: tiles with a blue IQ+N banner (IQ+6, IQ+9 on L19, frames 6, 19); seen from level 8 in 20260930-225122 (IQ+10), first level not seen; Study IQ bonus tiles: match an IQ+N tile pair and record how much the IQ score grows |  |
 | Leaf counter (home) | level 19 (restored from the cloud save on a fresh install) | 🛠 in progress | 5 / 9 |  |  |
 | Daily Victories streak | level 19 (restored from the cloud save on a fresh install) | 🛠 in progress | 7 / 13 | Run each outcome once under Daily Victories streak: Restart in the Out of space window, Force-stop after one pair cleared (IQ 40.4), Out of space; Study Daily Victories: chests at 10/20/30, earn leaves by winning daily; Daily Victories: see what the 10-day chest gives (a tap on the chest shows nothing); Daily Victories: win a level tomorrow and see whether the streak shows 2 and how a missed day looks — day 1 of 2; Daily Victories: win a level tomorrow and see whether the streak shows 2 and how a missed day looks — day 2 of 2 |  |
 | Level progress chest | level 19 | 🛠 in progress | 4 / 8 | Study Level progress chest: open it, walk its screens and tabs, verify its cases; Open the level progress chest: win Level 20 and mark what the chest gives and how the bar restarts |  |
+| Face-down backs (flip tiles) | level 20 (Hard), L19 won | ✅ documented | 7 / 7 |  | 3.40.1 |
+| Picture tiles (framed art, zodiac, blank card) | level 20 (Hard), L19 won | 🔎 seen | 0 / 7 | Find why Picture tiles (framed art, zodiac, blank card) appeared: ordinary pairs among tile faces; framed art first noted on L12-L19; Study Picture tiles (framed art, zodiac, blank card): open it, walk its screens and tabs, verify its cases |  |
