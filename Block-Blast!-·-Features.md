@@ -1,8 +1,8 @@
-*Live: generated from the newest sessions on chrono at 2026-10-05 13:33. The reviewed copy in the repository ([`wiki/com.block.juggle/features.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.block.juggle/features.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-05 16:00. The reviewed copy in the repository ([`wiki/com.block.juggle/features.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.block.juggle/features.md)) comes with the nightly dream.*
 
 # Features: Block Blast!
 
-Version: **10.8.1** · features: **23**, documented: **8** · cases closed: **150 / 206** · all sections found: **no**
+Version: **10.8.1** · features: **23**, documented: **9** · cases closed: **160 / 209** · all sections found: **no**
 
 Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.block.juggle/research.yaml) by `sw.py render`. Tasks: [tasks.md](Block-Blast!-·-Tasks).
 
@@ -16,11 +16,11 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | [More Games (mini-game list)](Block-Blast!-·-More-Games-mini-game-list) |  | 🛠 in progress | 5 / 6 | Study More Games (mini-game list): open it, walk its screens and tabs, verify its cases; Mini-games: reopen One Line, Mahjong and Fruit Merge and record whether each resumes where it was left; Mini-games: count interstitials per win (does every One Line / Mahjong level win play an ad); Find a way out of the frozen playable ad after a mini-game ends (without a restart) so the win or game over screen behind it is seen |  |
 | [Mini-game: One Line](Block-Blast!-·-Mini-game-One-Line) |  | 🛠 in progress | 8 / 8 |  |  |
 | [Mini-game: Tic Tac Toe](Block-Blast!-·-Mini-game-Tic-Tac-Toe) |  | 🛠 in progress | 2 / 8 | Study Mini-game: Tic Tac Toe: open it, walk its screens and tabs, verify its cases |  |
-| [Mini-game: Fruit Merge](Block-Blast!-·-Mini-game-Fruit-Merge) |  | 🛠 in progress | 6 / 8 | Find whether Fruit Merge has a win: is making a watermelon an end screen or is the jar endless; Reach Fruit Merge game over again: keep dropping at x=365 until the line is crossed, then Back-key the ad |  |
+| [Mini-game: Fruit Merge](Block-Blast!-·-Mini-game-Fruit-Merge) |  | 🛠 in progress | 8 / 9 | Find whether Fruit Merge has a win: is making a watermelon an end screen or is the jar endless |  |
 | [Mini-game: Water Sort](Block-Blast!-·-Mini-game-Water-Sort) |  | 🛠 in progress | 2 / 8 | Study Mini-game: Water Sort: open it, walk its screens and tabs, verify its cases |  |
 | [Mini-game: Onet](Block-Blast!-·-Mini-game-Onet) |  | 🛠 in progress | 7 / 9 | See Onet win screen (after the post-win ad; the ad froze twice) and whether any loss exists; Onet: find when the greyed freeze-time tool becomes usable (timed levels or a level number) |  |
-| [Mini-game: Mahjong](Block-Blast!-·-Mini-game-Mahjong) |  | 🛠 in progress | 7 / 8 | Reach Mahjong no-moves loss (or shuffle prompt), mark screen |  |
-| [Mini-game: Sudoku](Block-Blast!-·-Mini-game-Sudoku) |  | 🛠 in progress | 2 / 8 | Study Mini-game: Sudoku: open it, walk its screens and tabs, verify its cases |  |
+| [Mini-game: Mahjong](Block-Blast!-·-Mini-game-Mahjong) |  | 🛠 in progress | 8 / 9 | Reach Mahjong no-moves state: pair tiles so twins stay buried until MATCHES reads 0, mark the screen |  |
+| [Mini-game: Sudoku](Block-Blast!-·-Mini-game-Sudoku) |  | ✅ documented | 9 / 9 | Sudoku: tap Yes on the leave dialog in L2, reopen Sudoku from More Games and record whether L2 resumes with its filled cells and timer or starts fresh | 10.8.1 |
 | [Mini-game: Block Slide](Block-Blast!-·-Mini-game-Block-Slide) |  | ✅ documented | 8 / 8 |  | 10.8.1 |
 | [Interstitial ad during classic play](Block-Blast!-·-Interstitial-ad-during-classic-play) |  | ✅ documented | 7 / 7 | How often the game-over interstitial plays; Find how to close the Royal Match interstitial with a store header without opening Google Play | 10.8.1 |
 | [Home menu](Block-Blast!-·-Home-menu) | classic best 2516 | ✅ documented | 6 / 6 |  | 10.8.1 |

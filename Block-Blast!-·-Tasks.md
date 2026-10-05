@@ -1,16 +1,16 @@
-*Live: generated from the newest sessions on chrono at 2026-10-05 13:33. The reviewed copy in the repository ([`wiki/com.block.juggle/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.block.juggle/tasks.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-05 16:00. The reviewed copy in the repository ([`wiki/com.block.juggle/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.block.juggle/tasks.md)) comes with the nightly dream.*
 
 # Tasks: Block Blast!
 
-Status: **▶️ active** — ready now: 35
+Status: **▶️ active** — ready now: 34
 
 Mode: **goals** — work through the session goals in order; play levels only as far as an unlock or experiment goal needs; register anything new you notice as a feature or a goal, do not pursue it now
 
-Progress reached: **more games studied** · last new feature found at: **adventure L4**
+Progress reached: **Sudoku L1** · last new feature found at: **adventure L4**
 
-Goals: study 10, experiment 26 · maps: classic best 327 — 16 new
+Goals: study 8, experiment 27 · maps: classic best 327 — 16 new
 
-Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Block-Blast!-·-How-to-play)): **classic** — studying, solver, levels won 0; **adventure** — mastered, solver, levels won 5, typical 3.1 min; **fruit-merge** — studying, manual, levels won 0; **mahjong-mg** — studying, manual, levels won 1, typical 1.9 min; **one-line** — studying, manual, levels won 0; **onet** — studying, manual, levels won 0
+Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Block-Blast!-·-How-to-play)): **classic** — studying, solver, levels won 0; **adventure** — mastered, solver, levels won 5, typical 3.1 min; **fruit-merge** — studying, manual, levels won 0; **mahjong-mg** — studying, manual, levels won 1, typical 1.9 min; **one-line** — studying, manual, levels won 0; **onet** — studying, manual, levels won 0; **sudoku** — studying, manual, levels won 1
 
 Google Play version: **10.8.0** (checked 2026-10-05 13:10:12) · analyzed version: **10.8.1** · FTUE from a fresh install: **never**
 
@@ -32,7 +32,6 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Study More Games (mini-game list): open it, walk its screens and tabs, verify its cases | study | [More Games (mini-game list)](Block-Blast!-·-More-Games-mini-game-list) | external |  |
 | Study Mini-game: Tic Tac Toe: open it, walk its screens and tabs, verify its cases | study | [Mini-game: Tic Tac Toe](Block-Blast!-·-Mini-game-Tic-Tac-Toe) | external |  |
 | Study Mini-game: Water Sort: open it, walk its screens and tabs, verify its cases | study | [Mini-game: Water Sort](Block-Blast!-·-Mini-game-Water-Sort) | external |  |
-| Study Mini-game: Sudoku: open it, walk its screens and tabs, verify its cases | study | [Mini-game: Sudoku](Block-Blast!-·-Mini-game-Sudoku) | external |  |
 | Look for daily rewards, a daily challenge or a timed event after day 1 | experiment |  | knowledge gap |  |
 | Look for a shop, a no-ads purchase or any offer popup | experiment |  | knowledge gap |  |
 | Run each outcome once under Consecutive Daily Victories: Leaving the app mid-game | experiment | [Consecutive Daily Victories](Block-Blast!-·-Consecutive-Daily-Victories) | knowledge gap |  |
@@ -47,14 +46,14 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Run each outcome once under Adventure hard levels (Next Hard Level): Settings gear > Replay, No Space Left, Back key mid-game opens the home menu with no confirmation; whether the game in progress is kept is NOT verified, Leaving the app mid-game | experiment | Adventure hard levels (Next Hard Level) | knowledge gap |  |
 | Lose Adventure hard level once (replay L5 or next hard) to see its fail screen and cost | experiment | Adventure hard levels (Next Hard Level) | knowledge gap |  |
 | Record which Adventure levels L6-L15 are hard (purple Next Hard Level on the previous win) | experiment | Adventure hard levels (Next Hard Level) | knowledge gap |  |
-| Reach Mahjong no-moves loss (or shuffle prompt), mark screen | study | [Mini-game: Mahjong](Block-Blast!-·-Mini-game-Mahjong) | knowledge gap |  |
 | Find whether Fruit Merge has a win: is making a watermelon an end screen or is the jar endless | experiment | [Mini-game: Fruit Merge](Block-Blast!-·-Mini-game-Fruit-Merge) | knowledge gap |  |
 | Mini-games: reopen One Line, Mahjong and Fruit Merge and record whether each resumes where it was left | experiment | [More Games (mini-game list)](Block-Blast!-·-More-Games-mini-game-list) | knowledge gap |  |
 | Mini-games: count interstitials per win (does every One Line / Mahjong level win play an ad) | experiment | [More Games (mini-game list)](Block-Blast!-·-More-Games-mini-game-list) | knowledge gap |  |
 | See Onet win screen (after the post-win ad; the ad froze twice) and whether any loss exists | experiment | [Mini-game: Onet](Block-Blast!-·-Mini-game-Onet) | knowledge gap |  |
-| Reach Fruit Merge game over again: keep dropping at x=365 until the line is crossed, then Back-key the ad | study | [Mini-game: Fruit Merge](Block-Blast!-·-Mini-game-Fruit-Merge) | knowledge gap |  |
 | Find a way out of the frozen playable ad after a mini-game ends (without a restart) so the win or game over screen behind it is seen | experiment | [More Games (mini-game list)](Block-Blast!-·-More-Games-mini-game-list) | knowledge gap |  |
 | Onet: find when the greyed freeze-time tool becomes usable (timed levels or a level number) | experiment | [Mini-game: Onet](Block-Blast!-·-Mini-game-Onet) | knowledge gap |  |
+| Reach Mahjong no-moves state: pair tiles so twins stay buried until MATCHES reads 0, mark the screen | study | [Mini-game: Mahjong](Block-Blast!-·-Mini-game-Mahjong) | knowledge gap |  |
+| Sudoku: tap Yes on the leave dialog in L2, reopen Sudoku from More Games and record whether L2 resumes with its filled cells and timer or starts fresh | experiment | [Mini-game: Sudoku](Block-Blast!-·-Mini-game-Sudoku) | knowledge gap |  |
 
 ## Waiting
 
@@ -74,6 +73,9 @@ The agent cannot do these tasks until it is given a suitable phone.
 
 | Task | Closed | By | Note |
 |---|---|---|---|
+| Reach Mahjong no-moves loss (or shuffle prompt), mark screen (cancelled) | 2026-10-05 16:00:20 | 20261005-153835-chrono-2FYKPJ#50 | duplicate of mahjong-loss-3 (same goal, set by session 153835 with the method: leave twins buried until MATCHES reads 0); this session won L2 instead |
+| Study Mini-game: Sudoku: open it, walk its screens and tabs, verify its cases | 2026-10-05 15:57:15 | 20261005-153835-chrono-2FYKPJ#50 | Walked tutorial, board, mistake, out-of-hearts sheet, win panel, L2 opens |
+| Reach Fruit Merge game over again: keep dropping at x=365 until the line is crossed, then Back-key the ad | 2026-10-05 15:44:13 | 20261005-153835-chrono-2FYKPJ#12 | Game over reached after about 140 center drops (score 7680); video ad then store sheet, launch+Back showed Game Over screen |
 | Reach Fruit Merge game over: drop mismatched fruits to overflow, mark loss screen (cancelled) | 2026-10-05 13:33:05 | 20261005-131038-chrono-2FYKPJ#18 | superseded by fruit-merge-loss-2 (same goal with the working recipe: drop at x=365 about 50 times, then Back-key the ad); the overflow was reached at step 9 but the ad froze and hid the game over |
 | Study Mini-game: Onet: open it, walk its screens and tabs, verify its cases | 2026-10-05 13:33:04 | 20261005-131038-chrono-2FYKPJ#41 | screen, rules, progression and limits closed (steps 25-41, tutorial, L1 cleared, tools, restart prompt counts a Loss); win and loss screens continue in onet-win-loss |
 | Study Mini-game: One Line: open it, walk its screens and tabs, verify its cases | 2026-10-05 13:09:43 | 20261005-125535-chrono-2FYKPJ#45 | Walked tutorial, L1 win, L2 dead end and hint, interstitials; playable ad after L2 stuck, restart needed |
