@@ -1,8 +1,8 @@
-*Live: generated from the newest sessions on chrono at 2026-10-05 12:10. The reviewed copy in the repository ([`wiki/com.block.juggle/features.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.block.juggle/features.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-05 13:12. The reviewed copy in the repository ([`wiki/com.block.juggle/features.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.block.juggle/features.md)) comes with the nightly dream.*
 
 # Features: Block Blast!
 
-Version: **10.8.1** · features: **23**, documented: **8** · cases closed: **130 / 205** · all sections found: **no**
+Version: **10.8.1** · features: **23**, documented: **8** · cases closed: **145 / 205** · all sections found: **no**
 
 Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.block.juggle/research.yaml) by `sw.py render`. Tasks: [tasks.md](Block-Blast!-·-Tasks).
 
@@ -13,13 +13,13 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | [Classic mode (endless 8x8)](Block-Blast!-·-Classic-mode-endless-8x8) |  | ✅ documented | 12 / 14 | What the green dot ring around the classic board means (seen from score ~319 of the first game); Is a revive / second chance offered at game over in later games?; Classic: press Back with score > 0, then Classic: is the game in progress kept? Also leave the app mid-game and launch | 10.8.1 |
 | [Settings](Block-Blast!-·-Settings) |  | 🛠 in progress | 4 / 7 | What the red vibration badge on the gear means and when it clears; Study Settings: open it, walk its screens and tabs, verify its cases |  |
 | [Skins (Default Skin button)](Block-Blast!-·-Skins-Default-Skin-button) |  | 🔎 seen | 1 / 8 | What makes the grey Default Skin button in Settings active (other skins)?; Study Skins (Default Skin button): open it, walk its screens and tabs, verify its cases |  |
-| [More Games (mini-game list)](Block-Blast!-·-More-Games-mini-game-list) |  | 🛠 in progress | 5 / 6 | Study More Games (mini-game list): open it, walk its screens and tabs, verify its cases |  |
-| [Mini-game: One Line](Block-Blast!-·-Mini-game-One-Line) |  | 🛠 in progress | 2 / 8 | Study Mini-game: One Line: open it, walk its screens and tabs, verify its cases |  |
+| [More Games (mini-game list)](Block-Blast!-·-More-Games-mini-game-list) |  | 🛠 in progress | 5 / 6 | Study More Games (mini-game list): open it, walk its screens and tabs, verify its cases; Mini-games: reopen One Line, Mahjong and Fruit Merge and record whether each resumes where it was left; Mini-games: count interstitials per win (does every One Line / Mahjong level win play an ad) |  |
+| [Mini-game: One Line](Block-Blast!-·-Mini-game-One-Line) |  | 🛠 in progress | 8 / 8 |  |  |
 | [Mini-game: Tic Tac Toe](Block-Blast!-·-Mini-game-Tic-Tac-Toe) |  | 🛠 in progress | 2 / 8 | Study Mini-game: Tic Tac Toe: open it, walk its screens and tabs, verify its cases |  |
-| [Mini-game: Fruit Merge](Block-Blast!-·-Mini-game-Fruit-Merge) |  | 🛠 in progress | 2 / 8 | Study Mini-game: Fruit Merge: open it, walk its screens and tabs, verify its cases |  |
+| [Mini-game: Fruit Merge](Block-Blast!-·-Mini-game-Fruit-Merge) |  | 🛠 in progress | 6 / 8 | Reach Fruit Merge game over: drop mismatched fruits to overflow, mark loss screen; Find whether Fruit Merge has a win: is making a watermelon an end screen or is the jar endless |  |
 | [Mini-game: Water Sort](Block-Blast!-·-Mini-game-Water-Sort) |  | 🛠 in progress | 2 / 8 | Study Mini-game: Water Sort: open it, walk its screens and tabs, verify its cases |  |
 | [Mini-game: Onet](Block-Blast!-·-Mini-game-Onet) |  | 🛠 in progress | 2 / 8 | Study Mini-game: Onet: open it, walk its screens and tabs, verify its cases |  |
-| [Mini-game: Mahjong](Block-Blast!-·-Mini-game-Mahjong) |  | 🛠 in progress | 2 / 8 | Study Mini-game: Mahjong: open it, walk its screens and tabs, verify its cases |  |
+| [Mini-game: Mahjong](Block-Blast!-·-Mini-game-Mahjong) |  | 🛠 in progress | 7 / 8 | Reach Mahjong no-moves loss (or shuffle prompt), mark screen |  |
 | [Mini-game: Sudoku](Block-Blast!-·-Mini-game-Sudoku) |  | 🛠 in progress | 2 / 8 | Study Mini-game: Sudoku: open it, walk its screens and tabs, verify its cases |  |
 | [Mini-game: Block Slide](Block-Blast!-·-Mini-game-Block-Slide) |  | ✅ documented | 8 / 8 |  | 10.8.1 |
 | [Interstitial ad during classic play](Block-Blast!-·-Interstitial-ad-during-classic-play) |  | ✅ documented | 7 / 7 | How often the game-over interstitial plays; Find how to close the Royal Match interstitial with a store header without opening Google Play | 10.8.1 |
