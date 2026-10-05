@@ -1,8 +1,8 @@
-*Live: generated from the newest sessions on chrono at 2026-10-05 23:32. The reviewed copy in the repository ([`wiki/com.block.juggle/features.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.block.juggle/features.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-06 01:23. The reviewed copy in the repository ([`wiki/com.block.juggle/features.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.block.juggle/features.md)) comes with the nightly dream.*
 
 # Features: Block Blast!
 
-Version: **10.8.1** · features: **23**, documented: **11** · cases closed: **171 / 209** · all sections found: **no**
+Version: **10.8.1** · features: **23**, documented: **14** · cases closed: **182 / 209** · all sections found: **no**
 
 Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.block.juggle/research.yaml) by `sw.py render`. Tasks: [tasks.md](Block-Blast!-·-Tasks).
 
@@ -11,9 +11,9 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | [Terms of Use consent](Block-Blast!-·-Terms-of-Use-consent) |  | 🛠 in progress | 2 / 6 | Study Terms of Use consent: open it, walk its screens and tabs, verify its cases |  |
 | [First-launch tutorial board](Block-Blast!-·-First-launch-tutorial-board) |  | 🛠 in progress | 4 / 7 | Study First-launch tutorial board: open it, walk its screens and tabs, verify its cases; Tap Skip on the first-launch tutorial board and record what follows |  |
 | [Classic mode (endless 8x8)](Block-Blast!-·-Classic-mode-endless-8x8) |  | ✅ documented | 12 / 14 | What the green dot ring around the classic board means (seen from score ~319 of the first game); Is a revive / second chance offered at game over in later games?; Classic: press Back with score > 0, then Classic: is the game in progress kept? Also leave the app mid-game and launch | 10.8.1 |
-| [Settings](Block-Blast!-·-Settings) |  | 🛠 in progress | 4 / 7 | What the red vibration badge on the gear means and when it clears; Study Settings: open it, walk its screens and tabs, verify its cases |  |
-| [Skins (Default Skin button)](Block-Blast!-·-Skins-Default-Skin-button) |  | 🔎 seen | 1 / 8 | What makes the grey Default Skin button in Settings active (other skins)?; Study Skins (Default Skin button): open it, walk its screens and tabs, verify its cases |  |
-| [More Games (mini-game list)](Block-Blast!-·-More-Games-mini-game-list) |  | 🛠 in progress | 5 / 6 | Study More Games (mini-game list): open it, walk its screens and tabs, verify its cases; Mini-games: reopen One Line, Mahjong and Fruit Merge and record whether each resumes where it was left; Mini-games: count interstitials per win (does every One Line / Mahjong level win play an ad) |  |
+| [Settings](Block-Blast!-·-Settings) |  | ✅ documented | 7 / 7 | What the red vibration badge on the gear means and when it clears; Open Privacy Policy, About Us, Contact Us, Share with Friends, social icons in More Settings and note where each leads | 10.8.1 |
+| [Skins (Default Skin button)](Block-Blast!-·-Skins-Default-Skin-button) |  | ✅ documented | 8 / 8 | What makes the grey Default Skin button in Settings active (other skins)? | 10.8.1 |
+| [More Games (mini-game list)](Block-Blast!-·-More-Games-mini-game-list) |  | ✅ documented | 6 / 6 | Mini-games: reopen One Line, Mahjong and Fruit Merge and record whether each resumes where it was left; Mini-games: count interstitials per win (does every One Line / Mahjong level win play an ad) | 10.8.1 |
 | [Mini-game: One Line](Block-Blast!-·-Mini-game-One-Line) |  | 🛠 in progress | 8 / 8 |  |  |
 | [Mini-game: Tic Tac Toe](Block-Blast!-·-Mini-game-Tic-Tac-Toe) |  | ✅ documented | 8 / 8 | Tic Tac Toe: win a real round against the robot and record the win screen and whether the 0 VS 0 scoreboard changes | 10.8.1 |
 | [Mini-game: Fruit Merge](Block-Blast!-·-Mini-game-Fruit-Merge) |  | 🛠 in progress | 8 / 9 | Find whether Fruit Merge has a win: is making a watermelon an end screen or is the jar endless |  |

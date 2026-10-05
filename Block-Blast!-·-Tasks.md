@@ -1,14 +1,14 @@
-*Live: generated from the newest sessions on chrono at 2026-10-05 23:32. The reviewed copy in the repository ([`wiki/com.block.juggle/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.block.juggle/tasks.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-06 01:23. The reviewed copy in the repository ([`wiki/com.block.juggle/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.block.juggle/tasks.md)) comes with the nightly dream.*
 
 # Tasks: Block Blast!
 
-Status: **▶️ active** — ready now: 32
+Status: **▶️ active** — ready now: 30
 
 Mode: **goals** — work through the session goals in order; play levels only as far as an unlock or experiment goal needs; register anything new you notice as a feature or a goal, do not pursue it now
 
 Progress reached: **Water Sort L2** · last new feature found at: **adventure L4**
 
-Goals: study 6, experiment 27 · maps: classic best 327 — 16 new
+Goals: study 4, experiment 27 · maps: classic best 327 — 16 new
 
 Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Block-Blast!-·-How-to-play)): **classic** — studying, solver, levels won 0; **adventure** — mastered, solver, levels won 5, typical 3.1 min; **fruit-merge** — studying, manual, levels won 0; **mahjong-mg** — studying, manual, levels won 1, typical 1.9 min; **one-line** — studying, manual, levels won 0; **onet** — studying, manual, levels won 0; **sudoku** — studying, manual, levels won 1; **water-sort** — studying, manual, levels won 1, typical 1.0 min
 
@@ -27,9 +27,6 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | How often the game-over interstitial plays | experiment | [Interstitial ad during classic play](Block-Blast!-·-Interstitial-ad-during-classic-play) | knowledge gap |  |
 | Study Terms of Use consent: open it, walk its screens and tabs, verify its cases | study | [Terms of Use consent](Block-Blast!-·-Terms-of-Use-consent) | external |  |
 | Study First-launch tutorial board: open it, walk its screens and tabs, verify its cases | study | [First-launch tutorial board](Block-Blast!-·-First-launch-tutorial-board) | external |  |
-| Study Settings: open it, walk its screens and tabs, verify its cases | study | [Settings](Block-Blast!-·-Settings) | external |  |
-| Study Skins (Default Skin button): open it, walk its screens and tabs, verify its cases | study | [Skins (Default Skin button)](Block-Blast!-·-Skins-Default-Skin-button) | external |  |
-| Study More Games (mini-game list): open it, walk its screens and tabs, verify its cases | study | [More Games (mini-game list)](Block-Blast!-·-More-Games-mini-game-list) | external |  |
 | Look for daily rewards, a daily challenge or a timed event after day 1 | experiment |  | knowledge gap |  |
 | Look for a shop, a no-ads purchase or any offer popup | experiment |  | knowledge gap |  |
 | Run each outcome once under Consecutive Daily Victories: Leaving the app mid-game | experiment | [Consecutive Daily Victories](Block-Blast!-·-Consecutive-Daily-Victories) | knowledge gap |  |
@@ -52,6 +49,7 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Sudoku: tap Yes on the leave dialog in L2, reopen Sudoku from More Games and record whether L2 resumes with its filled cells and timer or starts fresh | experiment | [Mini-game: Sudoku](Block-Blast!-·-Mini-game-Sudoku) | knowledge gap |  |
 | Water Sort: find a loss/stuck state, restart, and limits (later levels with fewer empty tubes; leave with back arrow) | study | [Mini-game: Water Sort](Block-Blast!-·-Mini-game-Water-Sort) | knowledge gap |  |
 | Tic Tac Toe: win a real round against the robot and record the win screen and whether the 0 VS 0 scoreboard changes | experiment | [Mini-game: Tic Tac Toe](Block-Blast!-·-Mini-game-Tic-Tac-Toe) | knowledge gap |  |
+| Open Privacy Policy, About Us, Contact Us, Share with Friends, social icons in More Settings and note where each leads | study | [Settings](Block-Blast!-·-Settings) | knowledge gap |  |
 
 ## Waiting
 
@@ -71,6 +69,9 @@ The agent cannot do these tasks until it is given a suitable phone.
 
 | Task | Closed | By | Note |
 |---|---|---|---|
+| Study Settings: open it, walk its screens and tabs, verify its cases | 2026-10-06 01:21:13 | 20261006-011754-chrono-2FYKPJ#17 | Toggles, slider, More Settings and Terms link checked; rest of links set as settings-links-rest |
+| Study Skins (Default Skin button): open it, walk its screens and tabs, verify its cases | 2026-10-06 01:21:12 | 20261006-011754-chrono-2FYKPJ#17 | Default Skin is a disabled grey button in Settings; tap does nothing; no skin screen exists; unlock rule left to skins-unlock |
+| Study More Games (mini-game list): open it, walk its screens and tabs, verify its cases | 2026-10-06 01:18:53 | 20261006-011754-chrono-2FYKPJ#3 | List of 8 open mini-games walked from the home menu, scrolled to Block Slide; unchanged with progress |
 | Find a way out of the frozen playable ad after a mini-game ends (without a restart) so the win or game over screen behind it is seen | 2026-10-05 23:32:29 | 20261005-231555-chrono-2FYKPJ#25 | Tic Tac Toe: after the round the video ad turns into a Royal Match playable; Back at once does nothing, but after about 40-45 s Back closes it and the Draw / You Lost screen is shown (steps 20-21, 24-25). No restart needed |
 | Study Mini-game: Tic Tac Toe: open it, walk its screens and tabs, verify its cases | 2026-10-05 23:29:11 | 20261005-231555-chrono-2FYKPJ#38 | tutorial, board, draw, loss with ad, Home/Play Again; real win not played |
 | Study Mini-game: Water Sort: open it, walk its screens and tabs, verify its cases | 2026-10-05 23:29:11 | 20261005-231555-chrono-2FYKPJ#38 | tutorial, L1 won, L2 seen, add-tube/hint/undo tested; loss and limits open in water-sort-loss-limits |
