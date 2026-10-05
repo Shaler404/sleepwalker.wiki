@@ -1,18 +1,18 @@
-*Live: generated from the newest sessions on chrono at 2026-10-05 14:03. The reviewed copy in the repository ([`wiki/com.vitastudio.mahjong/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.vitastudio.mahjong/tasks.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-05 22:15. The reviewed copy in the repository ([`wiki/com.vitastudio.mahjong/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.vitastudio.mahjong/tasks.md)) comes with the nightly dream.*
 
 # Tasks: Vita Mahjong
 
-Status: **▶️ active** — ready now: 34
+Status: **▶️ active** — ready now: 33
 
 Mode: **goals** — work through the session goals in order; play levels only as far as an unlock or experiment goal needs; register anything new you notice as a feature or a goal, do not pursue it now
 
 Progress reached: **level 21 (Hard L20 won)** · last new feature found at: **level 21 (Hard L20 won)**
 
-Goals: study 14, unlock 1, experiment 19 · maps: level 19 (restored by Sync Data) — 11 new
+Goals: study 13, unlock 1, experiment 19 · maps: level 19 (restored by Sync Data) — 11 new
 
 Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Vita-Mahjong-·-How-to-play)): **core-match** — broken, solver, levels won 2, typical 16.2 min
 
-Google Play version: **3.40.1** (checked 2026-10-05 13:10:12) · analyzed version: **3.40.1** · FTUE from a fresh install: **never**
+Google Play version: **3.40.1** (checked 2026-10-05 22:05:43) · analyzed version: **3.40.1** · FTUE from a fresh install: **never**
 
 Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.vitastudio.mahjong/research.yaml) by `sw.py render`; do not edit by hand. Feature map: [features.md](Vita-Mahjong-·-Features).
 
@@ -32,7 +32,6 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Study IQ score: open it, walk its screens and tabs, verify its cases | study | [IQ score](Vita-Mahjong-·-IQ-score) | external |  |
 | Study In-level Options: open it, walk its screens and tabs, verify its cases | study | [In-level Options](Vita-Mahjong-·-In-level-Options) | external |  |
 | Study No Ads purchase: open it, walk its screens and tabs, verify its cases | study | [No Ads purchase](Vita-Mahjong-·-No-Ads-purchase) | external |  |
-| Study How to Play: open it, walk its screens and tabs, verify its cases | study | [How to Play](Vita-Mahjong-·-How-to-Play) | external |  |
 | Study Hard level: open it, walk its screens and tabs, verify its cases | study | [Hard level](Vita-Mahjong-·-Hard-level) | external |  |
 | Tile set vs board: find whether the chosen tile set or the level decides the board's faces and face-down color | experiment | [Theme (tiles and background)](Vita-Mahjong-·-Theme-tiles-and-background) | knowledge gap |  |
 | Look for daily rewards or a daily challenge: open the game on a new day and check the home and launch popups | experiment | [Home screen](Vita-Mahjong-·-Home-screen) | knowledge gap |  |
@@ -43,7 +42,6 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Study IQ bonus tiles: match an IQ+N tile pair and record how much the IQ score grows | experiment | IQ bonus tiles | knowledge gap |  |
 | Find what Revive in the Out of space window costs (badge 5: a rewarded video or free revives) | experiment | [Tray mahjong level](Vita-Mahjong-·-Tray-mahjong-level) | knowledge gap |  |
 | Run each outcome once under Daily Victories streak: Restart in the Out of space window, Force-stop after one pair cleared (IQ 40.4) | experiment | Daily Victories streak | knowledge gap |  |
-| Study Daily Victories: chests at 10/20/30, earn leaves by winning daily | study | Daily Victories streak | knowledge gap |  |
 | Daily Victories: see what the 10-day chest gives (a tap on the chest shows nothing) | experiment | Daily Victories streak | knowledge gap |  |
 | See what Shuffle and Undo offer at 0 (as Hint: a video for 2?) | experiment | [Boosters: Shuffle, Hint, Undo](Vita-Mahjong-·-Boosters-Shuffle,-Hint,-Undo) | knowledge gap |  |
 | Find why Picture tiles (framed art, zodiac, blank card) appeared: ordinary pairs among tile faces; framed art first noted on L12-L19 | experiment | Picture tiles (framed art, zodiac, blank card) | knowledge gap |  |
@@ -54,6 +52,7 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Study Leagues: open the home badge, mark the full board and the rewards per rank, promotion and relegation | study | [Leagues](Vita-Mahjong-·-Leagues) | knowledge gap |  |
 | Study Combo: what breaks the streak (a pause, a tray tile), whether a tier gives anything beyond the win-screen number, its first level | experiment | Combo streak | knowledge gap |  |
 | Rate Us prompt: after closing it with X, does it come back on later wins (which level)? | experiment | Rate us button | knowledge gap |  |
+| Study Notification prompt: open it, walk its screens and tabs, verify its cases | study | Notification prompt | external |  |
 
 ## Waiting
 
@@ -76,6 +75,8 @@ The agent cannot do these tasks until it is given a suitable phone.
 
 | Task | Closed | By | Note |
 |---|---|---|---|
+| Study How to Play: open it, walk its screens and tabs, verify its cases | 2026-10-05 22:13:40 | 20261005-221108-chrono-2FYKPJ#9 | Re-walked on 3.40.1 (L21 Options): 2 pages, X closes to level, matches wiki; marked page 1/2. |
+| Study Daily Victories: chests at 10/20/30, earn leaves by winning daily | 2026-10-05 22:12:38 | 20261005-221108-chrono-2FYKPJ#3 | Re-walked screen: streak 1, 10/20/30 chests, chest tap gives no preview, month arrow no change. Rewards/break/save still need days (dv-chest-10, dv-day2). |
 | First look at Leagues: open it once, record what it is and decide whether it needs a full study | 2026-10-05 14:02:36 | 20261005-133525-chrono-2FYKPJ#41 | Leagues: Bronze of 5 tiers, groups of 50, 福 tiles = points (Hard x2), ~24h period, home badge entry; needs a full study (rewards, end of period) |
 | Find why Level avatar frames appeared: earned at level milestones: a frame badged 10 is owned at level 19, so likely one frame per 10 levels | 2026-10-05 14:02:17 | planner | the trigger is recorded as a fact: the level chest at L20 gave a 'Level 20' avatar frame: frames come from the 10-level chests [20261005-133525-chrono-2FYKPJ#46] |
 | Study Level progress chest: open it, walk its screens and tabs, verify its cases | 2026-10-05 14:02:17 | 20261005-133525-chrono-2FYKPJ#47 | All checklist items closed: earned per won level, chest every 10 levels, L20 contents Hint/frame/Undo, Collect x2 by video |
