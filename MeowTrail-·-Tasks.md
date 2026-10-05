@@ -1,18 +1,18 @@
-*Live: generated from the newest sessions on chrono at 2026-10-05 12:10. The reviewed copy in the repository ([`wiki/com.oakever.akari/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.akari/tasks.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-05 14:18. The reviewed copy in the repository ([`wiki/com.oakever.akari/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.akari/tasks.md)) comes with the nightly dream.*
 
 # Tasks: MeowTrail
 
-Status: **▶️ active** — ready now: 15
+Status: **▶️ active** — ready now: 11
 
 Mode: **goals** — work through the session goals in order; play levels only as far as an unlock or experiment goal needs; register anything new you notice as a feature or a goal, do not pursue it now
 
-Progress reached: **level 21** · last new feature found at: **level 21**
+Progress reached: **level 25** · last new feature found at: **level 21**
 
-Goals: study 4, experiment 11 · maps: level 2 — 4 new
+Goals: study 1, experiment 10 · maps: level 2 — 4 new
 
-Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](MeowTrail-·-How-to-play)): **Cat placement (Light Up rules)** — mastered, solver, levels won 20, typical 0.4 min
+Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](MeowTrail-·-How-to-play)): **Cat placement (Light Up rules)** — mastered, solver, levels won 24, typical 0.5 min
 
-Google Play version: **1.0.2** (checked 2026-10-05 07:10:09) · analyzed version: **1.0.2** · FTUE from a fresh install: **never**
+Google Play version: **1.0.2** (checked 2026-10-05 13:10:12) · analyzed version: **1.0.2** · FTUE from a fresh install: **never**
 
 Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.akari/research.yaml) by `sw.py render`; do not edit by hand. Feature map: [features.md](MeowTrail-·-Features).
 
@@ -29,12 +29,8 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Open the bulb hint and close it without Apply: is the unit refunded? | experiment | [Cat and bulb boosters](MeowTrail-·-Cat-and-bulb-boosters) | knowledge gap |  |
 | Run each outcome once under Hard levels: Back arrow leaves for Home at once, Force-stop and relaunch mid-level (1 cat placed) lands on Home with the same Level N button, no penalty seen; whether the board keeps the placed cat was not checked (exp-exit-app-board) | experiment | Hard levels | knowledge gap |  |
 | Read the unread Help Center tabs (Beginners Guide, Items, Ad Issues, the tab past Items) and the Gameplay articles on exit and restart; every unseen feature they name is recorded | experiment | [Help Center](MeowTrail-·-Help-Center) | knowledge gap |  |
-| Study the Rate us prompt (after level 9): stars, Rate Us, X, whether it returns | study | Rate us prompt | knowledge gap |  |
-| Interstitial ads: which level starts show one from level 21 to 30, and how the ad closes (timer, cross, what follows) | experiment | Interstitial ads | knowledge gap |  |
-| Banner ad: on which screens it shows (level, win, Home), whether it has a close cross, and whether it was on levels before 16 | experiment | Banner ad on the level screen | knowledge gap |  |
 | Look for a remove-ads offer now that ads run from level 16 (Home, Settings, win screen, after an interstitial) | experiment | [Home screen](MeowTrail-·-Home-screen) | knowledge gap |  |
-| Study Interstitial ads: open it, walk its screens and tabs, verify its cases | study | Interstitial ads | external |  |
-| Study Banner ad on the level screen: open it, walk its screens and tabs, verify its cases | study | Banner ad on the level screen | external |  |
+| Experiment: find what sets the cat skin on each level (blue L21, pink L22, grey-blue L23, yellow L24) and whether skins are a collection with an entry | experiment | [Akari level](MeowTrail-·-Akari-level) | knowledge gap |  |
 
 ## Waiting
 
@@ -47,11 +43,17 @@ The agent cannot do these tasks until it is given a suitable phone.
 | Task | What to provide | Feature |
 |---|---|---|
 | Replay first-launch Terms consent screen on a fresh install | a phone with a fresh install: uninstall the game and install it again (or clear its data), then connect the phone | [Terms consent](MeowTrail-·-Terms-consent) |
+| Rate us: test stars, Rate Us and whether it returns on win of level 9 | a phone with a fresh install: uninstall the game and install it again (or clear its data), then connect the phone | Rate us prompt |
 
 ## Done
 
 | Task | Closed | By | Note |
 |---|---|---|---|
+| Study the Rate us prompt (after level 9): stars, Rate Us, X, whether it returns (cancelled) | 2026-10-05 14:18:12 | 20261005-141041-chrono-2FYKPJ#10 | Duplicate of rate-us-answers: the prompt showed only on the level 9 win and does not come back on this install (no prompt on wins 10-24), so stars/Rate Us/return need a fresh install; chk-screen, chk-entry, chk-appeared already closed |
+| Banner ad: on which screens it shows (level, win, Home), whether it has a close cross, and whether it was on levels before 16 | 2026-10-05 14:18:12 | 20261005-141041-chrono-2FYKPJ#9 | Banner on every level screen 21-24 with rotating creatives (shots 4, 12); not on the win screen (shot 7) nor Home (shot 2); only AdChoices i, no cross; absent on levels 15 and earlier (20261005-080420#42) |
+| Interstitial ads: which level starts show one from level 21 to 30, and how the ad closes (timer, cross, what follows) | 2026-10-05 14:18:11 | 20261005-141041-chrono-2FYKPJ#9 | Win-screen Level N starts 16,18,20,22,24 had an interstitial, 17,19,21 (Home),23 none: every even level start. No close cross in 20-28 s; both L22 and L24 ads ended in the Play Store, launch returned to the level. Levels 25-30 not checked, the pattern held over 5 pairs |
+| Study Interstitial ads: open it, walk its screens and tabs, verify its cases | 2026-10-05 14:16:20 | 20261005-141041-chrono-2FYKPJ#10 | Every even level start from the win screen (16-24); none from Home start of 21 or odd; no close cross, ends in Play Store after ~20-28 s |
+| Study Banner ad on the level screen: open it, walk its screens and tabs, verify its cases | 2026-10-05 14:16:20 | 20261005-141041-chrono-2FYKPJ#10 | Banner on level screens from 16, rotating creatives, hidden on win screen, no close control |
 | Run quit and exit-app under Hard levels: needs the next Hard level (30) (cancelled) | 2026-10-05 08:32:05 | 20261005-080420-chrono-2FYKPJ#56 | duplicate of outcomes-hard-level (the matrix goal now holds only quit and exit-app; next Hard level is 30) |
 | Find the first level that shows an interstitial (none through level 4) and register the ad feature | 2026-10-05 08:32:02 | 20261005-080420-chrono-2FYKPJ#41 | First interstitial on the start of level 16 (none on 4-15); banner on the level screen from 16; registered as interstitial-ad and banner-ad |
 | Study Hard levels: open it, walk its screens and tabs, verify its cases | 2026-10-05 08:25:33 | 20261005-080420-chrono-2FYKPJ#56 | Hard every 10th level (10, 20): red Hard badge above the Level button on the previous win screen and a Hard label under the level title; same rules, bigger boards; win and fail screens as base; quit and exit-app cells still open (task hard-quit-exit) |
