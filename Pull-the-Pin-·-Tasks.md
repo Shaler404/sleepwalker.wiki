@@ -1,14 +1,14 @@
-*Live: generated from the newest sessions on chrono at 2026-10-05 12:10. The reviewed copy in the repository ([`wiki/com.maroieqrwlk.unpin/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.maroieqrwlk.unpin/tasks.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-05 12:56. The reviewed copy in the repository ([`wiki/com.maroieqrwlk.unpin/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.maroieqrwlk.unpin/tasks.md)) comes with the nightly dream.*
 
 # Tasks: Pull the Pin
 
-Status: **▶️ active** — ready now: 37
+Status: **▶️ active** — ready now: 36
 
 Mode: **goals** — work through the session goals in order; play levels only as far as an unlock or experiment goal needs; register anything new you notice as a feature or a goal, do not pursue it now
 
 Progress reached: **level 15** · last new feature found at: **level 15**
 
-Goals: study 14, unlock 8, experiment 15 · maps: level 3 — 6 new
+Goals: study 12, unlock 8, experiment 18 · maps: level 3 — 6 new
 
 Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Pull-the-Pin-·-How-to-play)): **pin-pull** — mastered, solver, levels won 16, typical 1.2 min
 
@@ -20,10 +20,8 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 
 | Task | Kind | Feature | Source | Note |
 |---|---|---|---|---|
-| Recheck the features on version 241.5.2 | recheck |  | external | a newer version is on Google Play: update the game on the phone, then recheck the documented features and look for new ones |
 | Study Settings: open it, walk its screens and tabs, verify its cases | study | [Settings](Pull-the-Pin-·-Settings) | external |  |
 | Study Remove Ads: open it, walk its screens and tabs, verify its cases | study | [Remove Ads](Pull-the-Pin-·-Remove-Ads) | external |  |
-| Study Level path header: open it, walk its screens and tabs, verify its cases | study | [Level path header](Pull-the-Pin-·-Level-path-header) | external |  |
 | Study the notification prompt: whether it comes back after Don't allow | study | Notification permission prompt | knowledge gap |  |
 | Run each outcome once under Multi Stage Level: Balls fell out | experiment | [Multi Stage Level](Pull-the-Pin-·-Multi-Stage-Level) | knowledge gap | every known outcome of the base level was run under Multi Stage Level |
 | Open the map chest (OPEN after the 15 min timer) | study | [Map chest with timer](Pull-the-Pin-·-Map-chest-with-timer) | knowledge gap |  |
@@ -56,13 +54,17 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Unlock Color Bucket Level: reach the 'Color Bucket Level' node (level 19) | unlock | Color Bucket Level | knowledge gap | the lock seen on screen (feature --locked) |
 | Find which levels carry a golden star-wand pin: only skull (hard) levels or others too | experiment | [Golden pins (league score)](Pull-the-Pin-·-Golden-pins-league-score) | knowledge gap |  |
 | Gumball: coin spin once the balance is 375 or more; does the price rise again? Is there a cap or cooldown on Spin with video? | experiment | [Gumball machine](Pull-the-Pin-·-Gumball-machine) | knowledge gap |  |
-| Study Daily tasks: open it, walk its screens and tabs, verify its cases | study | Daily tasks | external |  |
+| Reach 15 stars in Daily tasks and claim the first gift (+74 coins) | experiment | Daily tasks | knowledge gap |  |
+| Purple ! on a level circle means a special level type (multi-stage or new mode) | experiment | [Level path header](Pull-the-Pin-·-Level-path-header) | knowledge gap |  |
 
 ## Waiting
 
 | Task | Not before | Kind | Feature |
 |---|---|---|---|
 | Skip a day of Daily Rewards and check if the calendar resets | 2026-10-05 21:48:44 | check | [Daily Rewards](Pull-the-Pin-·-Daily-Rewards) |
+| Find when the next Daily Rewards day opens: UTC midnight (02:00 local, UTC+2) | 2026-10-06 00:20:00 | experiment | [Daily Rewards](Pull-the-Pin-·-Daily-Rewards) |
+| Daily tasks after local midnight: which tasks renew, are unclaimed stars or gifts kept | 2026-10-06 00:30:00 | check | Daily tasks |
+| Skip one whole local day of Daily tasks and see what is lost (unclaimed stars, gifts, task list) | 2026-10-07 00:30:00 | check | Daily tasks |
 | Pull Fest league: record the end-of-period rewards and reset when Time Left (6d 1h on 2026-10-04 01:00) runs out | 2026-10-10 02:00:00 | check | [Pull Fest Ranking (Bronze League)](Pull-the-Pin-·-Pull-Fest-Ranking-Bronze-League) |
 | Check whether pins and golden pins reset when the league week ends (5d 1h left on 2026-10-05 01:50) | 2026-10-10 04:00:00 | check | [Golden pins (league score)](Pull-the-Pin-·-Golden-pins-league-score) |
 
@@ -78,6 +80,9 @@ The agent cannot do these tasks until it is given a suitable phone.
 
 | Task | Closed | By | Note |
 |---|---|---|---|
+| Study Level path header: open it, walk its screens and tabs, verify its cases | 2026-10-05 12:54:19 | 20261005-125008-chrono-2FYKPJ#13 | Header and map nodes walked; nothing tappable; badges: check on won, purple ! on special levels (exp-level-path-badge set) |
+| Study Daily tasks: open it, walk its screens and tabs, verify its cases | 2026-10-05 12:53:15 | 20261005-125008-chrono-2FYKPJ#8 | Screen, 5 tasks, 3 gifts (74 coins, 149 coins, skin at 15/30/50 stars), Skip by video verified; next-day/missed set as followup daily-tasks-next-day |
+| Recheck the features on version 241.5.2 | 2026-10-05 12:51:12 | 20261005-125008-chrono-2FYKPJ#1 | Phone already on 241.5.2 (start reply). Map entry points same as 241.5.1 plus the Daily tasks clipboard (shot 4); Daily Rewards day 3 claimed +100 (shot 3) |
 | After declining the race: does it come back, and is there a map entry for it? | 2026-10-05 01:53:12 | 20261005-014031-chrono-2FYKPJ#3 | After declining at L11, the 'New race started!' popup came back on leaving L13 (15 levels, 5h58m, +250, shot 7); declined again; no race button on the map |
 | Golden pins: what they give in the league and the +5 golden pins video offer | 2026-10-05 01:53:11 | 20261005-014031-chrono-2FYKPJ#19 | After the L14 win: Pins 64, Golden 1, Total 69; the +5 video gave Golden 6, Total 94 (golden = 5 points), rank 458 -> 343; offered once per played win, not after a Jump to Level skip |
 | Find how a flame-skull level (L14) differs from a plain skull level (L12) | 2026-10-05 01:53:10 | 20261005-014031-chrono-2FYKPJ#16 | L14 (flame skull) played like L12: a normal pin-pull board, same header with the red ring (flame badge), no popup, no golden pin (Golden stayed 1 until the +5 video), same loss and win flow, +25 coins. Only the board is harder (lost try 1). No difference beyond the badge |
