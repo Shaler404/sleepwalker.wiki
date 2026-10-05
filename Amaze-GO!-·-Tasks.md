@@ -1,4 +1,4 @@
-*Live: generated from the newest sessions on chrono at 2026-10-05 23:12. The reviewed copy in the repository ([`wiki/com.oakever.arrows/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.arrows/tasks.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-05 23:52. The reviewed copy in the repository ([`wiki/com.oakever.arrows/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.arrows/tasks.md)) comes with the nightly dream.*
 
 # Tasks: Amaze GO!
 
@@ -6,11 +6,11 @@ Status: **▶️ active** — ready now: 22
 
 Mode: **goals** — work through the session goals in order; play levels only as far as an unlock or experiment goal needs; register anything new you notice as a feature or a goal, do not pursue it now
 
-Progress reached: **level 15 hard retry** · last new feature found at: **level 15 hard retry**
+Progress reached: **level 17 continue-ad test** · last new feature found at: **level 15 hard retry**
 
-Goals: study 4, unlock 3, experiment 15 · maps: ? — 8 new
+Goals: study 3, unlock 2, experiment 18 · maps: ? — 8 new
 
-Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Amaze-GO!-·-How-to-play)): **arrows-escape** — broken, solver, levels won 15, typical 2.6 min
+Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Amaze-GO!-·-How-to-play)): **arrows-escape** — broken, solver, levels won 17, typical 5.5 min
 
 Google Play version: **1.32.0** (checked 2026-10-05 22:05:43) · analyzed version: **1.33.0** · FTUE from a fresh install: **never**
 
@@ -22,7 +22,6 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 |---|---|---|---|---|
 | Unlock Shark Run: level 70 | unlock | [Shark Run](Amaze-GO!-·-Shark-Run) | knowledge gap | the lock seen on screen (feature --locked) |
 | Unlock Daily Challenge: level 20 | unlock | [Daily Challenge](Amaze-GO!-·-Daily-Challenge) | knowledge gap | the lock seen on screen (feature --locked) |
-| Unlock Event Countryside Capers: level 16 | unlock | [Event Countryside Capers](Amaze-GO!-·-Event-Countryside-Capers) | knowledge gap | the lock seen on screen (feature --locked) |
 | Run each outcome once under Daily Streak: Out of lives, Restart from Out of Lives popup resets the board immediately, no confirmation, no life cost, Force-stop and relaunch mid-level, Restart from the in-level gear popup (Restart board) | experiment | [Daily Streak](Amaze-GO!-·-Daily-Streak) | knowledge gap |  |
 | Theme picker: find whether the chosen theme stays after leaving the level and after an app restart | experiment | [Theme picker (palette icon in the level HUD)](Amaze-GO!-·-Theme-picker-palette-icon-in-the-level-HUD) | knowledge gap |  |
 | Find whether the hint bulb appears on Normal levels after Hard level 5 (level 6) and whether a used hint changes the win screen | experiment | [Hint (bulb button in the level HUD)](Amaze-GO!-·-Hint-bulb-button-in-the-level-HUD) | knowledge gap |  |
@@ -36,12 +35,13 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Find why Red level node (level 20) appeared: level 20 node is red on the path after L15 win: probably a harder tier than purple Hard | experiment | Red level node (level 20) | knowledge gap |  |
 | Run each outcome once under Red level node (level 20): Back arrow top left leaves the level for home at once, no confirmation; drops were full, no cost seen; Play still shows the same level, Win screen, Out of lives, Restart from Out of Lives popup resets the board immediately, no confirmation, no life cost, Force-stop and relaunch mid-level, Restart from the in-level gear popup (Restart board) | experiment | Red level node (level 20) | knowledge gap |  |
 | Find when the Out of Lives Continue is free vs needs an ad | experiment | [Drops (mistake allowance in the level HUD)](Amaze-GO!-·-Drops-mistake-allowance-in-the-level-HUD) | knowledge gap |  |
-| Solver taps 14 arrows with only 1 free on normal boards (L16): blocked taps lose drops; sparse-board pitch doubles (L15) | check | [Level (arrows-escape board)](Amaze-GO!-·-Level-arrows-escape-board) | from the game |  |
 | Study Red level node (level 20): open it, walk its screens and tabs, verify its cases | study | Red level node (level 20) | external |  |
-| Study Interstitial ad (after a gear-popup restart or a win): open it, walk its screens and tabs, verify its cases | study | Interstitial ad (after a gear-popup restart or a win) | external |  |
-| Study Rewarded ad for Continue (Out of Lives): open it, walk its screens and tabs, verify its cases | study | Rewarded ad for Continue (Out of Lives) | external |  |
 | Study Rewarded ad on the hint bulb (AD badge): open it, walk its screens and tabs, verify its cases | study | Rewarded ad on the hint bulb (AD badge) | external |  |
 | Find when the in-game Notifications popup comes back (every launch, daily, after N launches) and what its X does | experiment | Notification permission prompt | knowledge gap |  |
+| Run each outcome once under Event Countryside Capers: Back arrow top left leaves the level for home at once, no confirmation; drops were full, no cost seen; Play still shows the same level, Win screen, Out of lives, Restart from Out of Lives popup resets the board immediately, no confirmation, no life cost, Force-stop and relaunch mid-level, Restart from the in-level gear popup (Restart board) | experiment | [Event Countryside Capers](Amaze-GO!-·-Event-Countryside-Capers) | knowledge gap |  |
+| Study Event Countryside Capers: (i) rules, event levels, timer, rewards | study | [Event Countryside Capers](Amaze-GO!-·-Event-Countryside-Capers) | knowledge gap |  |
+| Interstitials skip a win soon after a rewarded ad and start at about L15 | experiment | Interstitial ad (after a gear-popup restart or a win) | knowledge gap |  |
+| Look for a Remove Ads offer, shop or VIP now that interstitials run (from L15) | experiment | Interstitial ad (after a gear-popup restart or a win) | knowledge gap |  |
 
 ## Waiting
 
@@ -64,6 +64,11 @@ The agent cannot do these tasks until it is given a suitable phone.
 
 | Task | Closed | By | Note |
 |---|---|---|---|
+| Study Interstitial ad (after a gear-popup restart or a win): open it, walk its screens and tabs, verify its cases | 2026-10-05 23:48:19 | 20261005-233140-chrono-2FYKPJ#49 | Marked screen (video with skip icon top left, app card, (i)), end card (Play Now, no X after 45 s), Back closes it to the win card with the win kept. Shown after the L16 win by itself ~3 s after the win card; not after the L17 win that followed a rewarded Continue (cooldown hypothesis: exp-interstitial-cooldown). |
+| Study Rewarded ad for Continue (Out of Lives): open it, walk its screens and tabs, verify its cases | 2026-10-05 23:48:19 | 20261005-233140-chrono-2FYKPJ#49 | L17 Out of Lives (3 deliberate blocked taps): Continue with video icon -> a 2-ad pod ('Ad 1 of 2', then a second video), ~35 s, end card with 'X Reward granted' top left; X returns to the board with 3 drops, board kept, blocked arrows stay red. Level then won by the solver: Clutch Comeback! 2 stars. |
+| Solver taps 14 arrows with only 1 free on normal boards (L16): blocked taps lose drops; sparse-board pitch doubles (L15) | 2026-10-05 23:40:30 | 20261005-233140-chrono-2FYKPJ#23 | L16 won (Last Life Win!, 1 star, 2 mistakes) with the lab chain budget: round 4 (5 free + 4 chained) lost 2 drops. Frames 11-12: the round's first tap, on a free arrow (the hooked left-pointing arrow at col 463), was IGNORED (no red, still on the board), and the two taps that depended on it turned red (2 drops). Cause = ignored taps on free parents, not a logic error. Rounds 5-17 tapped only free arrows: no drop lost, level done in 3.6 min. Fix: chain budget forced to 0 in solvers/arrows-escape.py. Pitch stayed right all level (memory pitch). Verify on L17. |
+| First look at Event Countryside Capers: open it once, record what it is and decide whether it needs a full study | 2026-10-05 23:32:42 | 20261005-233140-chrono-2FYKPJ#2 | Opened once after the L15 win (lock Lv.16): intro popup, then its own path of event levels starting at 1. Needs a full study: (i) rules, event levels, timer on the home card (not seen on the path screen), rewards. |
+| Unlock Event Countryside Capers: level 16 | 2026-10-05 23:32:03 | planner | seen open at level 15 hard retry |
 | Find what the red level 20 node is (Hard tier above purple?) and which later levels are red (cancelled) | 2026-10-05 23:11:57 | review-20261005 | duplicate: study-super-hard-level (its checklist: announce, differs, frequency of red levels) and appeared-super-hard-level cover the red L20 node |
 | Run each outcome once under Hard level (purple, larger zoomable board): Restart from the in-level gear popup (Restart board) | 2026-10-05 23:11:10 | planner | every known outcome of the base level was run under Hard level (purple, larger zoomable board) |
 | Find which level numbers are Hard up to level 20 (purple nodes on the level path) and whether the pattern is fixed | 2026-10-05 23:06:40 | 20261005-224323-chrono-2FYKPJ#50 | Purple (Hard) nodes seen on path: 5, 8, 10, 13, 15, 18; 14, 16, 17, 19 normal. Gaps alternate 3,2,3,2,3 (every 2.5 levels), next would be 20 by the rule but L20 node is RED, not purple (frame shot 77): a separate tier, registered as super-hard-level. Rule fits 5-18; 20 not verified as Hard, 21+ unseen. |
