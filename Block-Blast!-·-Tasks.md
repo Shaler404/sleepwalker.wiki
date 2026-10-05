@@ -1,16 +1,16 @@
-*Live: generated from the newest sessions on chrono at 2026-10-05 00:55. The reviewed copy in the repository ([`wiki/com.block.juggle/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.block.juggle/tasks.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-05 02:01. The reviewed copy in the repository ([`wiki/com.block.juggle/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.block.juggle/tasks.md)) comes with the nightly dream.*
 
 # Tasks: Block Blast!
 
-Status: **▶️ active** — ready now: 32
+Status: **▶️ active** — ready now: 31
 
 Mode: **goals** — work through the session goals in order; play levels only as far as an unlock or experiment goal needs; register anything new you notice as a feature or a goal, do not pursue it now
 
-Progress reached: **adventure L4** · last new feature found at: **adventure L4**
+Progress reached: **adventure L5** · last new feature found at: **adventure L4**
 
-Goals: study 15, experiment 18 · maps: classic best 327 — 16 new
+Goals: study 12, experiment 20 · maps: classic best 327 — 16 new
 
-Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Block-Blast!-·-How-to-play)): **classic** — studying, solver, levels won 0; **adventure** — mastered, solver, levels won 4, typical 2.7 min
+Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Block-Blast!-·-How-to-play)): **classic** — studying, solver, levels won 0; **adventure** — mastered, solver, levels won 5, typical 3.1 min
 
 Google Play version: **10.8.0** (checked 2026-10-05 00:13:01) · analyzed version: **10.8.1** · FTUE from a fresh install: **never**
 
@@ -40,8 +40,6 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Look for daily rewards, a daily challenge or a timed event after day 1 | experiment |  | knowledge gap |  |
 | Look for a shop, a no-ads purchase or any offer popup | experiment |  | knowledge gap |  |
 | Run each outcome once under Consecutive Daily Victories: Leaving the app mid-game | experiment | [Consecutive Daily Victories](Block-Blast!-·-Consecutive-Daily-Victories) | knowledge gap |  |
-| Study the home menu (Adventure, Medal, daily victories, cross-promo icons) | study | [Home menu](Block-Blast!-·-Home-menu) | knowledge gap |  |
-| Study Medal: open it, walk its screens and tabs, verify its cases | study | [Medal](Block-Blast!-·-Medal) | external |  |
 | Run each outcome once under Adventure diamond-collection levels: Leaving the app mid-game | experiment | [Adventure diamond-collection levels](Block-Blast!-·-Adventure-diamond-collection-levels) | knowledge gap |  |
 | Run each outcome once under Adventure Consecutive Victories (win streak): Leaving the app mid-game | experiment | [Adventure Consecutive Victories (win streak)](Block-Blast!-·-Adventure-Consecutive-Victories-win-streak) | knowledge gap |  |
 | Win 2-3 Adventure levels in a row and watch the Consecutive Victories panel: does anything pay at x2, x3? | experiment | [Adventure Consecutive Victories (win streak)](Block-Blast!-·-Adventure-Consecutive-Victories-win-streak) | knowledge gap |  |
@@ -50,8 +48,9 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Find how to close the Royal Match interstitial with a store header without opening Google Play | experiment | [Interstitial ad during classic play](Block-Blast!-·-Interstitial-ad-during-classic-play) | knowledge gap |  |
 | Adventure: tap Retry on the loss panel and Next Level on the win panel; gear > Replay inside a level | experiment | [Adventure mode](Block-Blast!-·-Adventure-mode) | knowledge gap |  |
 | Play Adventure levels 5-12 and record which have gem goals | experiment | [Adventure diamond-collection levels](Block-Blast!-·-Adventure-diamond-collection-levels) | knowledge gap |  |
-| Run each outcome once under Adventure hard levels (Next Hard Level): Settings gear > Replay, No Space Left, Does not apply, Back key mid-game opens the home menu with no confirmation; whether the game in progress is kept is NOT verified, Leaving the app mid-game | experiment | Adventure hard levels (Next Hard Level) | knowledge gap |  |
-| Study Adventure hard levels: start L5 (Next Hard Level), record its screen, what differs from a normal level, its win and its loss | study | Adventure hard levels (Next Hard Level) | knowledge gap |  |
+| Run each outcome once under Adventure hard levels (Next Hard Level): Settings gear > Replay, No Space Left, Back key mid-game opens the home menu with no confirmation; whether the game in progress is kept is NOT verified, Leaving the app mid-game | experiment | Adventure hard levels (Next Hard Level) | knowledge gap |  |
+| Lose Adventure hard level once (replay L5 or next hard) to see its fail screen and cost | experiment | Adventure hard levels (Next Hard Level) | knowledge gap |  |
+| Record which Adventure levels L6-L15 are hard (purple Next Hard Level on the previous win) | experiment | Adventure hard levels (Next Hard Level) | knowledge gap |  |
 
 ## Waiting
 
@@ -71,6 +70,9 @@ The agent cannot do these tasks until it is given a suitable phone.
 
 | Task | Closed | By | Note |
 |---|---|---|---|
+| Study the home menu (Adventure, Medal, daily victories, cross-promo icons) | 2026-10-05 01:58:57 | 20261005-015205-chrono-2FYKPJ#22 | Walked home menu, entries and badges |
+| Study Adventure hard levels: start L5 (Next Hard Level), record its screen, what differs from a normal level, its win and its loss | 2026-10-05 01:58:57 | 20261005-015205-chrono-2FYKPJ#22 | L5 hard won (28/26/26 gems), no visible marker or extra rules; loss not seen, task hard-loss set |
+| Study Medal: open it, walk its screens and tabs, verify its cases | 2026-10-05 01:58:56 | 20261005-015205-chrono-2FYKPJ#22 | Achievement screen, 9 tiered awards, award popups, locked Adventurer |
 | L5 is offered as Next Hard Level (purple button after L4 win): open it, record what a hard level is (cancelled) | 2026-10-05 00:54:38 | review-20261005 | duplicate: hard levels are now their own feature adv-hard-levels (level-type); its study goal replaces this one |
 | Study Adventure diamond-collection levels: open it, walk its screens and tabs, verify its cases | 2026-10-05 00:52:33 | 20261005-004506-chrono-2FYKPJ#24 | Banner Target Collection at start, Replay gives interstitial+restart, win gives Next Hard Level for L5; frequency (which levels) left to experiment adv-diamonds-frequency |
 | Study Consecutive Daily Victories: open it, walk its screens and tabs, verify its cases | 2026-10-05 00:52:24 | 20261005-004506-chrono-2FYKPJ#24 | x2 grey -> x3 green after Oct 5 win; panel not tappable; missed-day and save offer remain open (task daily-victories-missed-day) |

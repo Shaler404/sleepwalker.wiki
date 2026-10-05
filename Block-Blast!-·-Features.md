@@ -1,8 +1,8 @@
-*Live: generated from the newest sessions on chrono at 2026-10-05 00:55. The reviewed copy in the repository ([`wiki/com.block.juggle/features.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.block.juggle/features.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-05 02:01. The reviewed copy in the repository ([`wiki/com.block.juggle/features.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.block.juggle/features.md)) comes with the nightly dream.*
 
 # Features: Block Blast!
 
-Version: **10.8.1** · features: **23**, documented: **6** · cases closed: **117 / 205** · all sections found: **no**
+Version: **10.8.1** · features: **23**, documented: **8** · cases closed: **130 / 205** · all sections found: **no**
 
 Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.block.juggle/research.yaml) by `sw.py render`. Tasks: [tasks.md](Block-Blast!-·-Tasks).
 
@@ -23,11 +23,11 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | [Mini-game: Sudoku](Block-Blast!-·-Mini-game-Sudoku) |  | 🛠 in progress | 2 / 8 | Study Mini-game: Sudoku: open it, walk its screens and tabs, verify its cases |  |
 | [Mini-game: Block Slide](Block-Blast!-·-Mini-game-Block-Slide) |  | ✅ documented | 8 / 8 |  | 10.8.1 |
 | [Interstitial ad during classic play](Block-Blast!-·-Interstitial-ad-during-classic-play) |  | ✅ documented | 7 / 7 | How often the game-over interstitial plays; Find how to close the Royal Match interstitial with a store header without opening Google Play | 10.8.1 |
-| [Home menu](Block-Blast!-·-Home-menu) | classic best 2516 | 🛠 in progress | 4 / 6 | Study the home menu (Adventure, Medal, daily victories, cross-promo icons) |  |
+| [Home menu](Block-Blast!-·-Home-menu) | classic best 2516 | ✅ documented | 6 / 6 |  | 10.8.1 |
 | [Adventure mode](Block-Blast!-·-Adventure-mode) | classic best 2516 | ✅ documented | 11 / 11 | How often an interstitial follows an Adventure result: seen after the L2 retry win (not after L1, the L2 loss or L3); Adventure: tap Retry on the loss panel and Next Level on the win panel; gear > Replay inside a level | 10.8.1 |
-| [Medal](Block-Blast!-·-Medal) | classic best 2516 | 🛠 in progress | 2 / 8 | Study Medal: open it, walk its screens and tabs, verify its cases |  |
+| [Medal](Block-Blast!-·-Medal) | classic best 2516 | ✅ documented | 8 / 8 |  | 10.8.1 |
 | [Consecutive Daily Victories](Block-Blast!-·-Consecutive-Daily-Victories) | classic best 2516 | 🛠 in progress | 10 / 13 | Run each outcome once under Consecutive Daily Victories: Leaving the app mid-game; After a day with no Adventure win, read the Consecutive Daily Victories counter: does a missed day reset it to x0 (and is a save offered)? |  |
 | [Cross-promo icons on the home menu (GOGO! Blast, Rotate Rings)](Block-Blast!-·-Cross-promo-icons-on-the-home-menu-GOGO!-Blast,-Rotate-Rings) | classic best 2516 | ✅ documented | 7 / 7 |  | 10.8.1 |
 | [Adventure diamond-collection levels](Block-Blast!-·-Adventure-diamond-collection-levels) | adventure 1 | 🛠 in progress | 12 / 14 | Run each outcome once under Adventure diamond-collection levels: Leaving the app mid-game; Play Adventure levels 5-12 and record which have gem goals |  |
 | [Adventure Consecutive Victories (win streak)](Block-Blast!-·-Adventure-Consecutive-Victories-win-streak) | adventure 1 | ✅ documented | 12 / 13 | Run each outcome once under Adventure Consecutive Victories (win streak): Leaving the app mid-game; Win 2-3 Adventure levels in a row and watch the Consecutive Victories panel: does anything pay at x2, x3? | 10.8.1 |
-| Adventure hard levels (Next Hard Level) | adventure L4 | 🛠 in progress | 2 / 14 | Run each outcome once under Adventure hard levels (Next Hard Level): Settings gear > Replay, No Space Left, Does not apply, Back key mid-game opens the home menu with no confirmation; whether the game in progress is kept is NOT verified, Leaving the app mid-game; Study Adventure hard levels: start L5 (Next Hard Level), record its screen, what differs from a normal level, its win and its loss |  |
+| Adventure hard levels (Next Hard Level) | adventure L4 | 🛠 in progress | 7 / 14 | Run each outcome once under Adventure hard levels (Next Hard Level): Settings gear > Replay, No Space Left, Back key mid-game opens the home menu with no confirmation; whether the game in progress is kept is NOT verified, Leaving the app mid-game; Lose Adventure hard level once (replay L5 or next hard) to see its fail screen and cost; Record which Adventure levels L6-L15 are hard (purple Next Hard Level on the previous win) |  |
