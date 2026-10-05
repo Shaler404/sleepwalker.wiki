@@ -1,18 +1,18 @@
-*Live: generated from the newest sessions on chrono at 2026-10-05 00:32. The reviewed copy in the repository ([`wiki/com.oakever.akari/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.akari/tasks.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-05 08:32. The reviewed copy in the repository ([`wiki/com.oakever.akari/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.akari/tasks.md)) comes with the nightly dream.*
 
 # Tasks: MeowTrail
 
-Status: **▶️ active** — ready now: 14
+Status: **▶️ active** — ready now: 13
 
 Mode: **goals** — work through the session goals in order; play levels only as far as an unlock or experiment goal needs; register anything new you notice as a feature or a goal, do not pursue it now
 
-Progress reached: **level 3** · last new feature found at: **level 3**
+Progress reached: **level 21** · last new feature found at: **level 21**
 
-Goals: study 4, experiment 10 · maps: level 2 — 4 new
+Goals: study 2, experiment 11 · maps: level 2 — 4 new
 
-Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](MeowTrail-·-How-to-play)): **Cat placement (Light Up rules)** — mastered, solver, levels won 3, typical 0.5 min
+Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](MeowTrail-·-How-to-play)): **Cat placement (Light Up rules)** — mastered, solver, levels won 20, typical 0.4 min
 
-Google Play version: **1.0.2** (checked 2026-10-05 00:13:01) · analyzed version: **1.0.2** · FTUE from a fresh install: **never**
+Google Play version: **1.0.2** (checked 2026-10-05 07:10:09) · analyzed version: **1.0.2** · FTUE from a fresh install: **never**
 
 Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.akari/research.yaml) by `sw.py render`; do not edit by hand. Feature map: [features.md](MeowTrail-·-Features).
 
@@ -20,20 +20,19 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 
 | Task | Kind | Feature | Source | Note |
 |---|---|---|---|---|
-| Study Settings (toggles, help center, links) | study | [Settings](MeowTrail-·-Settings) | knowledge gap |  |
 | Experiment: home shows only Level button and gear; do shop/daily/map entries appear at later levels? | experiment | [Home screen](MeowTrail-·-Home-screen) | knowledge gap |  |
 | Study Tutorial: open it, walk its screens and tabs, verify its cases | study | [Tutorial](MeowTrail-·-Tutorial) | external |  |
 | Experiment: find what sets the win title (BRILLIANT on level 1, PERFECT on level 2) | experiment | [Akari level](MeowTrail-·-Akari-level) | knowledge gap |  |
-| Study the notification prompt: whether it comes back after Don't allow, and any in-game toggle for it | study | [Notification permission prompt](MeowTrail-·-Notification-permission-prompt) | knowledge gap |  |
 | Bulb booster at zero: is the refill also a rewarded video, how many units | experiment | [Cat and bulb boosters](MeowTrail-·-Cat-and-bulb-boosters) | knowledge gap |  |
 | Experiment: after leaving the app mid-level, is the board kept (placed cats, lost hearts) or reset | experiment | [Akari level](MeowTrail-·-Akari-level) | knowledge gap |  |
 | Experiment: what Revive on the Almost! screen gives (hearts back, board kept) after its rewarded ad | experiment | [Hearts (3 per level)](MeowTrail-·-Hearts-3-per-level) | knowledge gap |  |
 | Open the bulb hint and close it without Apply: is the unit refunded? | experiment | [Cat and bulb boosters](MeowTrail-·-Cat-and-bulb-boosters) | knowledge gap |  |
-| Find the first level that shows an interstitial (none through level 4) and register the ad feature | experiment |  | knowledge gap |  |
-| Find why Hard levels appeared: Help Center says Hard badge on the level entry; trigger unknown, not yet seen | experiment | Hard levels | knowledge gap |  |
-| Run each outcome once under Hard levels: Win, Out of hearts, No in-level restart button; only Restart on the Almost! screen (free). Back arrow quits without confirmation, Back arrow leaves for Home at once, Force-stop and relaunch mid-level (1 cat placed) lands on Home with the same Level N button, no penalty seen; whether the board keeps the placed cat was not checked (exp-exit-app-board) | experiment | Hard levels | knowledge gap |  |
-| Study Hard levels: open it, walk its screens and tabs, verify its cases | study | Hard levels | external |  |
+| Run each outcome once under Hard levels: Back arrow leaves for Home at once, Force-stop and relaunch mid-level (1 cat placed) lands on Home with the same Level N button, no penalty seen; whether the board keeps the placed cat was not checked (exp-exit-app-board) | experiment | Hard levels | knowledge gap |  |
 | Read the unread Help Center tabs (Beginners Guide, Items, Ad Issues, the tab past Items) and the Gameplay articles on exit and restart; every unseen feature they name is recorded | experiment | [Help Center](MeowTrail-·-Help-Center) | knowledge gap |  |
+| Study the Rate us prompt (after level 9): stars, Rate Us, X, whether it returns | study | Rate us prompt | knowledge gap |  |
+| Interstitial ads: which level starts show one from level 21 to 30, and how the ad closes (timer, cross, what follows) | experiment | Interstitial ads | knowledge gap |  |
+| Banner ad: on which screens it shows (level, win, Home), whether it has a close cross, and whether it was on levels before 16 | experiment | Banner ad on the level screen | knowledge gap |  |
+| Look for a remove-ads offer now that ads run from level 16 (Home, Settings, win screen, after an interstitial) | experiment | [Home screen](MeowTrail-·-Home-screen) | knowledge gap |  |
 
 ## Waiting
 
@@ -51,6 +50,12 @@ The agent cannot do these tasks until it is given a suitable phone.
 
 | Task | Closed | By | Note |
 |---|---|---|---|
+| Run quit and exit-app under Hard levels: needs the next Hard level (30) (cancelled) | 2026-10-05 08:32:05 | 20261005-080420-chrono-2FYKPJ#56 | duplicate of outcomes-hard-level (the matrix goal now holds only quit and exit-app; next Hard level is 30) |
+| Find the first level that shows an interstitial (none through level 4) and register the ad feature | 2026-10-05 08:32:02 | 20261005-080420-chrono-2FYKPJ#41 | First interstitial on the start of level 16 (none on 4-15); banner on the level screen from 16; registered as interstitial-ad and banner-ad |
+| Study Hard levels: open it, walk its screens and tabs, verify its cases | 2026-10-05 08:25:33 | 20261005-080420-chrono-2FYKPJ#56 | Hard every 10th level (10, 20): red Hard badge above the Level button on the previous win screen and a Hard label under the level title; same rules, bigger boards; win and fail screens as base; quit and exit-app cells still open (task hard-quit-exit) |
+| Find why Hard levels appeared: Help Center says Hard badge on the level entry; trigger unknown, not yet seen | 2026-10-05 08:12:16 | planner | the trigger is recorded as a fact: level 10 is the first Hard level; announced by a red Hard badge above the Level N button on the win screen of level 9 [20261005-080420-chrono-2FYKPJ#27] |
+| Study the notification prompt: whether it comes back after Don't allow, and any in-game toggle for it | 2026-10-05 08:06:35 | 20261005-080420-chrono-2FYKPJ#9 | No prompt after force-stop relaunch on progressed install; no in-game toggle in Settings |
+| Study Settings (toggles, help center, links) | 2026-10-05 08:06:01 | 20261005-080420-chrono-2FYKPJ#8 | Sound and vibration toggles tested and restored; Privacy/Terms open Chrome, launch returns; no notification toggle in Settings |
 | Find first Hard level (badge on level entry, banner) (cancelled) | 2026-10-05 00:32:41 | review-20261005 | duplicate of appeared-hard-level (finding the first Hard level is its trigger; chk-frequency covers how often) [20261005-002947-chrono-2FYKPJ#6] |
 | Study Home screen: open it, walk its screens and tabs, verify its cases | 2026-10-05 00:31:43 | 20261005-002947-chrono-2FYKPJ#11 | walked and verified; see cases |
 | Study Help Center: open it, walk its screens and tabs, verify its cases | 2026-10-05 00:31:42 | 20261005-002947-chrono-2FYKPJ#11 | walked and verified; see cases |
