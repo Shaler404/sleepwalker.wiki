@@ -1,8 +1,8 @@
-*Live: generated from the newest sessions on chrono at 2026-10-05 12:10. The reviewed copy in the repository ([`wiki/com.king.candycrushsaga/features.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.king.candycrushsaga/features.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-05 13:34. The reviewed copy in the repository ([`wiki/com.king.candycrushsaga/features.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.king.candycrushsaga/features.md)) comes with the nightly dream.*
 
 # Features: Candy Crush Saga
 
-Version: **1.337.0.2** · features: **23**, documented: **4** · cases closed: **94 / 189** · all sections found: **no**
+Version: **1.337.0.2** · features: **23**, documented: **4** · cases closed: **101 / 191** · all sections found: **no**
 
 Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.king.candycrushsaga/research.yaml) by `sw.py render`. Tasks: [tasks.md](Candy-Crush-Saga-·-Tasks).
 
@@ -13,11 +13,11 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | [Friends list](Candy-Crush-Saga-·-Friends-list) | level 1 | ✅ documented | 9 / 9 |  | 1.337.0.2 |
 | [Pins collection](Candy-Crush-Saga-·-Pins-collection) | level 1 | 🛠 in progress | 3 / 8 | Study Pins collection: open it, walk its screens and tabs, verify its cases |  |
 | [Shop](Candy-Crush-Saga-·-Shop) | level 1 | 🛠 in progress | 7 / 10 | Study Shop: open it, walk its screens and tabs, verify its cases |  |
-| [Lives](Candy-Crush-Saga-·-Lives) | level 1 | 🛠 in progress | 11 / 12 | Study Lives: open it, walk its screens and tabs, verify its cases; Check lives at 5 again: 3 lives at 07:26 with timer 30 min per life; expect 5/Full about 08:30 |  |
+| [Lives](Candy-Crush-Saga-·-Lives) | level 1 | 🛠 in progress | 13 / 14 | Reach 0 lives and record the out-of-lives screen and its refill offers |  |
 | [Profile and inventory](Candy-Crush-Saga-·-Profile-and-inventory) | level 1 | 🔎 seen | 1 / 6 | Study Profile and inventory: open it, walk its screens and tabs, verify its cases |  |
 | [Boosters (hand, lollipop hammer etc.)](Candy-Crush-Saga-·-Boosters-hand,-lollipop-hammer-etc.) | level 1 | 🛠 in progress | 1 / 10 | Unlock Boosters (hand, lollipop hammer etc.): not shown, about level 3-10; Find what unlocks boosters: locks seen in level bottom bar and profile inventory, level not shown; Find what the 3 Select boosters slots in the level start popup do at 0 balance (free trial, gold bars, or locked) |  |
 | [Settings](Candy-Crush-Saga-·-Settings) | level 1 | 🛠 in progress | 1 / 7 | Study Settings: open it, walk its screens and tabs, verify its cases |  |
-| [Mailbox icon](Candy-Crush-Saga-·-Mailbox-icon) | level 1 | 🔎 seen | 0 / 6 | Find why Mailbox icon appeared: envelope icon in the top bar of the map from the start; tap did nothing (inbox empty or needs account); Mailbox envelope tap does nothing: test again after a few levels or when it shows a badge; Study Mailbox icon: open it, walk its screens and tabs, verify its cases |  |
+| [Mailbox icon](Candy-Crush-Saga-·-Mailbox-icon) | level 1 | 🛠 in progress | 5 / 6 | Find why Mailbox icon appeared: envelope icon in the top bar of the map from the start; tap did nothing (inbox empty or needs account); Mailbox envelope tap does nothing: test again after a few levels or when it shows a badge |  |
 | [Level map](Candy-Crush-Saga-·-Level-map) | level 1 | 🔎 seen | 1 / 6 | Study Level map: open it, walk its screens and tabs, verify its cases |  |
 | [Level (core match-3)](Candy-Crush-Saga-·-Level-core-match-3) | level 1 won, on map before level 2 | 🛠 in progress | 11 / 14 | Lose a level by running out of moves and record the fail screen, retry and life cost; Record the full win sequence: Sugar Crush with moves left, final stars, score and any reward on Level completed |  |
 | Gold bars | level 1 won, on map before level 2 | ✅ documented | 10 / 10 | Tap the mail and gold-bar icons from the Map tab (not the Shop tab) and record what opens | 1.337.0.2 |
