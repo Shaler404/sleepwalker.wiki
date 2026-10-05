@@ -1,18 +1,18 @@
-*Live: generated from the newest sessions on chrono at 2026-10-05 12:43. The reviewed copy in the repository ([`wiki/com.oakever.meowdoku/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.meowdoku/tasks.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-05 14:46. The reviewed copy in the repository ([`wiki/com.oakever.meowdoku/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.meowdoku/tasks.md)) comes with the nightly dream.*
 
 # Tasks: Meowdoku: Brain Puzzle Games
 
-Status: **▶️ active** — ready now: 17
+Status: **▶️ active** — ready now: 18
 
 Mode: **goals** — work through the session goals in order; play levels only as far as an unlock or experiment goal needs; register anything new you notice as a feature or a goal, do not pursue it now
 
-Progress reached: **level 131** · last new feature found at: **level 129 home**
+Progress reached: **L132 visit** · last new feature found at: **level 129 home**
 
-Goals: study 8, unlock 1, experiment 8 · maps: level 127 home — 6 new
+Goals: study 5, unlock 1, experiment 13 · maps: level 127 home — 6 new
 
-Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Meowdoku-Brain-Puzzle-Games-·-How-to-play)): **Cat placement on color regions (Queens-like)** — mastered, solver, levels won 5, typical 2.7 min
+Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Meowdoku-Brain-Puzzle-Games-·-How-to-play)): **Cat placement on color regions (Queens-like)** — mastered, solver, levels won 7, typical 2.0 min
 
-Google Play version: **1.18.0** (checked 2026-10-05 07:10:09) · analyzed version: **1.19.1** · FTUE from a fresh install: **never**
+Google Play version: **1.18.0** (checked 2026-10-05 13:10:12) · analyzed version: **1.19.1** · FTUE from a fresh install: **never**
 
 Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.meowdoku/research.yaml) by `sw.py render`; do not edit by hand. Feature map: [features.md](Meowdoku-Brain-Puzzle-Games-·-Features).
 
@@ -21,9 +21,6 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Task | Kind | Feature | Source | Note |
 |---|---|---|---|---|
 | Study profile: skins, avatars, frames and how locked skins unlock | study | [Profile (name, avatar, frame, skins)](Meowdoku-Brain-Puzzle-Games-·-Profile-name,-avatar,-frame,-skins) | knowledge gap |  |
-| Study fish event rewards and rank | study | [Fish rank event (New Session)](Meowdoku-Brain-Puzzle-Games-·-Fish-rank-event-New-Session) | knowledge gap |  |
-| Study daily streak rewards and break rule | study | [Daily Streak](Meowdoku-Brain-Puzzle-Games-·-Daily-Streak) | knowledge gap |  |
-| Study Daily Challenge incl. trial skin on 3-fish clear | study | [Daily Challenge](Meowdoku-Brain-Puzzle-Games-·-Daily-Challenge) | knowledge gap |  |
 | Save your progress in Settings: what it offers (do not sign in) | experiment | [Settings](Meowdoku-Brain-Puzzle-Games-·-Settings) | knowledge gap |  |
 | Study Home screen: open it, walk its screens and tabs, verify its cases | study | [Home screen](Meowdoku-Brain-Puzzle-Games-·-Home-screen) | external |  |
 | Study Settings: open it, walk its screens and tabs, verify its cases | study | [Settings](Meowdoku-Brain-Puzzle-Games-·-Settings) | external |  |
@@ -37,12 +34,18 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Daily Streak interrupted: try Restore (video) once and record the day-7 gift | experiment | [Daily Streak](Meowdoku-Brain-Puzzle-Games-·-Daily-Streak) | knowledge gap |  |
 | Find what the Daily Streak break popup counts: confirmed when the number in 'N days interrupted' is matched to the current streak, the best streak or the days lost | experiment | [Daily Streak](Meowdoku-Brain-Puzzle-Games-·-Daily-Streak) | knowledge gap |  |
 | Open Terms of Service and Privacy Policy from Settings: done when each link's destination (browser, in-app page) and the way back are marked | experiment | [Terms consent popup](Meowdoku-Brain-Puzzle-Games-·-Terms-consent-popup) | knowledge gap |  |
+| Is the trial skin granted only for a 3-fish daily clear, and what happens when its 24h trial ends | experiment | [Daily Challenge](Meowdoku-Brain-Puzzle-Games-·-Daily-Challenge) | knowledge gap |  |
+| What the Daily Streak day-7 gift gives | experiment | [Daily Streak](Meowdoku-Brain-Puzzle-Games-·-Daily-Streak) | knowledge gap |  |
+| Find what the red dot on the Home avatar points to after the trial skin was equipped: done when Profile > Skins is marked with the trial skin (owned/trial state, timer) and the dot's state after opening it | experiment | [Cat skins (7 locked)](Meowdoku-Brain-Puzzle-Games-·-Cat-skins-7-locked) | knowledge gap |  |
+| Watch the Daily Challenge Retry ad once after a clear: done when what Retry gives (the same board or a new one, timer reset, best time kept or replaced, another trial skin or none) is marked | experiment | [Daily Challenge](Meowdoku-Brain-Puzzle-Games-·-Daily-Challenge) | knowledge gap |  |
 
 ## Waiting
 
 | Task | Not before | Kind | Feature |
 |---|---|---|---|
 | Watch a fish leaderboard period end with the game open: mark the results screen, the final rank and the reward paid (current period ends about 00:40 local on 2026-10-06) | 2026-10-06 00:25:00 | check | [Fish leaderboard](Meowdoku-Brain-Puzzle-Games-·-Fish-leaderboard) |
+| Find when the Daily Streak day rolls over: done when the yarn counter is marked before and after the first win of a new calendar day and the jump (or none) is explained | 2026-10-06 08:00:00 | experiment | [Daily Streak](Meowdoku-Brain-Puzzle-Games-·-Daily-Streak) |
+| Open the Daily Challenge on 2026-10-06: done when the renewed Home button (timer, check gone, skin) and the new dated board are marked; then skip one day and mark what a missed day shows | 2026-10-06 08:00:00 | check | [Daily Challenge](Meowdoku-Brain-Puzzle-Games-·-Daily-Challenge) |
 
 ## Needs a human
 
@@ -56,6 +59,9 @@ The agent cannot do these tasks until it is given a suitable phone.
 
 | Task | Closed | By | Note |
 |---|---|---|---|
+| Study fish event rewards and rank | 2026-10-05 14:43:08 | 20261005-143752-chrono-2FYKPJ#20 | leaderboard, +3 fish per clean win, top-3 gift boxes mapped; end results await fish-event-end-open |
+| Study daily streak rewards and break rule | 2026-10-05 14:43:07 | 20261005-143752-chrono-2FYKPJ#20 | screen, entry, week row mapped; gift contents and count-shown still open (experiments) |
+| Study Daily Challenge incl. trial skin on 3-fish clear | 2026-10-05 14:43:06 | 20261005-143752-chrono-2FYKPJ#20 | entry, board, win with trial skin, cleared state mapped; loss, next-day renewal, missed day open |
 | Watch the Get 3 Fishes ad on Out of Fishes once: confirmed when the level continues with the placed cats kept and 3 fish back | 2026-10-05 12:43:00 | 20261005-123456-chrono-2FYKPJ#11 | L132: 3 wrong cats -> Out of Fishes (shot 22); Get 3 Fishes ad ~40 s, 'Reward granted' + X top-left; back on the same board with the 3 wrong-cat X marks kept and 3 fish (shot 26). No correct cat had been placed, so keeping placed cats is inferred from the board being kept, not seen |
 | Study Terms consent popup: open it, walk its screens and tabs, verify its cases | 2026-10-05 12:40:49 | 20261005-123456-chrono-2FYKPJ#14 | Popup is first-launch only (fresh install); on this progressed phone only the Settings links remain; marked, links not opened |
 | Study rewarded videos: every place that offers one (streak restore, booster at 0, others) and what each gives after a full watch | 2026-10-05 12:40:19 | 20261005-123456-chrono-2FYKPJ#11 | Watched in full: mouse booster at 0 (+1 charge) and Out of Fishes Get 3 Fishes (+3 fish, board kept, Reward granted + X). Streak Restore not reachable today (exp-streak-restore covers) |
