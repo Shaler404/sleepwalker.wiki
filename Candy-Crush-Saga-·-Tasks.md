@@ -1,18 +1,18 @@
-*Live: generated from the newest sessions on chrono at 2026-10-05 00:25. The reviewed copy in the repository ([`wiki/com.king.candycrushsaga/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.king.candycrushsaga/tasks.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-05 07:34. The reviewed copy in the repository ([`wiki/com.king.candycrushsaga/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.king.candycrushsaga/tasks.md)) comes with the nightly dream.*
 
 # Tasks: Candy Crush Saga
 
-Status: **▶️ active** — ready now: 29
+Status: **▶️ active** — ready now: 28
 
 Mode: **goals** — work through the session goals in order; play levels only as far as an unlock or experiment goal needs; register anything new you notice as a feature or a goal, do not pursue it now
 
-Progress reached: **level 4 reached, on map** · last new feature found at: **level 4 reached, on map**
+Progress reached: **level 1** · last new feature found at: **level 4 reached, on map**
 
-Goals: study 14, unlock 2, experiment 13 · maps: level 1 won, on map before level 2 — 11 new
+Goals: study 13, unlock 2, experiment 13 · maps: level 1 won, on map before level 2 — 11 new
 
-Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Candy-Crush-Saga-·-How-to-play)): **core-match** — mastered, manual, levels won 3, typical 4.9 min
+Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Candy-Crush-Saga-·-How-to-play)): **core-match** — mastered, manual, levels won 4, typical 4.4 min
 
-Google Play version: **1.337.0.2** (checked 2026-10-05 00:13:01) · analyzed version: **1.337.0.2** · FTUE from a fresh install: **never**
+Google Play version: **1.337.0.2** (checked 2026-10-05 07:10:09) · analyzed version: **1.337.0.2** · FTUE from a fresh install: **never**
 
 Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.king.candycrushsaga/research.yaml) by `sw.py render`; do not edit by hand. Feature map: [features.md](Candy-Crush-Saga-·-Features).
 
@@ -33,7 +33,6 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Study Mailbox icon: open it, walk its screens and tabs, verify its cases | study | [Mailbox icon](Candy-Crush-Saga-·-Mailbox-icon) | external |  |
 | Study Level map: open it, walk its screens and tabs, verify its cases | study | [Level map](Candy-Crush-Saga-·-Level-map) | external |  |
 | Run each outcome once under Events tab: Order done, Gear > Settings > Quit level > confirm 'Play on' / 'Quit -1 heart'; shows Level failed with Score and Retry, X goes to map; life 5->4, Out of moves, Force-stop mid level, No Restart button in the in-level settings (sound, Audio, Save progress, Quit level); restart only by quit and replay from map popup | experiment | [Events tab](Candy-Crush-Saga-·-Events-tab) | knowledge gap |  |
-| Study Gold bars: open it, walk its screens and tabs, verify its cases | study | Gold bars | external |  |
 | Study Striped candy: open it, walk its screens and tabs, verify its cases | study | Striped candy | external |  |
 | Study Terms of Use consent: open it, walk its screens and tabs, verify its cases | study | Terms of Use consent | external |  |
 | Study Notification permission prompt: open it, walk its screens and tabs, verify its cases | study | Notification permission prompt | external |  |
@@ -42,19 +41,19 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Colour bomb combined with striped, wrapped and another colour bomb | experiment | [Colour bomb](Candy-Crush-Saga-·-Colour-bomb) | knowledge gap |  |
 | Lose a level by running out of moves and record the fail screen, retry and life cost | experiment | [Level (core match-3)](Candy-Crush-Saga-·-Level-core-match-3) | knowledge gap |  |
 | Record the full win sequence: Sugar Crush with moves left, final stars, score and any reward on Level completed | experiment | [Level (core match-3)](Candy-Crush-Saga-·-Level-core-match-3) | knowledge gap |  |
-| Find why Fish candy appeared: made by a 2x2 square match; first seen on level 3 board (shot 80) | experiment | Fish candy | knowledge gap |  |
 | Study Wrapped candy: make or meet it in a level, mark it, verify its cases | study | Wrapped candy | knowledge gap |  |
-| Study Fish candy: make or meet it in a level, mark it, verify its cases | study | Fish candy | knowledge gap |  |
 | Study Meringue blocker: make or meet it in a level, mark it, verify its cases | study | Meringue blocker | knowledge gap |  |
 | Tap the mail and gold-bar icons from the Map tab (not the Shop tab) and record what opens | experiment | Gold bars | knowledge gap |  |
 | Find why Sweet gift (launch gift) appeared: popup on the first launch after about 25 h away (last session 2026-10-03 23:09, this launch 2026-10-05 00:19): a daily or comeback gift; not seen at the earlier launches of 2026-10-03 | experiment | Sweet gift (launch gift) | knowledge gap |  |
 | Find what the level 4 cap (colour-bomb icon) releases and when | experiment | Candy dispenser | knowledge gap |  |
+| Study Sweet gift (launch gift): open it, walk its screens and tabs, verify its cases | study | Sweet gift (launch gift) | external |  |
+| Fish combos: swap fish with striped/wrapped/colour bomb, fish as an order, fish in a loss | experiment | Fish candy | knowledge gap |  |
 
 ## Waiting
 
 | Task | Not before | Kind | Feature |
 |---|---|---|---|
-| Watch lives refill after the 2h unlimited gift ends (lose lives to 3, time per life, cap) | 2026-10-05 02:20:02 | check | [Lives](Candy-Crush-Saga-·-Lives) |
+| Check lives at 5 again: 3 lives at 07:26 with timer 30 min per life; expect 5/Full about 08:30 | 2026-10-05 08:31:52 | check | [Lives](Candy-Crush-Saga-·-Lives) |
 | Sweet gift: launch the next day and note whether the gift comes again, what it gives and at what hour (calendar or one-off) | 2026-10-06 00:30:00 | check | Sweet gift (launch gift) |
 
 ## Needs a human
@@ -67,6 +66,10 @@ None.
 
 | Task | Closed | By | Note |
 |---|---|---|---|
+| Find why Fish candy appeared: made by a 2x2 square match; first seen on level 3 board (shot 80) | 2026-10-05 07:34:28 | planner | the trigger is recorded as a fact: made by the player: one swap that puts 4 same-colour candies in a 2x2 square with no 3-line (L1 replay, frame 35) [20261005-072135-chrono-2FYKPJ#26] |
+| Study Fish candy: make or meet it in a level, mark it, verify its cases | 2026-10-05 07:31:53 | 20261005-072135-chrono-2FYKPJ#31 | Made fish on L1 (2x2 swap), activated via match; rules recorded; interactions/loss left as experiment fish-interactions |
+| Watch lives refill after the 2h unlimited gift ends (lose lives to 3, time per life, cap) | 2026-10-05 07:31:53 | 20261005-072135-chrono-2FYKPJ#31 | Gift ended: lives 5 Full. Two quits: 5->4->3, timer starts 29:07 (about 30 min per life, counts to next life only). 07:31 timer 22:50 on 3 lives. Full refill to 5 not watched (needs about 1h): task lives-cap-check |
+| Study Gold bars: open it, walk its screens and tabs, verify its cases | 2026-10-05 07:23:50 | 20261005-072135-chrono-2FYKPJ#5 | Gold counter opens Shop; packs, bundles, 69-gold sink marked |
 | Study Candy dispenser: make or meet it in a level, mark it, verify its cases | 2026-10-05 00:22:13 | 20261005-001914-chrono-2FYKPJ#8 | Dispenser on L4 top row: drops a colour bomb sometimes (once in 3 refills seen), otherwise plain candies |
 | Watch the map heart from 3 lives to Full: time per life and the cap (timer read 26:10 -> 24:05 across a life loss) (cancelled) | 2026-10-05 00:20:07 | 20261005-001914-chrono-2FYKPJ#2 | Lives Full and unlimited (2h gift) at session; replaced by lives-refill-after-gift |
 | Shop: after the Daily Deal timer (06h12m at 2026-10-03 19:50) runs out, does the deal rotate? What does the Shop tab badge 1 count? | 2026-10-05 00:20:02 | 20261005-001914-chrono-2FYKPJ#2 | Deal rotated: timer now 01h40m, not a continuation of 06h12m. Badge 1 gone on this visit (not identified what it counted). |
