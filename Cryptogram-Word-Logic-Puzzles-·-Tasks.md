@@ -1,18 +1,18 @@
-*Live: generated from the newest sessions on chrono at 2026-10-06 03:07. The reviewed copy in the repository ([`wiki/com.crypt.gram.puzz/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.crypt.gram.puzz/tasks.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-06 05:35. The reviewed copy in the repository ([`wiki/com.crypt.gram.puzz/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.crypt.gram.puzz/tasks.md)) comes with the nightly dream.*
 
 # Tasks: Cryptogram: Word Logic Puzzles
 
-Status: **▶️ active** — ready now: 24
+Status: **▶️ active** — ready now: 23
 
 Mode: **goals** — work through the session goals in order; play levels only as far as an unlock or experiment goal needs; register anything new you notice as a feature or a goal, do not pursue it now
 
 Progress reached: **level 10** · last new feature found at: **level 8**
 
-Goals: study 7, unlock 4, experiment 13 · maps: level 1 (fresh install, no level played) — 9 new
+Goals: study 4, unlock 4, experiment 15 · maps: level 1 (fresh install, no level played) — 9 new
 
-Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Cryptogram-Word-Logic-Puzzles-·-How-to-play)): **Number-coded quote** — mastered, solver, levels won 10, typical 2.0 min; **card-cryptogram** — studying, manual, levels won 0
+Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Cryptogram-Word-Logic-Puzzles-·-How-to-play)): **Number-coded quote** — mastered, solver, levels won 10, typical 1.9 min; **card-cryptogram** — studying, manual, levels won 0
 
-Google Play version: **3.6.1** (checked 2026-10-05 22:05:43) · analyzed version: **3.6.1** · FTUE from a fresh install: **never**
+Google Play version: **3.6.1** (checked 2026-10-06 04:09:20) · analyzed version: **3.6.1** · FTUE from a fresh install: **never**
 
 Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.crypt.gram.puzz/research.yaml) by `sw.py render`; do not edit by hand. Feature map: [features.md](Cryptogram-Word-Logic-Puzzles-·-Features).
 
@@ -32,18 +32,17 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Study Shop: open it, walk its screens and tabs, verify its cases | study | Shop | external |  |
 | Study Statistics: open it, walk its screens and tabs, verify its cases | study | Statistics | external |  |
 | Run each outcome once under Win streak banner: Home icon in level, Restart only from the loss popup (no restart button on the HUD seen); no confirmation, no ad, same board and cells, mistakes reset, Force-stop (restart) mid-level with a hint used, Lose by 3 mistakes | experiment | Win streak banner | knowledge gap |  |
-| Run each outcome once under Chest Hunt event: Home icon in level, Force-stop (restart) mid-level with a hint used | experiment | Chest Hunt event | knowledge gap |  |
+| Run each outcome once under Chest Hunt event: Force-stop (restart) mid-level with a hint used | experiment | Chest Hunt event | knowledge gap |  |
 | Run each outcome once under Secret Level: Win card, Home icon in level, Restart only from the loss popup (no restart button on the HUD seen); no confirmation, no ad, same board and cells, mistakes reset, Force-stop (restart) mid-level with a hint used, Lose by 3 mistakes | experiment | Secret Level | knowledge gap |  |
 | Study Secret Level (Daily Tasks bar reward): play it, note reward | study | Secret Level | knowledge gap |  |
 | Playable interstitial (no close) after win/NEXT and on START needs restart; log frequency | experiment | Banner ad | knowledge gap |  |
-| Study Rate us popup: open it, walk its screens and tabs, verify its cases | study | Rate us popup | external |  |
 | Study Win streak banner: open it, walk its screens and tabs, verify its cases | study | Win streak banner | external |  |
-| Study No ADS offer: open it, walk its screens and tabs, verify its cases | study | No ADS offer | external |  |
 | Chest Hunt keys per level: free claim against key slots, and keys after a loss | experiment | Chest Hunt event | knowledge gap |  |
-| Run each outcome once under Quote Race event: Home icon in level, Force-stop (restart) mid-level with a hint used | experiment | Quote Race event | knowledge gap |  |
+| Run each outcome once under Quote Race event: Force-stop (restart) mid-level with a hint used | experiment | Quote Race event | knowledge gap |  |
 | Does the hint pack price discount (RSD 249) follow a timer or level time? note tag price at level start and after 3 min on several boards | experiment | Hint pack offer (+20 hints) | knowledge gap |  |
-| Study Quote Race: rewards chest, end results at timer end, quit case | study | Quote Race event | knowledge gap |  |
 | Find why a tutorial hand points at the hint bulb after a Restart, and whether it blocks the HUD every time | experiment | Hints (bulb) | knowledge gap |  |
+| Does the Rate us popup come back after later wins (levels 10, 15, 20) and what do Not now vs a star do | experiment | Rate us popup | knowledge gap |  |
+| Find whether Quote Race PLAY always shows an interstitial while home CONTINUE does not | experiment | Quote Race event | knowledge gap |  |
 
 ## Waiting
 
@@ -63,6 +62,9 @@ None.
 
 | Task | Closed | By | Note |
 |---|---|---|---|
+| Study Rate us popup: open it, walk its screens and tabs, verify its cases | 2026-10-06 05:32:31 | 20261006-052618-chrono-2FYKPJ#16 | Popup only appears on the level-5 win card; not reproducible now (no entry, not in settings); answers case left for rate-us-return |
+| Study No ADS offer: open it, walk its screens and tabs, verify its cases | 2026-10-06 05:32:30 | 20261006-052618-chrono-2FYKPJ#16 | No ADS button opens the Google Play payment sheet directly, no game screen; closed by harness |
+| Study Quote Race: rewards chest, end results at timer end, quit case | 2026-10-06 05:32:30 | 20261006-052618-chrono-2FYKPJ#16 | Standings, info, locked chest (no contents shown), quit via home free verified at 9h13m left; rewards/end need quote-race-end followup |
 | Run Home-icon quit under Quote Race and Chest Hunt (home icon was blocked by a hint tutorial hand on level 11 restart) (cancelled) | 2026-10-06 03:07:17 | 20261006-024420-chrono-2FYKPJ#39 | duplicate: the Home-icon quit cells are already owed by outcomes-quote-race and outcomes-chest-hunt (under-quit); the blocker (hint tutorial hand over Home after a restart) is recorded in the review |
 | Study Chest Hunt event | 2026-10-06 03:04:37 | 20261006-024420-chrono-2FYKPJ#39 | Keys on cells, claim 3 or x3 with video, 9->12->17/120, loss and restart done; quit and end remain as tasks |
 | Study Hint pack offer (+20 hints): open it, walk its screens and tabs, verify its cases | 2026-10-06 03:04:36 | 20261006-024420-chrono-2FYKPJ#39 | Button on board, tap opens Play payment sheet directly; price 399 vs 249 tag; timer open as task hint-pack-timer |

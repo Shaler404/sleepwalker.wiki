@@ -1,8 +1,8 @@
-*Live: generated from the newest sessions on chrono at 2026-10-06 03:07. The reviewed copy in the repository ([`wiki/com.crypt.gram.puzz/features.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.crypt.gram.puzz/features.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-06 05:35. The reviewed copy in the repository ([`wiki/com.crypt.gram.puzz/features.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.crypt.gram.puzz/features.md)) comes with the nightly dream.*
 
 # Features: Cryptogram: Word Logic Puzzles
 
-Version: **3.6.1** · features: **29**, documented: **5** · cases closed: **179 / 262** · all sections found: **no**
+Version: **3.6.1** · features: **29**, documented: **6** · cases closed: **190 / 263** · all sections found: **no**
 
 Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.crypt.gram.puzz/research.yaml) by `sw.py render`. Tasks: [tasks.md](Cryptogram-Word-Logic-Puzzles-·-Tasks).
 
@@ -29,11 +29,11 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Album | level 3 | 🔎 seen | 1 / 8 | Unlock Album: complete 99 levels (96 more after level 3) |  |
 | Shop | level 3 | 🔎 seen | 1 / 8 | Study Shop: open it, walk its screens and tabs, verify its cases |  |
 | Statistics | level 3 | 🔎 seen | 1 / 6 | Study Statistics: open it, walk its screens and tabs, verify its cases |  |
-| Rate us popup | level 4 | 🛠 in progress | 5 / 6 | Study Rate us popup: open it, walk its screens and tabs, verify its cases |  |
+| Rate us popup | level 4 | 🛠 in progress | 5 / 6 | Does the Rate us popup come back after later wins (levels 10, 15, 20) and what do Not now vs a star do |  |
 | Win streak banner | level 6 | 🛠 in progress | 5 / 14 | Run each outcome once under Win streak banner: Home icon in level, Restart only from the loss popup (no restart button on the HUD seen); no confirmation, no ad, same board and cells, mistakes reset, Force-stop (restart) mid-level with a hint used, Lose by 3 mistakes; Study Win streak banner: open it, walk its screens and tabs, verify its cases |  |
-| Chest Hunt event | level 6 | 🛠 in progress | 11 / 15 | Run each outcome once under Chest Hunt event: Home icon in level, Force-stop (restart) mid-level with a hint used; Chest Hunt at its end: the results screen, the reward for the keys collected, and whether a new event starts; Chest Hunt keys per level: free claim against key slots, and keys after a loss |  |
+| Chest Hunt event | level 6 | 🛠 in progress | 12 / 15 | Run each outcome once under Chest Hunt event: Force-stop (restart) mid-level with a hint used; Chest Hunt at its end: the results screen, the reward for the keys collected, and whether a new event starts; Chest Hunt keys per level: free claim against key slots, and keys after a loss |  |
 | Secret Level | level 8 | 🛠 in progress | 4 / 15 | Run each outcome once under Secret Level: Win card, Home icon in level, Restart only from the loss popup (no restart button on the HUD seen); no confirmation, no ad, same board and cells, mistakes reset, Force-stop (restart) mid-level with a hint used, Lose by 3 mistakes; Study Secret Level (Daily Tasks bar reward): play it, note reward |  |
-| No ADS offer | level 8 | 🔎 seen | 1 / 8 | Study No ADS offer: open it, walk its screens and tabs, verify its cases |  |
+| No ADS offer | level 8 | ✅ documented | 8 / 8 |  | 3.6.1 |
 | Hint pack offer (+20 hints) | level 8 | 🛠 in progress | 7 / 8 | Does the hint pack price discount (RSD 249) follow a timer or level time? note tag price at level start and after 3 min on several boards |  |
 | Lockers (padlocked cells) | level 8 | ✅ documented | 7 / 7 |  | 3.6.1 |
-| Quote Race event | level 8 | 🛠 in progress | 10 / 14 | Run each outcome once under Quote Race event: Home icon in level, Force-stop (restart) mid-level with a hint used; Study Quote Race: rewards chest, end results at timer end, quit case; Quote Race at its 12h end: mark the results screen, the final rank and the reward chest paid, and whether a new race starts |  |
+| Quote Race event | level 8 | 🛠 in progress | 13 / 15 | Run each outcome once under Quote Race event: Force-stop (restart) mid-level with a hint used; Quote Race at its 12h end: mark the results screen, the final rank and the reward chest paid, and whether a new race starts; Find whether Quote Race PLAY always shows an interstitial while home CONTINUE does not |  |
