@@ -1,18 +1,18 @@
-*Live: generated from the newest sessions on chrono at 2026-10-06 08:23. The reviewed copy in the repository ([`wiki/com.oakever.akari/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.akari/tasks.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-06 10:49. The reviewed copy in the repository ([`wiki/com.oakever.akari/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.akari/tasks.md)) comes with the nightly dream.*
 
 # Tasks: MeowTrail
 
-Status: **▶️ active** — ready now: 1
+Status: **▶️ active** — ready now: 2
 
 Mode: **cases** — all features are found: study goals and checks only; do not advance
 
-Progress reached: **level 41** · last new feature found at: **level 21**
+Progress reached: **level 43** · last new feature found at: **level 21**
 
 Goals: experiment 2 · maps: level 2 — 4 new · search for features closed: Home through level 30 has only the Level N button and the gear (shot 68); Settings (Home and in-level, incl. Restart), Help Center (all 12 tabs read, nothing unseen named), level HUD, win/fail screens and ads all mapped; no locked entry points; genre checklist: no shop/IAP, no-ads, daily, events, collection or currency entry exists (exp-late-entries and exp-no-ads refuted); timed refill is under exp-booster-refill
 
-Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](MeowTrail-·-How-to-play)): **Cat placement (Light Up rules)** — mastered, solver, levels won 41, typical 0.5 min
+Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](MeowTrail-·-How-to-play)): **Cat placement (Light Up rules)** — mastered, solver, levels won 43, typical 0.6 min
 
-Google Play version: **1.0.2** (checked 2026-10-06 04:09:20) · analyzed version: **1.0.2** · FTUE from a fresh install: **never**
+Google Play version: **1.0.2** (checked 2026-10-06 10:09:39) · analyzed version: **1.0.2** · FTUE from a fresh install: **never**
 
 Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.akari/research.yaml) by `sw.py render`; do not edit by hand. Feature map: [features.md](MeowTrail-·-Features).
 
@@ -20,13 +20,12 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 
 | Task | Kind | Feature | Source | Note |
 |---|---|---|---|---|
-| Cadence B and C: (B) 3-min gap on win screen before 2 starts, then (C) rewarded video and 2 quick starts; keep screen alive by tapping a harmless control (not possible on win screen: use Home gear) during the wait; part A showed strict alternation none/ad/none/ad over 4 starts | experiment | Interstitial ads | knowledge gap |  |
+| Cadence C: after a bulb rewarded video, 2 quick level starts: ad or none? (B done: strict alternation holds after 3.5 min gap) | experiment | Interstitial ads | knowledge gap |  |
+| Find whether the dim veil over the level after a bulb AD video is the game's own overlay or the phone's touch protection, and how to clear it | experiment | [Cat and bulb boosters](MeowTrail-·-Cat-and-bulb-boosters) | knowledge gap |  |
 
 ## Waiting
 
-| Task | Not before | Kind | Feature |
-|---|---|---|---|
-| Experiment: do the cat and bulb boosters refill by themselves over time (timer or daily) | 2026-10-06 10:19:33 | experiment | [Cat and bulb boosters](MeowTrail-·-Cat-and-bulb-boosters) |
+None.
 
 ## Needs a human
 
@@ -42,6 +41,8 @@ The agent cannot do these tasks until it is given a suitable phone.
 
 | Task | Closed | By | Note |
 |---|---|---|---|
+| Cadence B and C: (B) 3-min gap on win screen before 2 starts, then (C) rewarded video and 2 quick starts; keep screen alive by tapping a harmless control (not possible on win screen: use Home gear) during the wait; part A showed strict alternation none/ad/none/ad over 4 starts | 2026-10-06 10:44:39 | 20261006-102842-chrono-2FYKPJ#18 | Parity: L42 start none (predicted), L43 start ad (frame 11), then 3.5 min on Home with gear taps: L43 start none (frame 27), L44 start ad (frame 32). Strict alternation none/ad survives a 3.5 min gap and a quit-to-Home; time does not reset it. Part C (rewarded video then 2 quick starts) not finished: bulb video paid (bulb 1), but the screen then stuck dimmed, taps/back ignored, restart refused by Samsung touch protection; split into exp-interstitial-cadence-c. |
+| Experiment: do the cat and bulb boosters refill by themselves over time (timer or daily) | 2026-10-06 10:30:11 | 20261006-102842-chrono-2FYKPJ#2 | Frame 4 at L42: cat and bulb badges both AD (0). Last known 1 each at L25 end, ~12+ h earlier; nothing above 1, so no passive refill by timer or daily. Caveat: counts probably spent in later sessions' booster tests. |
 | Experiment: find what decides an interstitial at a level start (every 2nd start, a time cooldown, or reset by rewarded videos) | 2026-10-06 08:20:58 | 20261006-080945-chrono-2FYKPJ#11 | Part A only: starts alternated none/ad/none/ad (L39 none, L40 ad, L40 reopen none, L41 ad), supporting a count rule. B/C not run: 3-min idle on win screen dimmed the screen and touch protection blocked taps. Follow-up task exp-interstitial-cadence-b. |
 | Run each outcome once under Hard levels: Force-stop and relaunch mid-level lands on Home with the same Level N button; reopening gives a RESET board | 2026-10-06 08:14:33 | planner | every known outcome of the base level was run under Hard levels |
 | Experiment: find what sets the win title (BRILLIANT on level 1, PERFECT on level 2) | 2026-10-06 05:01:45 | 20261006-044907-chrono-2FYKPJ#25 | L35 3 hearts no booster INCREDIBLE; L36 2 hearts no booster INCREDIBLE; L37 3 hearts + cat booster PERFECT; L38 3 hearts no booster PERFECT. Same conditions (L35 vs L38) gave different titles: title does not follow hearts or boosters; looks random (titles seen: BRILLIANT, PERFECT, INCREDIBLE). |
