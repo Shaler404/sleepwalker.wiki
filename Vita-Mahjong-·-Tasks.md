@@ -1,14 +1,14 @@
-*Live: generated from the newest sessions on chrono at 2026-10-06 12:52. The reviewed copy in the repository ([`wiki/com.vitastudio.mahjong/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.vitastudio.mahjong/tasks.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-06 18:47. The reviewed copy in the repository ([`wiki/com.vitastudio.mahjong/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.vitastudio.mahjong/tasks.md)) comes with the nightly dream.*
 
 # Tasks: Vita Mahjong
 
-Status: **▶️ active** — ready now: 24
+Status: **▶️ active** — ready now: 26
 
 Mode: **goals** — work through the session goals in order; play levels only as far as an unlock or experiment goal needs; register anything new you notice as a feature or a goal, do not pursue it now
 
 Progress reached: **level 23** · last new feature found at: **level 23**
 
-Goals: unlock 1, experiment 25 · maps: level 19 (restored by Sync Data) — 11 new
+Goals: study 1, unlock 1, experiment 25 · maps: level 19 (restored by Sync Data) — 11 new
 
 Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Vita-Mahjong-·-How-to-play)): **core-match** — broken, solver, levels won 4, typical 17.5 min
 
@@ -32,6 +32,7 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Daily Victories: see what the 10-day chest gives (a tap on the chest shows nothing) | experiment | Daily Victories streak | knowledge gap |  |
 | Hard every 10 levels: check that Level 30 is Hard (and L22-29 are not) | experiment | [Hard level](Vita-Mahjong-·-Hard-level) | knowledge gap |  |
 | Solver: read the 5th tile set (white faces, blue backs, Hard L20 of session 133525) - it read 'purple' and found no pair on shots 00005-00045 | experiment | [Tray mahjong level](Vita-Mahjong-·-Tray-mahjong-level) | knowledge gap |  |
+| Leagues: after the period ends (about 24h from 13:56 on 2026-10-05) mark the results screen, the reward and the new league | check | [Leagues](Vita-Mahjong-·-Leagues) | from the game |  |
 | Study Combo: what breaks the streak (a pause, a tray tile), whether a tier gives anything beyond the win-screen number, its first level | experiment | Combo streak | knowledge gap |  |
 | Find what the x2 league tag on a normal Level button means: win L21 and count the 福 league points it adds | experiment | [Leagues](Vita-Mahjong-·-Leagues) | knowledge gap |  |
 | Check Level 20 frame in Frame tab and Save of an equipped frame | experiment | [Level avatar frames](Vita-Mahjong-·-Level-avatar-frames) | knowledge gap |  |
@@ -44,12 +45,12 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Find what brings up the mid-level 'challenge' banner (mascot on a skateboard) and whether it changes anything | experiment | Combo streak | knowledge gap |  |
 | Answer the Important Notice with Continue on the next win: where it leads (system settings or a permission dialog), and whether it still comes after the following win | experiment | Notification prompt | knowledge gap |  |
 | Rewarded video: can a booster video be watched again at once, and does any unasked ad (interstitial) show between levels | experiment | Rewarded videos | knowledge gap |  |
+| Study Rewarded videos: open it, walk its screens and tabs, verify its cases | study | Rewarded videos | external |  |
 
 ## Waiting
 
 | Task | Not before | Kind | Feature |
 |---|---|---|---|
-| Leagues: after the period ends (about 24h from 13:56 on 2026-10-05) mark the results screen, the reward and the new league | 2026-10-06 14:00:00 | check | [Leagues](Vita-Mahjong-·-Leagues) |
 | Daily Victories: win a level tomorrow and see whether the streak shows 2 and how a missed day looks — day 2 of 2 | 2026-10-07 07:59:09 | daily | Daily Victories streak |
 
 ## Needs a human

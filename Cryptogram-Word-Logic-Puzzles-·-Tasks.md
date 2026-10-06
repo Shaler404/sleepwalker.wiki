@@ -1,8 +1,8 @@
-*Live: generated from the newest sessions on chrono at 2026-10-06 13:36. The reviewed copy in the repository ([`wiki/com.crypt.gram.puzz/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.crypt.gram.puzz/tasks.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-06 18:47. The reviewed copy in the repository ([`wiki/com.crypt.gram.puzz/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.crypt.gram.puzz/tasks.md)) comes with the nightly dream.*
 
 # Tasks: Cryptogram: Word Logic Puzzles
 
-Status: **▶️ active** — ready now: 21
+Status: **▶️ active** — ready now: 22
 
 Mode: **goals** — work through the session goals in order; play levels only as far as an unlock or experiment goal needs; register anything new you notice as a feature or a goal, do not pursue it now
 
@@ -36,6 +36,7 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Study Win streak banner: open it, walk its screens and tabs, verify its cases | study | Win streak banner | external |  |
 | Run each outcome once under Quote Race event: Force-stop (restart) mid-level with a hint used | experiment | Quote Race event | knowledge gap |  |
 | Does the hint pack price discount (RSD 249) follow a timer or level time? note tag price at level start and after 3 min on several boards | experiment | Hint pack offer (+20 hints) | knowledge gap |  |
+| Quote Race at its 12h end: mark the results screen, the final rank and the reward chest paid, and whether a new race starts | check | Quote Race event | from the game | Started about 02:45 on 2026-10-06 with 11h59m; rank 2 with 2 levels after level 10 [20261006-024420-chrono-2FYKPJ#39]; closes chk-end and chk-rewards |
 | Does the Rate us popup come back after later wins (levels 10, 15, 20) and what do Not now vs a star do | experiment | Rate us popup | knowledge gap |  |
 | Find whether Quote Race PLAY always shows an interstitial while home CONTINUE does not | experiment | Quote Race event | knowledge gap |  |
 | Find whether an interstitial interrupts a level mid-board after some minutes of play | experiment | Banner ad | knowledge gap |  |
@@ -46,7 +47,6 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 
 | Task | Not before | Kind | Feature |
 |---|---|---|---|
-| Quote Race at its 12h end: mark the results screen, the final rank and the reward chest paid, and whether a new race starts | 2026-10-06 14:50:00 | check | Quote Race event |
 | Daily Tasks after the day reset: mark the new batch, the bar (reset to 0/9 or kept) and whether an unplayed Secret Level survives | 2026-10-07 00:30:00 | check | [Daily Tasks](Cryptogram-Word-Logic-Puzzles-·-Daily-Tasks) |
 | Chest Hunt at its end: the results screen, the reward for the keys collected, and whether a new event starts | 2026-10-09 00:30:00 | check | Chest Hunt event |
 

@@ -1,4 +1,4 @@
-*Live: generated from the newest sessions on chrono at 2026-10-06 12:52. The reviewed copy in the repository ([`wiki/com.vitastudio.mahjong/features.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.vitastudio.mahjong/features.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-06 18:47. The reviewed copy in the repository ([`wiki/com.vitastudio.mahjong/features.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.vitastudio.mahjong/features.md)) comes with the nightly dream.*
 
 # Features: Vita Mahjong
 
@@ -39,4 +39,4 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Spinning tiles | level 20 | ✅ documented | 8 / 8 | Solver: play the L21-style spin ring without stalls (wait for the ring to settle after each removed tile, send at most one ring tile per batch as its first tap) | 3.40.1 |
 | Combo streak | level 21 (Hard L20 won) | 🛠 in progress | 3 / 8 | Study Combo: what breaks the streak (a pause, a tray tile), whether a tier gives anything beyond the win-screen number, its first level; Find what brings up the mid-level 'challenge' banner (mascot on a skateboard) and whether it changes anything |  |
 | Notification prompt | level 21 (Hard L20 won) | 🛠 in progress | 5 / 8 | Answer the Important Notice with Continue on the next win: where it leads (system settings or a permission dialog), and whether it still comes after the following win |  |
-| Rewarded videos | level 23 | 🛠 in progress | 6 / 7 | Rewarded video: can a booster video be watched again at once, and does any unasked ad (interstitial) show between levels |  |
+| Rewarded videos | level 23 | 🛠 in progress | 6 / 7 | Rewarded video: can a booster video be watched again at once, and does any unasked ad (interstitial) show between levels; Study Rewarded videos: open it, walk its screens and tabs, verify its cases |  |
