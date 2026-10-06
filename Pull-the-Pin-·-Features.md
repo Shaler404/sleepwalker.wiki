@@ -1,8 +1,8 @@
-*Live: generated from the newest sessions on chrono at 2026-10-06 09:40. The reviewed copy in the repository ([`wiki/com.maroieqrwlk.unpin/features.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.maroieqrwlk.unpin/features.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-06 11:52. The reviewed copy in the repository ([`wiki/com.maroieqrwlk.unpin/features.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.maroieqrwlk.unpin/features.md)) comes with the nightly dream.*
 
 # Features: Pull the Pin
 
-Version: **241.5.2** · features: **39**, documented: **8** · cases closed: **354 / 466** · all sections found: **no**
+Version: **241.5.2** · features: **39**, documented: **8** · cases closed: **363 / 471** · all sections found: **no**
 
 Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.maroieqrwlk.unpin/research.yaml) by `sw.py render`. Tasks: [tasks.md](Pull-the-Pin-·-Tasks).
 
@@ -24,7 +24,7 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | [Map chest with timer](Pull-the-Pin-·-Map-chest-with-timer) | level 4 (map shown after L3) | 🛠 in progress | 14 / 15 | Find whether the map chest timer runs during a level: read it before and after a timed level |  |
 | [Jump to Level (video)](Pull-the-Pin-·-Jump-to-Level-video) | level 4 (map shown after L3) | ✅ documented | 7 / 7 |  | 241.5.2 |
 | [Multi Stage Level](Pull-the-Pin-·-Multi-Stage-Level) | level 5 | 🛠 in progress | 17 / 21 | Run each outcome once under Multi Stage Level: Balls fell out, Colours mixed on a colour-bucket board; Lose a stage on purpose on the next Multi Stage Level: record the fail screen, retry behaviour (chk-loss, chk-retry, under-balls-out) |  |
-| [Keys on the map (key nodes, 3-key gate at L11-12)](Pull-the-Pin-·-Keys-on-the-map-key-nodes,-3-key-gate-at-L11-12) | level 5 | 🛠 in progress | 13 / 17 | Study keys: collect the key nodes (L9 done, next ones), watch the 3 slots fill, record what 3 keys open |  |
+| [Keys on the map (key nodes, 3-key gate at L11-12)](Pull-the-Pin-·-Keys-on-the-map-key-nodes,-3-key-gate-at-L11-12) | level 5 | 🛠 in progress | 20 / 22 | Key chest room: take Get X3 keys by video, record the picks and whether the Best prize can be won; Find where the next round of keys comes from (no key node visible up to L39 after the slots reset); Find what the purple ! bubble beside the key bar near L40 on the map announces |  |
 | [Puzzle piece collection](Pull-the-Pin-·-Puzzle-piece-collection) | level 6 | 🛠 in progress | 5 / 10 | Study puzzle pieces: the map puzzle nodes, the album in Collections, what completing a 3x3 picture gives; Find whether chest and level puzzle pieces fill the same 3x3 picture, and what Get Another (video) adds; Find what a map puzzle-piece node gives: the node beside L21 vanished after the L20 win with no piece screen; Why the puzzle showed 1/9 after the gift gave two 'Unlocked' pieces (L27 box + Get Another One) |  |
 | [Interstitial video ad after a win](Pull-the-Pin-·-Interstitial-video-ad-after-a-win) | level 6 | 🛠 in progress | 17 / 17 | Find an exit from a post-win playable ad with no close (bus jam) that keeps the win |  |
 | [Collections](Pull-the-Pin-·-Collections) | level 10 | 🔁 recheck | 7 / 8 | Look for special events: every skin category has an 'Unlock in special events' section; find whether any event entry shows on the map | 241.5.1 |
@@ -35,7 +35,7 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | [Sketchman IQ Test](Pull-the-Pin-·-Sketchman-IQ-Test) | level 10 | 🛠 in progress | 15 / 15 | Find what unlocks Sketchman IQ Test level 2 for free ('Keep playing to unlock free!'); How many main levels until Sketchman L2 unlocks free; Sketchman reward scales with the cup share (71% -> IQ 122 / 179 coins, 0% -> IQ 50 / 0): check one more share to fit the formula |  |
 | [Challenge](Pull-the-Pin-·-Challenge) | level 10 | 🛠 in progress | 12 / 12 |  |  |
 | [Merge Balls](Pull-the-Pin-·-Merge-Balls) | level 10 | 🛠 in progress | 4 / 10 | Study Merge Balls: win Merge Level 1 and 2, record the rules (merge by sum, spike, jar %, colours), the win pay, a loss and its retry, and the in-mode race bar; Find what the spike above the jar does to a merged ball in Merge Balls; Find what the 4-racer bar in Merge Balls is: per-level progress or the map race event |  |
-| [Protect The Balloon](Pull-the-Pin-·-Protect-The-Balloon) | level 10 | 🔎 seen | 1 / 8 | First look at Protect The Balloon: open it once, record what it is and decide whether it needs a full study |  |
+| [Protect The Balloon](Pull-the-Pin-·-Protect-The-Balloon) | level 10 | 🛠 in progress | 3 / 8 | Study Protect The Balloon: learn the rising-balloon mechanic, win L1, record reward and loss (balloon popped) |  |
 | [Dark Levels](Pull-the-Pin-·-Dark-Levels) | level 10 | 🔎 seen | 1 / 8 | Unlock Dark Levels: level 50 |  |
 | [Weekly trophy chest](Pull-the-Pin-·-Weekly-trophy-chest) | level 10 (stage 4 of 4) | 🛠 in progress | 3 / 8 | Find why Weekly trophy chest appeared: present on the Collections trophies tab from the first Collections visit (L3+); the first trophy tier was already reached at L10, likely by level wins; Study the weekly trophy chest: find what earns a trophy tier (check the tab before and after a few level wins), tap the chest and 'Catch up on missed chests', record the reward |  |
 | [Gumball machine](Pull-the-Pin-·-Gumball-machine) | level 10 (stage 4 of 4) | 🔁 recheck | 12 / 12 | Gumball: coin spin once the balance is 375 or more; does the price rise again? Is there a cap or cooldown on Spin with video? | 241.5.1 |
