@@ -1,16 +1,16 @@
-*Live: generated from the newest sessions on chrono at 2026-10-06 10:30. The reviewed copy in the repository ([`wiki/com.vitastudio.mahjong/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.vitastudio.mahjong/tasks.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-06 12:52. The reviewed copy in the repository ([`wiki/com.vitastudio.mahjong/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.vitastudio.mahjong/tasks.md)) comes with the nightly dream.*
 
 # Tasks: Vita Mahjong
 
-Status: **▶️ active** — ready now: 23
+Status: **▶️ active** — ready now: 24
 
 Mode: **goals** — work through the session goals in order; play levels only as far as an unlock or experiment goal needs; register anything new you notice as a feature or a goal, do not pursue it now
 
-Progress reached: **level 21** · last new feature found at: **level 21 (Hard L20 won)**
+Progress reached: **level 23** · last new feature found at: **level 23**
 
-Goals: unlock 1, experiment 24 · maps: level 19 (restored by Sync Data) — 11 new
+Goals: unlock 1, experiment 25 · maps: level 19 (restored by Sync Data) — 11 new
 
-Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Vita-Mahjong-·-How-to-play)): **core-match** — broken, solver, levels won 3, typical 17.5 min
+Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Vita-Mahjong-·-How-to-play)): **core-match** — broken, solver, levels won 4, typical 17.5 min
 
 Google Play version: **3.40.1** (checked 2026-10-06 10:09:39) · analyzed version: **3.40.1** · FTUE from a fresh install: **never**
 
@@ -30,19 +30,20 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Find what Revive in the Out of space window costs (badge 5: a rewarded video or free revives) | experiment | [Tray mahjong level](Vita-Mahjong-·-Tray-mahjong-level) | knowledge gap |  |
 | Run each outcome once under Daily Victories streak: Restart in the Out of space window, Force-stop after one pair cleared (IQ 40.4), Restart row in the in-level Options | experiment | Daily Victories streak | knowledge gap |  |
 | Daily Victories: see what the 10-day chest gives (a tap on the chest shows nothing) | experiment | Daily Victories streak | knowledge gap |  |
-| See what Shuffle and Undo offer at 0 (as Hint: a video for 2?) | experiment | [Boosters: Shuffle, Hint, Undo](Vita-Mahjong-·-Boosters-Shuffle,-Hint,-Undo) | knowledge gap |  |
 | Hard every 10 levels: check that Level 30 is Hard (and L22-29 are not) | experiment | [Hard level](Vita-Mahjong-·-Hard-level) | knowledge gap |  |
 | Solver: read the 5th tile set (white faces, blue backs, Hard L20 of session 133525) - it read 'purple' and found no pair on shots 00005-00045 | experiment | [Tray mahjong level](Vita-Mahjong-·-Tray-mahjong-level) | knowledge gap |  |
 | Study Combo: what breaks the streak (a pause, a tray tile), whether a tier gives anything beyond the win-screen number, its first level | experiment | Combo streak | knowledge gap |  |
 | Find what the x2 league tag on a normal Level button means: win L21 and count the 福 league points it adds | experiment | [Leagues](Vita-Mahjong-·-Leagues) | knowledge gap |  |
 | Check Level 20 frame in Frame tab and Save of an equipped frame | experiment | [Level avatar frames](Vita-Mahjong-·-Level-avatar-frames) | knowledge gap |  |
 | Play a level and match two framed-art tiles: rules, zodiac and blank card variants, interaction with spin tiles | experiment | Picture tiles (framed art, zodiac, blank card) | knowledge gap |  |
-| Win Hard L30 and answer the Important Notice prompt both ways (X, Continue); check whether it returns | experiment | Notification prompt | knowledge gap |  |
 | Facebook Connect button in Profile: what it asks (do not sign in) | experiment | [Profile](Vita-Mahjong-·-Profile) | knowledge gap |  |
 | Rate Us prompt: record on which wins it shows (every win, or every Nth) from L22 to L30, closing it with X each time | experiment | Rate us button | knowledge gap |  |
 | Solver: play the L21-style spin ring without stalls (wait for the ring to settle after each removed tile, send at most one ring tile per batch as its first tap) | experiment | Spinning tiles | knowledge gap |  |
 | Theme: confirm a non-default set, leave the game with Home (no force-stop), come back after a few minutes and see if the pick and the board set are kept | experiment | [Theme (tiles and background)](Vita-Mahjong-·-Theme-tiles-and-background) | knowledge gap |  |
 | Find what chooses the board's tile set when it differs from the Theme picker: same red-back set on every relaunch, a new one each launch, or set by the level | experiment | [Theme (tiles and background)](Vita-Mahjong-·-Theme-tiles-and-background) | knowledge gap |  |
+| Find what brings up the mid-level 'challenge' banner (mascot on a skateboard) and whether it changes anything | experiment | Combo streak | knowledge gap |  |
+| Answer the Important Notice with Continue on the next win: where it leads (system settings or a permission dialog), and whether it still comes after the following win | experiment | Notification prompt | knowledge gap |  |
+| Rewarded video: can a booster video be watched again at once, and does any unasked ad (interstitial) show between levels | experiment | Rewarded videos | knowledge gap |  |
 
 ## Waiting
 
@@ -66,6 +67,8 @@ The agent cannot do these tasks until it is given a suitable phone.
 
 | Task | Closed | By | Note |
 |---|---|---|---|
+| Win Hard L30 and answer the Important Notice prompt both ways (X, Continue); check whether it returns (cancelled) | 2026-10-06 12:51:50 | review-20261006 | Premise wrong: the Important Notice is not Hard-only; it came after the league panel of normal L21 and L22 too (X closes it, it returns on the next win, 20261006-122751-chrono-2FYKPJ#41). Replaced by notif-prompt-continue, which any win serves |
+| See what Shuffle and Undo offer at 0 (as Hint: a video for 2?) | 2026-10-06 12:33:22 | 20261006-122751-chrono-2FYKPJ#16 | L22 opened with Shuffle '+' (0), Hint '+', Undo 1 (counts in the plan were stale). Shuffle at 0 -> 'Free Shuffle' popup: watch a video to get 1 Shuffle (Get One). Used the last Undo on a tray single, then Undo at 0 -> 'Free Undo' popup: watch a video to get 2 Undos (Get Two). Both have an X that closes with nothing spent. So all three boosters at 0 turn into a rewarded-video offer: Hint and Undo give 2, Shuffle 1 (shots 6, 24). |
 | Find what an age bracket changes: pick 55+ on the age popup when it shows on a relaunch and compare the home and the next level to the X-closed runs (cancelled) | 2026-10-06 10:30:06 | review-20261006 | Not reachable on a progressed phone: the age popup did not show on three normal launches (072809 start, this session #0 and the relaunch #11); it came only on Level 1 / saved-game-offer launches. Replaced by age-bracket-fresh (requires a fresh install, where the popup shows for sure) |
 | Find what set the board's tiles on L19: purple backs in 195050, cream faces with red backs in 231804, no theme change in between | 2026-10-06 10:29:57 | 20261006-101909-chrono-2FYKPJ#15 | The board's tile set does not follow the Theme picker: after a force-stop relaunch the picker showed Simple + dark green (shot 19) but L22 drew a red-back set with symbol faces on dark green (shot 22); before the relaunch the confirmed Classic + red was drawn as picked (shot 12). The drift needs no restore or Level 1 reset, so the solver must read the backs on every board. What chooses the red-back set is left to tileset-relaunch-source |
 | Find why IQ bonus tiles appeared: IQ+N tiles are dealt on the opening board only in an early or freshly installed game state: both boards of 20261005-002327 (fresh reinstall restored by Sync Data, boosters at install defaults 3/5/10, frames 6, 19) had them, and 3.39.1 L8 (early game); no opening board since (L19 073804 #6, L20 #63, L21 221108 #10 and 001538 #15, L22 this session shots 12, 22) had any; from L20 the gold x2 (league) tiles take their place | 2026-10-06 10:26:45 | 20261006-101909-chrono-2FYKPJ#16 | No IQ+N tile on either L22 board this session (shots 12, 22) nor on the opening boards of L19-L21 since 073804; only the two boards of 002327 (fresh reinstall + Sync, boosters 3/5/10) had them. Trigger not seen on a frame; next check needs a fresh install (task iq-bonus-fresh) |
@@ -114,5 +117,3 @@ The agent cannot do these tasks until it is given a suitable phone.
 | Does a relaunch or restore regenerate the L19 board (layout and back art changed between 231301 shot 22 and 231804 shot 8)? | 2026-10-05 00:31:22 | 20261005-002327-chrono-2FYKPJ#13 | Restart from Out of space (frame 12) and force-stop + Sync (frame 19) both open a new L19 layout with a different tile/back set; board progress not kept |
 | Study Face-down tiles: open it, walk its screens and tabs, verify its cases | 2026-10-05 00:28:31 | 20261005-002327-chrono-2FYKPJ#13 | 6/7 cases; entry, rules, interactions, loss verified on L19 green set |
 | Study Terms consent: open it, walk its screens and tabs, verify its cases | 2026-10-03 23:20:26 | 20261003-231804-chrono-2FYKPJ#8 | Consent not shown this launch (only on first launch); cannot reverify now, needs a fresh install |
-| Study Saved game sync: open it, walk its screens and tabs, verify its cases | 2026-10-03 23:20:26 | 20261003-231804-chrono-2FYKPJ#8 | Prompt reappeared on a reset install; Start Over shows confirm, No kept level 19 (restored) |
-| Study Boosters: Shuffle, Hint, Undo: open it, walk its screens and tabs, verify its cases | 2026-10-03 23:20:25 | 20261003-231804-chrono-2FYKPJ#8 | Hint/Undo/Shuffle each used once, counts drop by 1; empty/refill left to booster-refill |
