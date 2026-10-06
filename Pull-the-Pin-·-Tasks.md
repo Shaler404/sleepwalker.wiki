@@ -1,16 +1,16 @@
-*Live: generated from the newest sessions on chrono at 2026-10-06 06:42. The reviewed copy in the repository ([`wiki/com.maroieqrwlk.unpin/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.maroieqrwlk.unpin/tasks.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-06 09:40. The reviewed copy in the repository ([`wiki/com.maroieqrwlk.unpin/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.maroieqrwlk.unpin/tasks.md)) comes with the nightly dream.*
 
 # Tasks: Pull the Pin
 
-Status: **▶️ active** — ready now: 42
+Status: **▶️ active** — ready now: 45
 
 Mode: **goals** — work through the session goals in order; play levels only as far as an unlock or experiment goal needs; register anything new you notice as a feature or a goal, do not pursue it now
 
-Progress reached: **level 28** · last new feature found at: **level 28**
+Progress reached: **level 31** · last new feature found at: **level 28**
 
-Goals: study 9, unlock 3, experiment 31 · maps: level 3 — 6 new
+Goals: study 11, unlock 2, experiment 33 · maps: level 3 — 6 new
 
-Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Pull-the-Pin-·-How-to-play)): **pin-pull** — mastered, solver, levels won 33, typical 0.9 min; **merge-balls** — studying, manual, levels won 0
+Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Pull-the-Pin-·-How-to-play)): **pin-pull** — mastered, solver, levels won 37, typical 0.9 min; **merge-balls** — studying, manual, levels won 0
 
 Google Play version: **241.5.2** (checked 2026-10-06 04:09:20) · analyzed version: **241.5.2** · FTUE from a fresh install: **2026-10-03**
 
@@ -27,7 +27,6 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Study Pull Fest: leaderboard, league cups and their rewards, the period end; record what a tier-up gives (never compete or chat) | study | [Pull Fest Ranking (Bronze League)](Pull-the-Pin-·-Pull-Fest-Ranking-Bronze-League) | knowledge gap |  |
 | Study puzzle pieces: the map puzzle nodes, the album in Collections, what completing a 3x3 picture gives | study | [Puzzle piece collection](Pull-the-Pin-·-Puzzle-piece-collection) | knowledge gap |  |
 | Study keys: collect the key nodes (L9 done, next ones), watch the 3 slots fill, record what 3 keys open | study | [Keys on the map (key nodes, 3-key gate at L11-12)](Pull-the-Pin-·-Keys-on-the-map-key-nodes,-3-key-gate-at-L11-12) | knowledge gap |  |
-| Unlock Protect The Balloon: level 30 | unlock | [Protect The Balloon](Pull-the-Pin-·-Protect-The-Balloon) | knowledge gap | the lock seen on screen (feature --locked) |
 | Unlock Dark Levels: level 50 | unlock | [Dark Levels](Pull-the-Pin-·-Dark-Levels) | knowledge gap | the lock seen on screen (feature --locked) |
 | Check the multiplier reward is credited after the video and the plain Get N close path | experiment | [Win coin multiplier (video)](Pull-the-Pin-·-Win-coin-multiplier-video) | knowledge gap |  |
 | Find why Weekly trophy chest appeared: present on the Collections trophies tab from the first Collections visit (L3+); the first trophy tier was already reached at L10, likely by level wins | experiment | [Weekly trophy chest](Pull-the-Pin-·-Weekly-trophy-chest) | knowledge gap |  |
@@ -60,8 +59,12 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Why the puzzle showed 1/9 after the gift gave two 'Unlocked' pieces (L27 box + Get Another One) | experiment | [Puzzle piece collection](Pull-the-Pin-·-Puzzle-piece-collection) | knowledge gap |  |
 | Run each outcome once under Boss level (opt-in popup on a skull node): Win screen, Restart icon opens 'You can do better!' (Restart / Continue); Continue closes it; Restart plays an interstitial (skip control opened the Play Store, launch returned) then reloads only the current stage, earlier stages stay ticked; no coin cost, Back arrow returns to the map at once, no confirmation, no cost; reopening via Play keeps the multi-stage progress (stage 4 of 4), The previous session left L10 at stage 4; after the app was closed and relaunched this session, L10 opened at stage 4 with stages 1-3 ticked, Balls fell out, Colours mixed on a colour-bucket board | experiment | Boss level (opt-in popup on a skull node) | knowledge gap |  |
 | Play the Boss level once via Play! +250 and record its board, win reward and loss | experiment | Boss level (opt-in popup on a skull node) | knowledge gap |  |
-| Open the race flag at 00h 00m: is there a results screen and a reward to claim | experiment | [Level race](Pull-the-Pin-·-Level-race) | knowledge gap |  |
 | Reach the granny character node between L33 and L34 and see whether it opens a bonus level, a boss, or vanishes as a marker | unlock | [Bonus levels (character node)](Pull-the-Pin-·-Bonus-levels-character-node) | knowledge gap | Map at L28 (shot 74/41): granny node at L33-34. Before the level beside it, tap the node and mark; after each win L32-L34 note when it vanishes and what came (a mode, IQ level, boss popup). Three earlier character nodes (L16-17, L21-22, L26-27) vanished without a bonus level |
+| Study Boss level (opt-in popup on a skull node): open it, walk its screens and tabs, verify its cases | study | Boss level (opt-in popup on a skull node) | external |  |
+| First look at Protect The Balloon: open it once, record what it is and decide whether it needs a full study | study | [Protect The Balloon](Pull-the-Pin-·-Protect-The-Balloon) | knowledge gap | the progress (level 30) passed the lock: level 30 |
+| Find whether declining 'Watch your streak!' breaks the streak: read the streak counter after the next main win | experiment | Win streak meter | knowledge gap |  |
+| Check whether the striped ball skin from the reverted L28 streak is owned: Collections > ball skins | experiment | Win streak meter | knowledge gap |  |
+| Find an exit from a post-win playable ad with no close (bus jam) that keeps the win | experiment | [Interstitial video ad after a win](Pull-the-Pin-·-Interstitial-video-ad-after-a-win) | knowledge gap |  |
 
 ## Waiting
 
@@ -85,6 +88,8 @@ The agent cannot do these tasks until it is given a suitable phone.
 
 | Task | Closed | By | Note |
 |---|---|---|---|
+| Open the race flag at 00h 00m: is there a results screen and a reward to claim | 2026-10-06 09:39:08 | 20261006-091133-chrono-2FYKPJ#39 | The race had ended: a results screen (4th, no prize) came by itself in the level flow after the L30 retry; the race bar never moved during L28-L29. Rewards for places 1-3 still unseen |
+| Unlock Protect The Balloon: level 30 | 2026-10-06 09:39:06 | 20261006-091133-chrono-2FYKPJ#30 | Play on L30 (progress 30) opened 'Congratulations! You unlocked a new Game Mode!' (Show Me! / No, thanks; shot 67); modes jar shows NEW on the map (shot 99) |
 | Interstitial skipped after a win shortly after a rewarded ad: is there a cooldown? | 2026-10-06 06:41:54 | 20261006-061608-chrono-2FYKPJ#33 | Cooldown is between interstitials, not reset by rewarded videos: L24 win -> interstitial (step 8); L25 win ~70 s after it -> none, straight to map (step 14); L26 win ~3 min later -> interstitial (step 18); L27 win right after two rewarded gift videos -> interstitial (step 33) |
 | Reach the stickman character node between L26 and L27 and see whether it opens a bonus level or vanishes as a mode marker | 2026-10-06 06:41:51 | 20261006-061608-chrono-2FYKPJ#14 | Stickman node beside L26-27 was on the map at L25 (shot 19) and gone at L26 after the L25 win (shot 28); no popup, no bonus level, no mode opened. Third character node that vanished without a bonus level; may be the Sketchman IQ L2 free unlock (check the IQ grid: exp-iq-l2-free) |
 | Open the post-win gift by video once: record what the box gives and how many wins refill the meter | 2026-10-06 06:37:39 | 20261006-061608-chrono-2FYKPJ#34 | Box gives a puzzle piece (plus one more by Get Another One video); 9 main-level wins refill the meter (L19-L27), steps +11, +9, +6 near the top |
@@ -133,5 +138,3 @@ The agent cannot do these tasks until it is given a suitable phone.
 | Study Level path header: open it, walk its screens and tabs, verify its cases | 2026-10-05 12:54:19 | 20261005-125008-chrono-2FYKPJ#13 | Header and map nodes walked; nothing tappable; badges: check on won, purple ! on special levels (exp-level-path-badge set) |
 | Study Daily tasks: open it, walk its screens and tabs, verify its cases | 2026-10-05 12:53:15 | 20261005-125008-chrono-2FYKPJ#8 | Screen, 5 tasks, 3 gifts (74 coins, 149 coins, skin at 15/30/50 stars), Skip by video verified; next-day/missed set as followup daily-tasks-next-day |
 | Recheck the features on version 241.5.2 | 2026-10-05 12:51:12 | 20261005-125008-chrono-2FYKPJ#1 | Phone already on 241.5.2 (start reply). Map entry points same as 241.5.1 plus the Daily tasks clipboard (shot 4); Daily Rewards day 3 claimed +100 (shot 3) |
-| After declining the race: does it come back, and is there a map entry for it? | 2026-10-05 01:53:12 | 20261005-014031-chrono-2FYKPJ#3 | After declining at L11, the 'New race started!' popup came back on leaving L13 (15 levels, 5h58m, +250, shot 7); declined again; no race button on the map |
-| Golden pins: what they give in the league and the +5 golden pins video offer | 2026-10-05 01:53:11 | 20261005-014031-chrono-2FYKPJ#19 | After the L14 win: Pins 64, Golden 1, Total 69; the +5 video gave Golden 6, Total 94 (golden = 5 points), rank 458 -> 343; offered once per played win, not after a Jump to Level skip |
