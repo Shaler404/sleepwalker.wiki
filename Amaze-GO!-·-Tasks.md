@@ -1,16 +1,16 @@
-*Live: generated from the newest sessions on chrono at 2026-10-06 07:04. The reviewed copy in the repository ([`wiki/com.oakever.arrows/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.arrows/tasks.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-06 09:50. The reviewed copy in the repository ([`wiki/com.oakever.arrows/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.arrows/tasks.md)) comes with the nightly dream.*
 
 # Tasks: Amaze GO!
 
-Status: **▶️ active** — ready now: 27
+Status: **▶️ active** — ready now: 30
 
 Mode: **goals** — work through the session goals in order; play levels only as far as an unlock or experiment goal needs; register anything new you notice as a feature or a goal, do not pursue it now
 
-Progress reached: **level 21 next (L20 Super Hard won)** · last new feature found at: **level 17 continue-ad test**
+Progress reached: **level 21** · last new feature found at: **level 17 continue-ad test**
 
-Goals: unlock 1, experiment 26 · maps: ? — 8 new
+Goals: unlock 1, experiment 27 · maps: ? — 8 new
 
-Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Amaze-GO!-·-How-to-play)): **arrows-escape** — mastered, solver, levels won 23, typical 4.8 min; **worms-escape** — studying, solver, levels won 1, typical 4.5 min
+Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Amaze-GO!-·-How-to-play)): **arrows-escape** — mastered, solver, levels won 24, typical 4.5 min; **worms-escape** — studying, solver, levels won 1, typical 4.5 min
 
 Google Play version: **1.32.0** (checked 2026-10-06 04:09:20) · analyzed version: **1.33.0** · FTUE from a fresh install: **never**
 
@@ -23,6 +23,7 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Unlock Shark Run: level 70 | unlock | [Shark Run](Amaze-GO!-·-Shark-Run) | knowledge gap | the lock seen on screen (feature --locked) |
 | Run each outcome once under Daily Streak: Out of lives, Restart from Out of Lives popup resets the board immediately, no confirmation, no life cost, Force-stop and relaunch mid-level, Restart from the in-level gear popup (Restart board) | experiment | [Daily Streak](Amaze-GO!-·-Daily-Streak) | knowledge gap |  |
 | Theme picker: find whether the chosen theme stays after leaving the level and after an app restart | experiment | [Theme picker (palette icon in the level HUD)](Amaze-GO!-·-Theme-picker-palette-icon-in-the-level-HUD) | knowledge gap |  |
+| Daily Streak: find what a missed day does to the streak (reset, a save offer and its price) | experiment | [Daily Streak](Amaze-GO!-·-Daily-Streak) | knowledge gap |  |
 | Find whether the hint bulb appears on Normal levels after Hard level 5 (level 6) and whether a used hint changes the win screen | experiment | [Hint (bulb button in the level HUD)](Amaze-GO!-·-Hint-bulb-button-in-the-level-HUD) | knowledge gap |  |
 | Find whether using hints lowers the win result (stars, title, score) against a win without hints | experiment | [Hint (bulb button in the level HUD)](Amaze-GO!-·-Hint-bulb-button-in-the-level-HUD) | knowledge gap |  |
 | Hard levels: does a tap on a red (already blocked) arrow cost a drop or do nothing? | experiment | [Drops (mistake allowance in the level HUD)](Amaze-GO!-·-Drops-mistake-allowance-in-the-level-HUD) | knowledge gap | 20261003-233756-chrono-2FYKPJ#20 changed nothing |
@@ -47,12 +48,13 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Daily Challenge wins give no league points (Home card 34th before and after two daily wins) | experiment | [Daily Challenge](Amaze-GO!-·-Daily-Challenge) | knowledge gap |  |
 | arrows solver: chained rounds with re-taps lose exactly one drop per board (3 of 3 boards); find the tap that costs it and fix it so chained rounds lose no drop | check | [Level (arrows-escape board)](Amaze-GO!-·-Level-arrows-escape-board) | from the game |  |
 | Daily Challenge: what earns a month's trophy (all days of the month, or a part) and what it gives besides the gold look | experiment | [Daily Challenge](Amaze-GO!-·-Daily-Challenge) | knowledge gap |  |
+| Find what the third win star needs: Normal L21 won in 02:14 with 0 mistakes, 0 hints, 100% got 2 stars | experiment | [Level (arrows-escape board)](Amaze-GO!-·-Level-arrows-escape-board) | knowledge gap |  |
+| arrows solver: the half-pitch fix reads dense Hard L22 on the phone (no 'misread components, heads 0') and wins it | check | [Hard level (purple, larger zoomable board)](Amaze-GO!-·-Hard-level-purple,-larger-zoomable-board) | from the game |  |
 
 ## Waiting
 
 | Task | Not before | Kind | Feature |
 |---|---|---|---|
-| Daily Streak: find what a missed day does to the streak (reset, a save offer and its price) | 2026-10-06 09:00:00 | experiment | [Daily Streak](Amaze-GO!-·-Daily-Streak) |
 | Open the Silver League after its first period ends: end card, rank, promotion or demotion, any reward; and the points a gold arrow gives in Silver | 2026-10-07 01:40:00 | check | Silver League |
 | Daily Challenge on Oct 7: does a new board and the Home card date renew at midnight; does the calendar keep Oct 5-6 medals | 2026-10-07 09:00:00 | daily | [Daily Challenge](Amaze-GO!-·-Daily-Challenge) |
 
