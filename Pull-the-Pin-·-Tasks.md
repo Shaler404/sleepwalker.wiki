@@ -1,16 +1,16 @@
-*Live: generated from the newest sessions on chrono at 2026-10-06 11:52. The reviewed copy in the repository ([`wiki/com.maroieqrwlk.unpin/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.maroieqrwlk.unpin/tasks.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-06 15:03. The reviewed copy in the repository ([`wiki/com.maroieqrwlk.unpin/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.maroieqrwlk.unpin/tasks.md)) comes with the nightly dream.*
 
 # Tasks: Pull the Pin
 
-Status: **▶️ active** — ready now: 47
+Status: **▶️ active** — ready now: 49
 
 Mode: **goals** — work through the session goals in order; play levels only as far as an unlock or experiment goal needs; register anything new you notice as a feature or a goal, do not pursue it now
 
-Progress reached: **level 32** · last new feature found at: **level 28**
+Progress reached: **level 33** · last new feature found at: **level 28**
 
-Goals: study 10, unlock 2, experiment 36 · maps: level 3 — 6 new
+Goals: study 10, unlock 2, experiment 38 · maps: level 3 — 6 new
 
-Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Pull-the-Pin-·-How-to-play)): **pin-pull** — mastered, solver, levels won 38, typical 1.1 min; **merge-balls** — studying, manual, levels won 0
+Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Pull-the-Pin-·-How-to-play)): **pin-pull** — mastered, solver, levels won 40, typical 1.4 min; **merge-balls** — studying, manual, levels won 0; **core-pin** — studying, manual, levels won 0
 
 Google Play version: **241.5.2** (checked 2026-10-06 10:09:39) · analyzed version: **241.5.2** · FTUE from a fresh install: **2026-10-03**
 
@@ -22,7 +22,7 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 |---|---|---|---|---|
 | Study Settings: open it, walk its screens and tabs, verify its cases | study | [Settings](Pull-the-Pin-·-Settings) | external |  |
 | Run each outcome once under Multi Stage Level: Balls fell out, Colours mixed on a colour-bucket board | experiment | [Multi Stage Level](Pull-the-Pin-·-Multi-Stage-Level) | knowledge gap | every known outcome of the base level was run under Multi Stage Level |
-| Run each outcome once under Hard levels (skull node): Restart icon opens 'You can do better!' (Restart / Continue); Continue closes it; Restart plays an interstitial (skip control opened the Play Store, launch returned) then reloads only the current stage, earlier stages stay ticked; no coin cost, Back arrow returns to the map at once, no confirmation, no cost; reopening via Play keeps the multi-stage progress (stage 4 of 4), The previous session left L10 at stage 4; after the app was closed and relaunched this session, L10 opened at stage 4 with stages 1-3 ticked, Colours mixed on a colour-bucket board | experiment | [Hard levels (skull node)](Pull-the-Pin-·-Hard-levels-skull-node) | knowledge gap |  |
+| Run each outcome once under Hard levels (skull node): Restart icon opens 'You can do better!' (Restart / Continue); Continue closes it; Restart plays an interstitial (skip control opened the Play Store, launch returned) then reloads only the current stage, earlier stages stay ticked; no coin cost, The previous session left L10 at stage 4; after the app was closed and relaunched this session, L10 opened at stage 4 with stages 1-3 ticked, Colours mixed on a colour-bucket board | experiment | [Hard levels (skull node)](Pull-the-Pin-·-Hard-levels-skull-node) | knowledge gap |  |
 | Run each outcome once under Bonus levels (character node): Win screen, Restart icon opens 'You can do better!' (Restart / Continue); Continue closes it; Restart plays an interstitial (skip control opened the Play Store, launch returned) then reloads only the current stage, earlier stages stay ticked; no coin cost, Back arrow returns to the map at once, no confirmation, no cost; reopening via Play keeps the multi-stage progress (stage 4 of 4), The previous session left L10 at stage 4; after the app was closed and relaunched this session, L10 opened at stage 4 with stages 1-3 ticked, Balls fell out, Colours mixed on a colour-bucket board | experiment | [Bonus levels (character node)](Pull-the-Pin-·-Bonus-levels-character-node) | knowledge gap |  |
 | Study Pull Fest: leaderboard, league cups and their rewards, the period end; record what a tier-up gives (never compete or chat) | study | [Pull Fest Ranking (Bronze League)](Pull-the-Pin-·-Pull-Fest-Ranking-Bronze-League) | knowledge gap |  |
 | Study puzzle pieces: the map puzzle nodes, the album in Collections, what completing a 3x3 picture gives | study | [Puzzle piece collection](Pull-the-Pin-·-Puzzle-piece-collection) | knowledge gap |  |
@@ -58,7 +58,6 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Why the puzzle showed 1/9 after the gift gave two 'Unlocked' pieces (L27 box + Get Another One) | experiment | [Puzzle piece collection](Pull-the-Pin-·-Puzzle-piece-collection) | knowledge gap |  |
 | Run each outcome once under Boss level (opt-in popup on a skull node): Win screen, Restart icon opens 'You can do better!' (Restart / Continue); Continue closes it; Restart plays an interstitial (skip control opened the Play Store, launch returned) then reloads only the current stage, earlier stages stay ticked; no coin cost, Back arrow returns to the map at once, no confirmation, no cost; reopening via Play keeps the multi-stage progress (stage 4 of 4), The previous session left L10 at stage 4; after the app was closed and relaunched this session, L10 opened at stage 4 with stages 1-3 ticked, Balls fell out, Colours mixed on a colour-bucket board | experiment | Boss level (opt-in popup on a skull node) | knowledge gap |  |
 | Play the Boss level once via Play! +250 and record its board, win reward and loss | experiment | Boss level (opt-in popup on a skull node) | knowledge gap |  |
-| Reach the granny character node between L33 and L34 and see whether it opens a bonus level, a boss, or vanishes as a marker | unlock | [Bonus levels (character node)](Pull-the-Pin-·-Bonus-levels-character-node) | knowledge gap | Map at L28 (shot 74/41): granny node at L33-34. Before the level beside it, tap the node and mark; after each win L32-L34 note when it vanishes and what came (a mode, IQ level, boss popup). Three earlier character nodes (L16-17, L21-22, L26-27) vanished without a bonus level |
 | Study Boss level (opt-in popup on a skull node): open it, walk its screens and tabs, verify its cases | study | Boss level (opt-in popup on a skull node) | external |  |
 | Find whether declining 'Watch your streak!' breaks the streak: read the streak counter after the next main win | experiment | Win streak meter | knowledge gap |  |
 | Check whether the striped ball skin from the reverted L28 streak is owned: Collections > ball skins | experiment | Win streak meter | knowledge gap |  |
@@ -67,6 +66,9 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Key chest room: take Get X3 keys by video, record the picks and whether the Best prize can be won | experiment | [Keys on the map (key nodes, 3-key gate at L11-12)](Pull-the-Pin-·-Keys-on-the-map-key-nodes,-3-key-gate-at-L11-12) | knowledge gap |  |
 | Find where the next round of keys comes from (no key node visible up to L39 after the slots reset) | experiment | [Keys on the map (key nodes, 3-key gate at L11-12)](Pull-the-Pin-·-Keys-on-the-map-key-nodes,-3-key-gate-at-L11-12) | knowledge gap |  |
 | Find what the purple ! bubble beside the key bar near L40 on the map announces | experiment | [Keys on the map (key nodes, 3-key gate at L11-12)](Pull-the-Pin-·-Keys-on-the-map-key-nodes,-3-key-gate-at-L11-12) | knowledge gap |  |
+| Which nodes bring the Boss/Challenge opt-in popup: grandma character node vs skull badge | experiment | Boss level (opt-in popup on a skull node) | knowledge gap |  |
+| Check whether the angry stickman node between L36 and L37 brings an opt-in popup on L36 or L37 | experiment | Boss level (opt-in popup on a skull node) | knowledge gap |  |
+| Reach the angry stickman character node between L36 and L37 and record what it brings (popup, bonus level, mode) or that it vanishes | unlock | [Bonus levels (character node)](Pull-the-Pin-·-Bonus-levels-character-node) | knowledge gap | Granny node L33-34 brought the Challenge Level! popup on L33 (20261006-145232#10); stickman L26-27 vanished after the L25 win with nothing |
 
 ## Waiting
 
@@ -90,6 +92,7 @@ The agent cannot do these tasks until it is given a suitable phone.
 
 | Task | Closed | By | Note |
 |---|---|---|---|
+| Reach the granny character node between L33 and L34 and see whether it opens a bonus level, a boss, or vanishes as a marker | 2026-10-06 15:02:40 | 20261006-145232-chrono-2FYKPJ#18 | Granny node between L33 and L34 (shot 1, 20): Play on L33 opened a 'Challenge Level!' opt-in popup with the granny picture (Let's go! +450 coins / No, thanks; 'Only 81% pass on the first attempt', shot 22); No, thanks gave a normal L33 board (hook gates) and the win counted as L33; the granny node was gone from the map after the L33 win (shot 38). No bonus level; the node announces the opt-in harder-board popup |
 | Study keys: collect the key nodes (L9 done, next ones), watch the 3 slots fill, record what 3 keys open | 2026-10-06 11:45:48 | 20261006-113518-chrono-2FYKPJ#24 | Third key came with the L31 (multi stage) win. 3 keys open 'Pick your prize!': 9 chests, Best prize shown on top; 3 picks gave 46/50/60 coins; then Get X3 keys (video) or No, thanks -> league board -> win screen. Slots reset to 0/3 on the map. Open: case more-keys-video. |
 | First look at Protect The Balloon: open it once, record what it is and decide whether it needs a full study | 2026-10-06 11:36:56 | 20261006-113518-chrono-2FYKPJ#4 | Modes jar > Protect The Balloon (NEW badge, gone after one open). Level 1: balloons rise from a bottom neck to a checkered finish ring (0% gauge), pins and red spikes in between; X asks 'Leave The Balloons' Stay/Leave, Leave returns to the modes list. New mechanic (rising balloons, spikes): needs a full study by the strong model. |
 | Open the race flag at 00h 00m: is there a results screen and a reward to claim | 2026-10-06 09:39:08 | 20261006-091133-chrono-2FYKPJ#39 | The race had ended: a results screen (4th, no prize) came by itself in the level flow after the L30 retry; the race bar never moved during L28-L29. Rewards for places 1-3 still unseen |
@@ -139,4 +142,3 @@ The agent cannot do these tasks until it is given a suitable phone.
 | Open the map chest: about 4 min of map time left at 14:30 (timer runs on the map, seems paused in levels) | 2026-10-05 15:12:29 | 20261005-151039-chrono-2FYKPJ#3 | Chest showed OPEN at launch; opened: 241 coins (plain Get), timer restarted 14m59s |
 | Map chest timer pauses outside the map? | 2026-10-05 14:33:05 | 20261005-141756-chrono-2FYKPJ#23 | Map-only stretch: 8m24s (shot 38) -> 3m41s (shot 42) over 283 s wall clock = 283 s of timer, runs at wall speed on the map. Mixed stretch with L15 play, ads and two restarts: 11m27s (shot 2) -> 8m24s (shot 38) over 416 s wall = only 183 s of timer. The timer pauses in levels/ads/outside the app. |
 | Study Map tutorial tooltips: open it, walk its screens and tabs, verify its cases | 2026-10-05 14:19:09 | 20261005-141756-chrono-2FYKPJ#3 | Settings has no help/replay; tutorial is one-time. chk-skip needs a fresh install: task map-tutorial-skip |
-| Study Level path header: open it, walk its screens and tabs, verify its cases | 2026-10-05 12:54:19 | 20261005-125008-chrono-2FYKPJ#13 | Header and map nodes walked; nothing tappable; badges: check on won, purple ! on special levels (exp-level-path-badge set) |
