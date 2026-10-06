@@ -1,16 +1,16 @@
-*Live: generated from the newest sessions on chrono at 2026-10-06 04:42. The reviewed copy in the repository ([`wiki/com.king.candycrushsaga/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.king.candycrushsaga/tasks.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-06 07:13. The reviewed copy in the repository ([`wiki/com.king.candycrushsaga/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.king.candycrushsaga/tasks.md)) comes with the nightly dream.*
 
 # Tasks: Candy Crush Saga
 
-Status: **▶️ active** — ready now: 25
+Status: **▶️ active** — ready now: 23
 
 Mode: **goals** — work through the session goals in order; play levels only as far as an unlock or experiment goal needs; register anything new you notice as a feature or a goal, do not pursue it now
 
 Progress reached: **level 3 wrapped study** · last new feature found at: **level 1**
 
-Goals: unlock 6, experiment 19 · maps: level 1 won, on map before level 2 — 11 new
+Goals: unlock 6, experiment 18 · maps: level 1 won, on map before level 2 — 11 new
 
-Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Candy-Crush-Saga-·-How-to-play)): **core-match** — mastered, manual, levels won 5, typical 3.9 min
+Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Candy-Crush-Saga-·-How-to-play)): **core-match** — mastered, manual, levels won 5, typical 3.8 min
 
 Google Play version: **1.337.0.2** (checked 2026-10-06 04:09:20) · analyzed version: **1.337.0.2** · FTUE from a fresh install: **never**
 
@@ -22,16 +22,13 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 |---|---|---|---|---|
 | Unlock Candy Teams: level 20 | unlock | [Candy Teams](Candy-Crush-Saga-·-Candy-Teams) | knowledge gap | the lock seen on screen (feature --locked) |
 | Unlock Boosters (hand, lollipop hammer etc.): not shown, about level 3-10 | unlock | [Boosters (hand, lollipop hammer etc.)](Candy-Crush-Saga-·-Boosters-hand,-lollipop-hammer-etc.) | knowledge gap | the lock seen on screen (feature --locked) |
-| Find why Mailbox icon appeared: envelope icon in the top bar of the map from the start; tap did nothing (inbox empty or needs account) | experiment | [Mailbox icon](Candy-Crush-Saga-·-Mailbox-icon) | knowledge gap |  |
 | Mailbox envelope tap does nothing: test again after a few levels or when it shows a badge | experiment | [Mailbox icon](Candy-Crush-Saga-·-Mailbox-icon) | knowledge gap |  |
 | Run each outcome once under Events tab: Order done, Gear > Settings > Quit level > confirm 'Play on' / 'Quit -1 heart'; shows Level failed with Score and Retry, X goes to map; life 5->4, Out of moves, Force-stop mid level, No Restart button in the in-level settings (sound, Audio, Save progress, Quit level); restart only by quit and replay from map popup | experiment | [Events tab](Candy-Crush-Saga-·-Events-tab) | knowledge gap |  |
 | Find what the 3 Select boosters slots in the level start popup do at 0 balance (free trial, gold bars, or locked) | experiment | [Boosters (hand, lollipop hammer etc.)](Candy-Crush-Saga-·-Boosters-hand,-lollipop-hammer-etc.) | knowledge gap |  |
 | Look for typical features not seen yet: daily reward or login calendar, starter or limited-time offer popups, rewarded ads, piggy bank, season pass, language option | experiment |  | knowledge gap |  |
-| Colour bomb combined with striped, wrapped and another colour bomb | experiment | [Colour bomb](Candy-Crush-Saga-·-Colour-bomb) | knowledge gap |  |
 | Lose a level by running out of moves and record the fail screen, retry and life cost | experiment | [Level (core match-3)](Candy-Crush-Saga-·-Level-core-match-3) | knowledge gap |  |
 | Record the full win sequence: Sugar Crush with moves left, final stars, score and any reward on Level completed | experiment | [Level (core match-3)](Candy-Crush-Saga-·-Level-core-match-3) | knowledge gap |  |
 | Tap the mail and gold-bar icons from the Map tab (not the Shop tab) and record what opens | experiment | Gold bars | knowledge gap |  |
-| Find why Sweet gift (launch gift) appeared: comeback gift on the first launch after a long absence (about 25 h away before the 10-05 00:19 gift); not shown at 10-06 02:09 when the previous session ended about 2 h earlier, so not a fixed daily calendar | experiment | Sweet gift (launch gift) | knowledge gap |  |
 | Find what the level 4 cap (colour-bomb icon) releases and when | experiment | Candy dispenser | knowledge gap |  |
 | Fish combos: swap fish with striped/wrapped/colour bomb, fish as an order, fish in a loss | experiment | Fish candy | knowledge gap |  |
 | Reach 0 lives and record the out-of-lives screen and its refill offers | experiment | [Lives](Candy-Crush-Saga-·-Lives) | knowledge gap |  |
@@ -45,6 +42,7 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Unlock Round candy booster (inventory row 2 #1): level 65 | unlock | Round candy booster (inventory row 2 #1) | knowledge gap | the lock seen on screen (feature --locked) |
 | Profile inventory: read the Unlocks at level N tooltip of the 6 slots not tapped yet (row 2 #2-4, row 3 #1-3) | experiment | [Profile and inventory](Candy-Crush-Saga-·-Profile-and-inventory) | knowledge gap |  |
 | Profile Edit > Frames: find what the locked frame with the 20000 badge needs (tap it and read the tooltip) | experiment | [Profile and inventory](Candy-Crush-Saga-·-Profile-and-inventory) | knowledge gap |  |
+| Colour bomb + striped/wrapped/bomb combos on a many-colour level | experiment | [Colour bomb](Candy-Crush-Saga-·-Colour-bomb) | knowledge gap |  |
 
 ## Waiting
 
@@ -60,11 +58,15 @@ The agent cannot do these tasks until it is given a suitable phone.
 |---|---|---|
 | Study the notification permission prompt on a fresh install: screen, both answers, whether it returns | a phone with a fresh install: uninstall the game and install it again (or clear its data), then connect the phone | Notification permission prompt |
 | See Terms of Use consent answers and links on first launch | a phone with a fresh install: uninstall the game and install it again (or clear its data), then connect the phone | Terms of Use consent |
+| On a fresh install, record when the Mailbox envelope first shows on the map (first map, or after a level) and whether a tap opens anything | a phone with a fresh install: uninstall the game and install it again (or clear its data), then connect the phone | [Mailbox icon](Candy-Crush-Saga-·-Mailbox-icon) |
 
 ## Done
 
 | Task | Closed | By | Note |
 |---|---|---|---|
+| Colour bomb combined with striped, wrapped and another colour bomb | 2026-10-06 07:11:23 | 20261006-070942-chrono-2FYKPJ#3 | L4 gives one bomb (dispenser) but no striped/wrapped/second bomb with its 4 colours and meringue; needs a board with more colours (L1/L2 replay) to build a striped first, then swap it with the bomb. |
+| Find why Mailbox icon appeared: envelope icon in the top bar of the map from the start; tap did nothing (inbox empty or needs account) | 2026-10-06 07:10:08 | 20261006-070942-chrono-2FYKPJ#0 | Icon present on the map from the first frame; progressed install cannot show its appearance. Needs a fresh install (FTUE). Still inert at L4. |
+| Find why Sweet gift (launch gift) appeared: comeback gift on the first launch after a long absence (about 25 h away before the 10-05 00:19 gift); not shown at 10-06 02:09 when the previous session ended about 2 h earlier, so not a fixed daily calendar | 2026-10-06 07:10:08 | 20261006-070942-chrono-2FYKPJ#0 | Launch at 10-06 07:09 showed no gift (previous session ended ~2h earlier). Trigger still unknown; only the one 25h-absence sighting. |
 | Study Sweet gift (launch gift): open it, walk its screens and tabs, verify its cases | 2026-10-06 04:40:45 | 20261006-043504-chrono-2FYKPJ#13 | Gift did not appear on relaunch at 04:35; earlier cases verified; appeared/calendar/next-day/missed left open, followup set |
 | Study Terms of Use consent: open it, walk its screens and tabs, verify its cases | 2026-10-06 04:40:44 | 20261006-043504-chrono-2FYKPJ#13 | Not reachable on progressed install: no Terms link in Settings or Account & Help; set terms-consent-fresh (fresh phone) |
 | Study Wrapped candy: make or meet it in a level, mark it, verify its cases | 2026-10-06 04:40:44 | 20261006-043504-chrono-2FYKPJ#13 | L3 replay: pre-placed wrappeds, striped row detonation, blue wrapped 3x3 blast |
