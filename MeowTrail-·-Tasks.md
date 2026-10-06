@@ -1,16 +1,16 @@
-*Live: generated from the newest sessions on chrono at 2026-10-06 05:03. The reviewed copy in the repository ([`wiki/com.oakever.akari/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.akari/tasks.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-06 08:23. The reviewed copy in the repository ([`wiki/com.oakever.akari/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.akari/tasks.md)) comes with the nightly dream.*
 
 # Tasks: MeowTrail
 
-Status: **▶️ active** — ready now: 2
+Status: **▶️ active** — ready now: 1
 
 Mode: **cases** — all features are found: study goals and checks only; do not advance
 
-Progress reached: **level 38** · last new feature found at: **level 21**
+Progress reached: **level 41** · last new feature found at: **level 21**
 
-Goals: experiment 3 · maps: level 2 — 4 new · search for features closed: Home through level 30 has only the Level N button and the gear (shot 68); Settings (Home and in-level, incl. Restart), Help Center (all 12 tabs read, nothing unseen named), level HUD, win/fail screens and ads all mapped; no locked entry points; genre checklist: no shop/IAP, no-ads, daily, events, collection or currency entry exists (exp-late-entries and exp-no-ads refuted); timed refill is under exp-booster-refill
+Goals: experiment 2 · maps: level 2 — 4 new · search for features closed: Home through level 30 has only the Level N button and the gear (shot 68); Settings (Home and in-level, incl. Restart), Help Center (all 12 tabs read, nothing unseen named), level HUD, win/fail screens and ads all mapped; no locked entry points; genre checklist: no shop/IAP, no-ads, daily, events, collection or currency entry exists (exp-late-entries and exp-no-ads refuted); timed refill is under exp-booster-refill
 
-Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](MeowTrail-·-How-to-play)): **Cat placement (Light Up rules)** — mastered, solver, levels won 38, typical 0.5 min
+Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](MeowTrail-·-How-to-play)): **Cat placement (Light Up rules)** — mastered, solver, levels won 41, typical 0.5 min
 
 Google Play version: **1.0.2** (checked 2026-10-06 04:09:20) · analyzed version: **1.0.2** · FTUE from a fresh install: **never**
 
@@ -20,8 +20,7 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 
 | Task | Kind | Feature | Source | Note |
 |---|---|---|---|---|
-| Run each outcome once under Hard levels: Force-stop and relaunch mid-level lands on Home with the same Level N button; reopening gives a RESET board | experiment | Hard levels | knowledge gap |  |
-| Experiment: find what decides an interstitial at a level start (every 2nd start, a time cooldown, or reset by rewarded videos) | experiment | Interstitial ads | knowledge gap |  |
+| Cadence B and C: (B) 3-min gap on win screen before 2 starts, then (C) rewarded video and 2 quick starts; keep screen alive by tapping a harmless control (not possible on win screen: use Home gear) during the wait; part A showed strict alternation none/ad/none/ad over 4 starts | experiment | Interstitial ads | knowledge gap |  |
 
 ## Waiting
 
@@ -43,6 +42,8 @@ The agent cannot do these tasks until it is given a suitable phone.
 
 | Task | Closed | By | Note |
 |---|---|---|---|
+| Experiment: find what decides an interstitial at a level start (every 2nd start, a time cooldown, or reset by rewarded videos) | 2026-10-06 08:20:58 | 20261006-080945-chrono-2FYKPJ#11 | Part A only: starts alternated none/ad/none/ad (L39 none, L40 ad, L40 reopen none, L41 ad), supporting a count rule. B/C not run: 3-min idle on win screen dimmed the screen and touch protection blocked taps. Follow-up task exp-interstitial-cadence-b. |
+| Run each outcome once under Hard levels: Force-stop and relaunch mid-level lands on Home with the same Level N button; reopening gives a RESET board | 2026-10-06 08:14:33 | planner | every known outcome of the base level was run under Hard levels |
 | Experiment: find what sets the win title (BRILLIANT on level 1, PERFECT on level 2) | 2026-10-06 05:01:45 | 20261006-044907-chrono-2FYKPJ#25 | L35 3 hearts no booster INCREDIBLE; L36 2 hearts no booster INCREDIBLE; L37 3 hearts + cat booster PERFECT; L38 3 hearts no booster PERFECT. Same conditions (L35 vs L38) gave different titles: title does not follow hearts or boosters; looks random (titles seen: BRILLIANT, PERFECT, INCREDIBLE). |
 | Experiment: what Revive on the Almost! screen gives (hearts back, board kept) after its rewarded ad | 2026-10-06 04:57:39 | 20261006-044907-chrono-2FYKPJ#18 | Revive (rewarded ad ~65s, ended in Play Store, launch returned) restored 1 of 3 hearts; same board kept (2 cats, 3 red X intact, counter 2/16). Losing the last heart again offered Revive a 2nd time (no limit seen). Restart is free but plays an interstitial, gives 3 hearts and empty board. |
 | Experiment: does the every-2nd-start interstitial counter survive an app relaunch | 2026-10-06 04:51:32 | 20261006-044907-chrono-2FYKPJ#5 | After force-stop: L35 start from Home no ad; L36 start from win screen ad. Counter persists across relaunch. |
