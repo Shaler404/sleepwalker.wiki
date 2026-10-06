@@ -1,16 +1,16 @@
-*Live: generated from the newest sessions on chrono at 2026-10-06 04:36. The reviewed copy in the repository ([`wiki/com.oakever.arrows/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.arrows/tasks.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-06 07:04. The reviewed copy in the repository ([`wiki/com.oakever.arrows/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.arrows/tasks.md)) comes with the nightly dream.*
 
 # Tasks: Amaze GO!
 
-Status: **▶️ active** — ready now: 23
+Status: **▶️ active** — ready now: 27
 
 Mode: **goals** — work through the session goals in order; play levels only as far as an unlock or experiment goal needs; register anything new you notice as a feature or a goal, do not pursue it now
 
-Progress reached: **level 20 (Super Hard) reached** · last new feature found at: **level 17 continue-ad test**
+Progress reached: **level 21 next (L20 Super Hard won)** · last new feature found at: **level 17 continue-ad test**
 
-Goals: study 2, unlock 1, experiment 21 · maps: ? — 8 new
+Goals: unlock 1, experiment 26 · maps: ? — 8 new
 
-Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Amaze-GO!-·-How-to-play)): **arrows-escape** — broken, solver, levels won 20, typical 5.0 min; **worms-escape** — studying, solver, levels won 1, typical 4.5 min
+Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Amaze-GO!-·-How-to-play)): **arrows-escape** — mastered, solver, levels won 23, typical 4.8 min; **worms-escape** — studying, solver, levels won 1, typical 4.5 min
 
 Google Play version: **1.32.0** (checked 2026-10-06 04:09:20) · analyzed version: **1.33.0** · FTUE from a fresh install: **never**
 
@@ -31,18 +31,22 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Find whether win stars drop with the level time: 2 stars on a win with no mistake and no hint | experiment | [Hard level (purple, larger zoomable board)](Amaze-GO!-·-Hard-level-purple,-larger-zoomable-board) | knowledge gap |  |
 | Find whether gold arrows cleared before a quit or an out-of-lives give league points (points credited only on the win?) | experiment | [Bronze League](Amaze-GO!-·-Bronze-League) | knowledge gap |  |
 | What does Zen Mode change? Compare timer/score/drop behaviour with zen on vs off on a Hard level | experiment | [Zen Mode toggle](Amaze-GO!-·-Zen-Mode-toggle) | knowledge gap |  |
-| Run each outcome once under Super Hard level (red, level 20): Win screen, Out of lives, Restart from Out of Lives popup resets the board immediately, no confirmation, no life cost, Force-stop and relaunch mid-level, Restart from the in-level gear popup (Restart board) | experiment | Super Hard level (red, level 20) | knowledge gap |  |
+| Run each outcome once under Super Hard level (red, level 20): Out of lives, Restart from Out of Lives popup resets the board immediately, no confirmation, no life cost, Force-stop and relaunch mid-level, Restart from the in-level gear popup (Restart board) | experiment | Super Hard level (red, level 20) | knowledge gap |  |
 | Find when the Out of Lives Continue is free vs needs an ad | experiment | [Drops (mistake allowance in the level HUD)](Amaze-GO!-·-Drops-mistake-allowance-in-the-level-HUD) | knowledge gap |  |
-| Study Red level node (level 20): open it, walk its screens and tabs, verify its cases | study | Super Hard level (red, level 20) | external |  |
 | Find when the in-game Notifications popup comes back (every launch, daily, after N launches) and what its X does | experiment | Notification permission prompt | knowledge gap |  |
 | Run each outcome once under Event Countryside Capers: Out of lives, Restart from Out of Lives popup resets the board immediately, no confirmation, no life cost, Force-stop and relaunch mid-level, Restart from the in-level gear popup (Restart board) | experiment | [Event Countryside Capers](Amaze-GO!-·-Event-Countryside-Capers) | knowledge gap |  |
 | Look for a Remove Ads offer, shop or VIP now that interstitials run (from L15) | experiment | Interstitial ad (after a gear-popup restart or a win) | knowledge gap |  |
 | Finish a league period in the top 3 to see the gift reward | experiment | Silver League | knowledge gap |  |
 | Countryside Caper: is there any reward or end? Hypothesis: a reward appears only when the whole path (~28 levels) is cleared, and the event has no timer | experiment | [Event Countryside Capers](Amaze-GO!-·-Event-Countryside-Capers) | knowledge gap |  |
 | Adapt the arrows solver to the Countryside Caper worm boards (beads, eyed heads, tapered tails; L2 is ~28x28 and zooms out to fit after a resume) | experiment | [Event Countryside Capers](Amaze-GO!-·-Event-Countryside-Capers) | knowledge gap |  |
-| Study Daily Challenge: play today's board, try a past day (1-5), open the trophy button, record medal and reward | study | [Daily Challenge](Amaze-GO!-·-Daily-Challenge) | knowledge gap |  |
 | arrows solver: chain-like boards (Hard L18, 58 arrows with 1 free each) cost one session step per arrow; find a safe way to tap more per round (e.g. re-read between taps inside one solve step) so a Super Hard board fits a 140-step session | experiment | Super Hard level (red, level 20) | knowledge gap |  |
 | Find whether a win reached after a rewarded or free Continue is saved (L17 of 20261005-233140 was lost) | experiment | [Level (arrows-escape board)](Amaze-GO!-·-Level-arrows-escape-board) | knowledge gap |  |
+| Daily Challenge: lose a past-day board on purpose (3 blocked taps) and record Out of Lives, Continue/Restart offers, whether the day stays playable | experiment | [Daily Challenge](Amaze-GO!-·-Daily-Challenge) | knowledge gap |  |
+| Daily Challenge: tap a day that already has a medal (Oct 6): can it be replayed, and does a replay change anything | experiment | [Daily Challenge](Amaze-GO!-·-Daily-Challenge) | knowledge gap |  |
+| Super Hard comes every 5th level from 20 (20, 25, 30)? L25 is red on the path | experiment | Super Hard level (red, level 20) | knowledge gap |  |
+| Daily Challenge wins give no league points (Home card 34th before and after two daily wins) | experiment | [Daily Challenge](Amaze-GO!-·-Daily-Challenge) | knowledge gap |  |
+| arrows solver: chained rounds with re-taps lose exactly one drop per board (3 of 3 boards); find the tap that costs it and fix it so chained rounds lose no drop | check | [Level (arrows-escape board)](Amaze-GO!-·-Level-arrows-escape-board) | from the game |  |
+| Daily Challenge: what earns a month's trophy (all days of the month, or a part) and what it gives besides the gold look | experiment | [Daily Challenge](Amaze-GO!-·-Daily-Challenge) | knowledge gap |  |
 
 ## Waiting
 
@@ -50,6 +54,7 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 |---|---|---|---|
 | Daily Streak: find what a missed day does to the streak (reset, a save offer and its price) | 2026-10-06 09:00:00 | experiment | [Daily Streak](Amaze-GO!-·-Daily-Streak) |
 | Open the Silver League after its first period ends: end card, rank, promotion or demotion, any reward; and the points a gold arrow gives in Silver | 2026-10-07 01:40:00 | check | Silver League |
+| Daily Challenge on Oct 7: does a new board and the Home card date renew at midnight; does the calendar keep Oct 5-6 medals | 2026-10-07 09:00:00 | daily | [Daily Challenge](Amaze-GO!-·-Daily-Challenge) |
 
 ## Needs a human
 
@@ -65,6 +70,8 @@ The agent cannot do these tasks until it is given a suitable phone.
 
 | Task | Closed | By | Note |
 |---|---|---|---|
+| Study Red level node (level 20): open it, walk its screens and tabs, verify its cases | 2026-10-06 07:00:34 | 20261006-064018-chrono-2FYKPJ#124 | Won Super Hard L20 by the solver (130 arrows, 38 rounds, 04:11, 3 stars, score 1597, 1 drop lost after the first chained round). Red win card 'Unstoppable Today!', league +4 as any win, interstitial after. L25 red on the path (exp-super-hard-every-5 set). Loss/retry/restart/exit cases stay in outcomes-super-hard-level (now needs L25 or a sacrificed board). |
+| Study Daily Challenge: play today's board, try a past day (1-5), open the trophy button, record medal and reward | 2026-10-06 06:54:26 | 20261006-064018-chrono-2FYKPJ#82 | Played today Oct 6 (won, 04:44, score 997, gold medal, 1/31) and past day Oct 5 (free, won 03:14, 2/31); Trophy Room = monthly trophies 2026/2025, tap opens month calendar; past months fully playable; only reward is the medal toward the month trophy; interstitial after each win. Left: next-day renew, loss case, medal-day replay (tasks set) |
 | Why was the L17 win of 20261005-233140 not saved? Hypothesis: the session ended on the win card or its interstitial before the game wrote progress | 2026-10-06 04:35:54 | 20261006-041006-chrono-2FYKPJ#127 | The L19 win was left on its playable interstitial, then the app was force-restarted without reaching Home: Home showed Super Hard Level 20, so the win was kept. A win left on its card or interstitial is saved. The L17 win of 233140 came after a rewarded Continue: see exp-continue-win-saved |
 | Interstitials skip a win soon after a rewarded ad and start at about L15 | 2026-10-06 04:35:53 | 20261006-041006-chrono-2FYKPJ#123 | Three plain wins in a row (L17, Hard L18, L19, 3-7 min apart) each got an interstitial: no one-level cooldown between plain wins. The win after a rewarded Continue (L17 in 20261005-233140) got none. So plain wins from L16 on show one; a win right after a rewarded ad skips it (one sample) |
 | First look at Daily Challenge: open it once, record what it is and decide whether it needs a full study | 2026-10-06 04:32:03 | 20261006-041006-chrono-2FYKPJ#132 | Unlocked when level 20 was reached (L19 win). 2-page intro (daily Gold Medals, Monthly Trophy for all medals of the month), then a month calendar with 0/31 medals, today circled, past days 1-5 dark (catch-up likely), Start for the selected date, trophy button. Needs a full study: play today's board, try a past day, open the trophy room. |
@@ -113,5 +120,3 @@ The agent cannot do these tasks until it is given a suitable phone.
 | Study Drops (mistake allowance in the level HUD): open it, walk its screens and tabs, verify its cases | 2026-10-03 23:37:18 | 20261003-233532-chrono-2FYKPJ#10 | 3 drops in level HUD, not tappable (no popup, verified). Blocked tap costs 1 drop (earlier session L3/L4, arrow flashes red). Drops follow the theme colour. Loss at 0 drops left to exp-drops. |
 | Study the theme picker: tap the palette icon in the level HUD, record every theme, which are locked and their condition, equip one and set it back | 2026-10-03 23:36:35 | 20261003-233532-chrono-2FYKPJ#5 | 3 themes: default cream, Eye Comfort green, Dark; none locked; applies instantly to board/HUD; equipped each, restored default; persists across levels unknown |
 | Purple level nodes 5 and 8 on win path: what are they? | 2026-10-03 23:30:27 | 20261003-232357-chrono-2FYKPJ#21 | Purple nodes are Hard levels: level 5 opens labelled 'Hard' with a larger zoomable board and a hint bulb; home Play turns purple 'Hard Level 5'. Recorded as feature hard-level. |
-| Guideline: what does the toggle show? (cancelled) | 2026-10-03 23:25:23 | review-20261003 | duplicate of exp-guideline-effect (same question, with a sharper plan after nothing showed on idle level 3 [20261003-232108-chrono-2FYKPJ#13]) |
-| Study Save Your Progress (account link; look only, never sign in) | 2026-10-03 23:25:23 | 20261003-232108-chrono-2FYKPJ#3 | duplicate of study-cloud-save, done in this session: Settings > Save Your Progress popup (Facebook/Google sign-in, Delete Account, X); looked only |
