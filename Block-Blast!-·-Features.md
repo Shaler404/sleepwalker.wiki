@@ -1,17 +1,17 @@
-*Live: generated from the newest sessions on chrono at 2026-10-06 01:23. The reviewed copy in the repository ([`wiki/com.block.juggle/features.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.block.juggle/features.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-06 03:36. The reviewed copy in the repository ([`wiki/com.block.juggle/features.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.block.juggle/features.md)) comes with the nightly dream.*
 
 # Features: Block Blast!
 
-Version: **10.8.1** · features: **23**, documented: **14** · cases closed: **182 / 209** · all sections found: **no**
+Version: **10.8.1** · features: **23**, documented: **14** · cases closed: **186 / 209** · all sections found: **no**
 
 Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.block.juggle/research.yaml) by `sw.py render`. Tasks: [tasks.md](Block-Blast!-·-Tasks).
 
 | Feature | Found at | Status | Cases | Open tasks | Version |
 |---|---|---|---|---|---|
-| [Terms of Use consent](Block-Blast!-·-Terms-of-Use-consent) |  | 🛠 in progress | 2 / 6 | Study Terms of Use consent: open it, walk its screens and tabs, verify its cases |  |
-| [First-launch tutorial board](Block-Blast!-·-First-launch-tutorial-board) |  | 🛠 in progress | 4 / 7 | Study First-launch tutorial board: open it, walk its screens and tabs, verify its cases; Tap Skip on the first-launch tutorial board and record what follows |  |
+| [Terms of Use consent](Block-Blast!-·-Terms-of-Use-consent) |  | 🛠 in progress | 4 / 6 | On a fresh install walk the consent window: Accept, links, whether it can be declined or comes back |  |
+| [First-launch tutorial board](Block-Blast!-·-First-launch-tutorial-board) |  | 🛠 in progress | 6 / 7 | Tap Skip on the first-launch tutorial board and record what follows |  |
 | [Classic mode (endless 8x8)](Block-Blast!-·-Classic-mode-endless-8x8) |  | ✅ documented | 12 / 14 | What the green dot ring around the classic board means (seen from score ~319 of the first game); Is a revive / second chance offered at game over in later games?; Classic: press Back with score > 0, then Classic: is the game in progress kept? Also leave the app mid-game and launch | 10.8.1 |
-| [Settings](Block-Blast!-·-Settings) |  | ✅ documented | 7 / 7 | What the red vibration badge on the gear means and when it clears; Open Privacy Policy, About Us, Contact Us, Share with Friends, social icons in More Settings and note where each leads | 10.8.1 |
+| [Settings](Block-Blast!-·-Settings) |  | ✅ documented | 7 / 7 | What the red vibration badge on the gear means and when it clears | 10.8.1 |
 | [Skins (Default Skin button)](Block-Blast!-·-Skins-Default-Skin-button) |  | ✅ documented | 8 / 8 | What makes the grey Default Skin button in Settings active (other skins)? | 10.8.1 |
 | [More Games (mini-game list)](Block-Blast!-·-More-Games-mini-game-list) |  | ✅ documented | 6 / 6 | Mini-games: reopen One Line, Mahjong and Fruit Merge and record whether each resumes where it was left; Mini-games: count interstitials per win (does every One Line / Mahjong level win play an ad) | 10.8.1 |
 | [Mini-game: One Line](Block-Blast!-·-Mini-game-One-Line) |  | 🛠 in progress | 8 / 8 |  |  |

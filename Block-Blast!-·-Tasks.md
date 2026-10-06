@@ -1,16 +1,16 @@
-*Live: generated from the newest sessions on chrono at 2026-10-06 01:23. The reviewed copy in the repository ([`wiki/com.block.juggle/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.block.juggle/tasks.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-06 03:36. The reviewed copy in the repository ([`wiki/com.block.juggle/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.block.juggle/tasks.md)) comes with the nightly dream.*
 
 # Tasks: Block Blast!
 
-Status: **▶️ active** — ready now: 30
+Status: **▶️ active** — ready now: 27
 
 Mode: **goals** — work through the session goals in order; play levels only as far as an unlock or experiment goal needs; register anything new you notice as a feature or a goal, do not pursue it now
 
 Progress reached: **Water Sort L2** · last new feature found at: **adventure L4**
 
-Goals: study 4, experiment 27 · maps: classic best 327 — 16 new
+Goals: study 2, experiment 27 · maps: classic best 327 — 16 new
 
-Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Block-Blast!-·-How-to-play)): **classic** — studying, solver, levels won 0; **adventure** — mastered, solver, levels won 5, typical 3.1 min; **fruit-merge** — studying, manual, levels won 0; **mahjong-mg** — studying, manual, levels won 1, typical 1.9 min; **one-line** — studying, manual, levels won 0; **onet** — studying, manual, levels won 0; **sudoku** — studying, manual, levels won 1; **water-sort** — studying, manual, levels won 1, typical 1.0 min
+Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Block-Blast!-·-How-to-play)): **classic** — studying, solver, levels won 0; **adventure** — mastered, solver, levels won 5, typical 3.1 min; **fruit-merge** — studying, heuristic, levels won 0; **mahjong-mg** — studying, manual, levels won 1, typical 1.9 min; **one-line** — studying, solver, levels won 0; **onet** — studying, solver, levels won 0; **sudoku** — studying, solver, levels won 1; **water-sort** — studying, solver, levels won 1, typical 1.0 min
 
 Google Play version: **10.8.0** (checked 2026-10-05 22:05:43) · analyzed version: **10.8.1** · FTUE from a fresh install: **never**
 
@@ -25,8 +25,6 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | What the green dot ring around the classic board means (seen from score ~319 of the first game) | experiment | [Classic mode (endless 8x8)](Block-Blast!-·-Classic-mode-endless-8x8) | knowledge gap | dream: frames show the ring absent at 187 (193423 shot 24) and present at 223 (shot 25) while the best was already 124, so 'ring = new best' is unlikely; test a threshold near 200 |
 | Is a revive / second chance offered at game over in later games? | experiment | [Classic mode (endless 8x8)](Block-Blast!-·-Classic-mode-endless-8x8) | knowledge gap |  |
 | How often the game-over interstitial plays | experiment | [Interstitial ad during classic play](Block-Blast!-·-Interstitial-ad-during-classic-play) | knowledge gap |  |
-| Study Terms of Use consent: open it, walk its screens and tabs, verify its cases | study | [Terms of Use consent](Block-Blast!-·-Terms-of-Use-consent) | external |  |
-| Study First-launch tutorial board: open it, walk its screens and tabs, verify its cases | study | [First-launch tutorial board](Block-Blast!-·-First-launch-tutorial-board) | external |  |
 | Look for daily rewards, a daily challenge or a timed event after day 1 | experiment |  | knowledge gap |  |
 | Look for a shop, a no-ads purchase or any offer popup | experiment |  | knowledge gap |  |
 | Run each outcome once under Consecutive Daily Victories: Leaving the app mid-game | experiment | [Consecutive Daily Victories](Block-Blast!-·-Consecutive-Daily-Victories) | knowledge gap |  |
@@ -49,7 +47,6 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Sudoku: tap Yes on the leave dialog in L2, reopen Sudoku from More Games and record whether L2 resumes with its filled cells and timer or starts fresh | experiment | [Mini-game: Sudoku](Block-Blast!-·-Mini-game-Sudoku) | knowledge gap |  |
 | Water Sort: find a loss/stuck state, restart, and limits (later levels with fewer empty tubes; leave with back arrow) | study | [Mini-game: Water Sort](Block-Blast!-·-Mini-game-Water-Sort) | knowledge gap |  |
 | Tic Tac Toe: win a real round against the robot and record the win screen and whether the 0 VS 0 scoreboard changes | experiment | [Mini-game: Tic Tac Toe](Block-Blast!-·-Mini-game-Tic-Tac-Toe) | knowledge gap |  |
-| Open Privacy Policy, About Us, Contact Us, Share with Friends, social icons in More Settings and note where each leads | study | [Settings](Block-Blast!-·-Settings) | knowledge gap |  |
 
 ## Waiting
 
@@ -64,11 +61,15 @@ The agent cannot do these tasks until it is given a suitable phone.
 | Task | What to provide | Feature |
 |---|---|---|
 | Tap Skip on the first-launch tutorial board and record what follows | a phone with a fresh install: uninstall the game and install it again (or clear its data), then connect the phone | [First-launch tutorial board](Block-Blast!-·-First-launch-tutorial-board) |
+| On a fresh install walk the consent window: Accept, links, whether it can be declined or comes back | a phone with a fresh install: uninstall the game and install it again (or clear its data), then connect the phone | [Terms of Use consent](Block-Blast!-·-Terms-of-Use-consent) |
 
 ## Done
 
 | Task | Closed | By | Note |
 |---|---|---|---|
+| Study First-launch tutorial board: open it, walk its screens and tabs, verify its cases | 2026-10-06 03:34:28 | 20261006-032721-chrono-2FYKPJ#47 | Tutorial board appears only on a fresh install and cannot be opened on this progressed phone; chk-skip stays open under existing tutorial-skip (requires fresh). |
+| Study Terms of Use consent: open it, walk its screens and tabs, verify its cases | 2026-10-06 03:34:27 | 20261006-032721-chrono-2FYKPJ#47 | Consent window itself shows only on first launch of a fresh install; studied what is reachable now: Terms of Use page via More Settings > Terms of Service (webview, no accept button). chk-options and chk-answers left for fresh install task terms-consent-fresh. |
+| Open Privacy Policy, About Us, Contact Us, Share with Friends, social icons in More Settings and note where each leads | 2026-10-06 03:34:17 | 20261006-032721-chrono-2FYKPJ#47 | Contact Us: in-app Block Blast Support webview. Share: Android share sheet with onelink link. Privacy Policy and Terms of Service: in-app webviews (Hungry Studio/ARETIS, updated Aug 5 2026). About Us and Official icon: Chrome, official site share.blockblast.com. TikTok, Discord, X, Facebook: Chrome profile pages with login walls. YouTube: YouTube app. Back key closes webview and settings together. |
 | Study Settings: open it, walk its screens and tabs, verify its cases | 2026-10-06 01:21:13 | 20261006-011754-chrono-2FYKPJ#17 | Toggles, slider, More Settings and Terms link checked; rest of links set as settings-links-rest |
 | Study Skins (Default Skin button): open it, walk its screens and tabs, verify its cases | 2026-10-06 01:21:12 | 20261006-011754-chrono-2FYKPJ#17 | Default Skin is a disabled grey button in Settings; tap does nothing; no skin screen exists; unlock rule left to skins-unlock |
 | Study More Games (mini-game list): open it, walk its screens and tabs, verify its cases | 2026-10-06 01:18:53 | 20261006-011754-chrono-2FYKPJ#3 | List of 8 open mini-games walked from the home menu, scrolled to Block Slide; unchanged with progress |
