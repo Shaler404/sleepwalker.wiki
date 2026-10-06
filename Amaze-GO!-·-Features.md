@@ -1,8 +1,8 @@
-*Live: generated from the newest sessions on chrono at 2026-10-06 01:56. The reviewed copy in the repository ([`wiki/com.oakever.arrows/features.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.arrows/features.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-06 04:36. The reviewed copy in the repository ([`wiki/com.oakever.arrows/features.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.arrows/features.md)) comes with the nightly dream.*
 
 # Features: Amaze GO!
 
-Version: **1.33.0** · features: **25**, documented: **8** · cases closed: **186 / 250** · all sections found: **no**
+Version: **1.33.0** · features: **25**, documented: **8** · cases closed: **202 / 258** · all sections found: **no**
 
 Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.arrows/research.yaml) by `sw.py render`. Tasks: [tasks.md](Amaze-GO!-·-Tasks).
 
@@ -12,12 +12,12 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | [Home screen](Amaze-GO!-·-Home-screen) |  | 🛠 in progress | 6 / 6 |  |  |
 | [Bronze League](Amaze-GO!-·-Bronze-League) |  | 🛠 in progress | 9 / 10 | Find whether gold arrows cleared before a quit or an out-of-lives give league points (points credited only on the win?) |  |
 | [Shark Run](Amaze-GO!-·-Shark-Run) |  | 🔎 seen | 1 / 15 | Unlock Shark Run: level 70 |  |
-| [Daily Challenge](Amaze-GO!-·-Daily-Challenge) |  | 🛠 in progress | 2 / 9 | Unlock Daily Challenge: level 20 |  |
+| [Daily Challenge](Amaze-GO!-·-Daily-Challenge) |  | 🛠 in progress | 5 / 10 | Study Daily Challenge: play today's board, try a past day (1-5), open the trophy button, record medal and reward |  |
 | [Event Countryside Capers](Amaze-GO!-·-Event-Countryside-Capers) |  | 🛠 in progress | 8 / 16 | Run each outcome once under Event Countryside Capers: Out of lives, Restart from Out of Lives popup resets the board immediately, no confirmation, no life cost, Force-stop and relaunch mid-level, Restart from the in-level gear popup (Restart board); Countryside Caper: is there any reward or end? Hypothesis: a reward appears only when the whole path (~28 levels) is cleared, and the event has no timer; Adapt the arrows solver to the Countryside Caper worm boards (beads, eyed heads, tapered tails; L2 is ~28x28 and zooms out to fit after a resume) |  |
 | [Settings](Amaze-GO!-·-Settings) |  | ✅ documented | 7 / 7 |  | 1.33.0 |
 | [Zen Mode toggle](Amaze-GO!-·-Zen-Mode-toggle) |  | ✅ documented | 11 / 11 | What does Zen Mode change? Compare timer/score/drop behaviour with zen on vs off on a Hard level | 1.33.0 |
 | [Guideline toggle](Amaze-GO!-·-Guideline-toggle) |  | 🛠 in progress | 9 / 9 |  | 1.33.0 |
-| [Level (arrows-escape board)](Amaze-GO!-·-Level-arrows-escape-board) |  | 🛠 in progress | 17 / 17 | Verify the first-time experience from level 1: on a fresh install try to dismiss the cloud-restore popup (back key) and play levels 1-2 with their tutorial; Why was the L17 win of 20261005-233140 not saved? Hypothesis: the session ended on the win card or its interstitial before the game wrote progress |  |
+| [Level (arrows-escape board)](Amaze-GO!-·-Level-arrows-escape-board) |  | 🛠 in progress | 17 / 17 | Verify the first-time experience from level 1: on a fresh install try to dismiss the cloud-restore popup (back key) and play levels 1-2 with their tutorial; Find whether a win reached after a rewarded or free Continue is saved (L17 of 20261005-233140 was lost) |  |
 | [Save Your Progress (cloud save)](Amaze-GO!-·-Save-Your-Progress-cloud-save) |  | ✅ documented | 7 / 7 |  | 1.33.0 |
 | [Rate Us](Amaze-GO!-·-Rate-Us) |  | 🛠 in progress | 7 / 7 | Find when the Rate Us popup comes back after wins (every N wins, once per day, or never after one dismissal) |  |
 | [Theme picker (palette icon in the level HUD)](Amaze-GO!-·-Theme-picker-palette-icon-in-the-level-HUD) |  | ✅ documented | 6 / 6 | Theme picker: find whether the chosen theme stays after leaving the level and after an app restart | 1.33.0 |
@@ -28,8 +28,8 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Notification permission prompt | level 3 | 🛠 in progress | 8 / 8 | Re-mark the notification prompt frame on a fresh install (the permission dialog cannot be re-triggered on a progressed phone); Find when the in-game Notifications popup comes back (every launch, daily, after N launches) and what its X does |  |
 | Profile (name, avatar, frame) | level 10 hard | ✅ documented | 6 / 6 |  | 1.33.0 |
 | Gold arrows (league tokens on the board) | level 10 hard | 🛠 in progress | 8 / 8 |  |  |
-| Red level node (level 20) | level 15 hard retry | 🔎 seen | 0 / 15 | Find why Red level node (level 20) appeared: level 20 node is red on the path after L15 win: probably a harder tier than purple Hard; Run each outcome once under Red level node (level 20): Back arrow top left leaves the level for home at once, no confirmation; drops were full, no cost seen; Play still shows the same level, Win screen, Out of lives, Restart from Out of Lives popup resets the board immediately, no confirmation, no life cost, Force-stop and relaunch mid-level, Restart from the in-level gear popup (Restart board); Study Red level node (level 20): open it, walk its screens and tabs, verify its cases |  |
-| Interstitial ad (after a gear-popup restart or a win) | level 15 hard retry | ✅ documented | 9 / 9 | Interstitials skip a win soon after a rewarded ad and start at about L15; Look for a Remove Ads offer, shop or VIP now that interstitials run (from L15) | 1.33.0 |
+| Super Hard level (red, level 20) | level 15 hard retry | 🛠 in progress | 6 / 16 | Run each outcome once under Super Hard level (red, level 20): Win screen, Out of lives, Restart from Out of Lives popup resets the board immediately, no confirmation, no life cost, Force-stop and relaunch mid-level, Restart from the in-level gear popup (Restart board); Study Red level node (level 20): open it, walk its screens and tabs, verify its cases; arrows solver: chain-like boards (Hard L18, 58 arrows with 1 free each) cost one session step per arrow; find a safe way to tap more per round (e.g. re-read between taps inside one solve step) so a Super Hard board fits a 140-step session |  |
+| Interstitial ad (after a gear-popup restart or a win) | level 15 hard retry | ✅ documented | 9 / 9 | Look for a Remove Ads offer, shop or VIP now that interstitials run (from L15) | 1.33.0 |
 | Rewarded ad for Continue (Out of Lives) | level 15 hard retry | ✅ documented | 8 / 8 |  | 1.33.0 |
 | Rewarded ad on the hint bulb (AD badge) | level 15 hard retry | ✅ documented | 7 / 7 |  | 1.33.0 |
-| Silver League | level 17 continue-ad test | 🛠 in progress | 5 / 8 | Finish a league period in the top 3 to see the gift reward; Open the Silver League after its first period ends: end card, rank, promotion or demotion, any reward; and the points a gold arrow gives in Silver |  |
+| Silver League | level 17 continue-ad test | 🛠 in progress | 12 / 14 | Finish a league period in the top 3 to see the gift reward; Open the Silver League after its first period ends: end card, rank, promotion or demotion, any reward; and the points a gold arrow gives in Silver |  |
