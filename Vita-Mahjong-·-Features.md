@@ -1,8 +1,8 @@
-*Live: generated from the newest sessions on chrono at 2026-10-06 04:49. The reviewed copy in the repository ([`wiki/com.vitastudio.mahjong/features.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.vitastudio.mahjong/features.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-06 07:29. The reviewed copy in the repository ([`wiki/com.vitastudio.mahjong/features.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.vitastudio.mahjong/features.md)) comes with the nightly dream.*
 
 # Features: Vita Mahjong
 
-Version: **3.40.1** · features: **31**, documented: **10** · cases closed: **200 / 259** · all sections found: **no**
+Version: **3.40.1** · features: **31**, documented: **12** · cases closed: **207 / 260** · all sections found: **no**
 
 Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.vitastudio.mahjong/research.yaml) by `sw.py render`. Tasks: [tasks.md](Vita-Mahjong-·-Tasks).
 
@@ -13,10 +13,10 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | [Age selection](Vita-Mahjong-·-Age-selection) |  | ✅ documented | 9 / 9 | Find what an age bracket changes: pick 55+ on the age popup when it shows on a relaunch and compare the home and the next level to the X-closed runs | 3.40.1 |
 | [Saved game sync](Vita-Mahjong-·-Saved-game-sync) |  | 🛠 in progress | 10 / 10 |  |  |
 | [Home screen](Vita-Mahjong-·-Home-screen) |  | 🛠 in progress | 7 / 7 | Which home buttons appear as levels go up (shop, daily, events)?; Look for daily rewards or a daily challenge: open the game on a new day and check the home and launch popups |  |
-| [Profile](Vita-Mahjong-·-Profile) | level 19 (restored by Sync Data) | 🛠 in progress | 3 / 6 | Study Profile: open it, walk its screens and tabs, verify its cases |  |
+| [Profile](Vita-Mahjong-·-Profile) | level 19 (restored by Sync Data) | ✅ documented | 6 / 6 | Facebook Connect button in Profile: what it asks (do not sign in) | 3.40.1 |
 | [Level avatar frames](Vita-Mahjong-·-Level-avatar-frames) | level 19 (restored by Sync Data) | ✅ documented | 8 / 9 | Check Level 20 frame in Frame tab and Save of an equipped frame | 3.40.1 |
 | [Theme (tiles and background)](Vita-Mahjong-·-Theme-tiles-and-background) | level 19 (restored by Sync Data) | 🛠 in progress | 4 / 7 | Study Theme (tiles and background): open it, walk its screens and tabs, verify its cases; Tile set vs board: find whether the chosen tile set or the level decides the board's faces and face-down color; Find what set the board's tiles on L19: purple backs in 195050, cream faces with red backs in 231804, no theme change in between |  |
-| [Settings](Vita-Mahjong-·-Settings) | level 19 (restored by Sync Data) | 🛠 in progress | 3 / 6 | Study Settings: open it, walk its screens and tabs, verify its cases |  |
+| [Settings](Vita-Mahjong-·-Settings) | level 19 (restored by Sync Data) | ✅ documented | 6 / 6 |  | 3.40.1 |
 | [Tray mahjong level](Vita-Mahjong-·-Tray-mahjong-level) | level 19 (restored by Sync Data) | 🛠 in progress | 13 / 14 | Find what Revive in the Out of space window costs (badge 5: a rewarded video or free revives); Solver: read the 5th tile set (white faces, blue backs, Hard L20 of session 133525) - it read 'purple' and found no pair on shots 00005-00045 |  |
 | [Boosters: Shuffle, Hint, Undo](Vita-Mahjong-·-Boosters-Shuffle,-Hint,-Undo) | level 19 (restored by Sync Data) | 🛠 in progress | 9 / 12 | Find whether Shuffle turns face-down tiles face up (count the backs before and after one Shuffle); See what Shuffle and Undo offer at 0 (as Hint: a video for 2?) | 3.40.1 |
 | [IQ score](Vita-Mahjong-·-IQ-score) | level 19 (restored by Sync Data) | 🛠 in progress | 8 / 8 |  |  |
@@ -36,6 +36,6 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Level progress chest | level 19 | 🛠 in progress | 8 / 8 |  |  |
 | Face-down backs (flip tiles) | level 20 (Hard), L19 won | ✅ documented | 8 / 8 |  | 3.40.1 |
 | Picture tiles (framed art, zodiac, blank card) | level 20 (Hard), L19 won | 🛠 in progress | 3 / 7 | Play a level and match two framed-art tiles: rules, zodiac and blank card variants, interaction with spin tiles |  |
-| Spinning tiles | level 20 | 🛠 in progress | 4 / 7 | Study spinning tiles (L21): how the spin works, what stops it |  |
+| Spinning tiles | level 20 | 🛠 in progress | 5 / 8 | Study spinning tiles (L21): how the spin works, what stops it; Play L21 match by match and compare the board before and after each match: which tiles move in the spin and when it stops |  |
 | Combo streak | level 21 (Hard L20 won) | 🛠 in progress | 3 / 7 | Study Combo: what breaks the streak (a pause, a tray tile), whether a tier gives anything beyond the win-screen number, its first level |  |
 | Notification prompt | level 21 (Hard L20 won) | 🛠 in progress | 2 / 6 | Win Hard L30 and answer the Important Notice prompt both ways (X, Continue); check whether it returns |  |
