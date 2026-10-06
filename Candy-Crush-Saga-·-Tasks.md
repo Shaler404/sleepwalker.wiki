@@ -1,18 +1,18 @@
-*Live: generated from the newest sessions on chrono at 2026-10-06 02:15. The reviewed copy in the repository ([`wiki/com.king.candycrushsaga/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.king.candycrushsaga/tasks.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-06 04:42. The reviewed copy in the repository ([`wiki/com.king.candycrushsaga/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.king.candycrushsaga/tasks.md)) comes with the nightly dream.*
 
 # Tasks: Candy Crush Saga
 
-Status: **▶️ active** — ready now: 28
+Status: **▶️ active** — ready now: 25
 
 Mode: **goals** — work through the session goals in order; play levels only as far as an unlock or experiment goal needs; register anything new you notice as a feature or a goal, do not pursue it now
 
-Progress reached: **level 1** · last new feature found at: **level 1**
+Progress reached: **level 3 wrapped study** · last new feature found at: **level 1**
 
-Goals: study 3, unlock 6, experiment 19 · maps: level 1 won, on map before level 2 — 11 new
+Goals: unlock 6, experiment 19 · maps: level 1 won, on map before level 2 — 11 new
 
-Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Candy-Crush-Saga-·-How-to-play)): **core-match** — mastered, manual, levels won 4, typical 4.9 min
+Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Candy-Crush-Saga-·-How-to-play)): **core-match** — mastered, manual, levels won 5, typical 3.9 min
 
-Google Play version: **1.337.0.2** (checked 2026-10-05 22:05:43) · analyzed version: **1.337.0.2** · FTUE from a fresh install: **never**
+Google Play version: **1.337.0.2** (checked 2026-10-06 04:09:20) · analyzed version: **1.337.0.2** · FTUE from a fresh install: **never**
 
 Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.king.candycrushsaga/research.yaml) by `sw.py render`; do not edit by hand. Feature map: [features.md](Candy-Crush-Saga-·-Features).
 
@@ -25,17 +25,14 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Find why Mailbox icon appeared: envelope icon in the top bar of the map from the start; tap did nothing (inbox empty or needs account) | experiment | [Mailbox icon](Candy-Crush-Saga-·-Mailbox-icon) | knowledge gap |  |
 | Mailbox envelope tap does nothing: test again after a few levels or when it shows a badge | experiment | [Mailbox icon](Candy-Crush-Saga-·-Mailbox-icon) | knowledge gap |  |
 | Run each outcome once under Events tab: Order done, Gear > Settings > Quit level > confirm 'Play on' / 'Quit -1 heart'; shows Level failed with Score and Retry, X goes to map; life 5->4, Out of moves, Force-stop mid level, No Restart button in the in-level settings (sound, Audio, Save progress, Quit level); restart only by quit and replay from map popup | experiment | [Events tab](Candy-Crush-Saga-·-Events-tab) | knowledge gap |  |
-| Study Terms of Use consent: open it, walk its screens and tabs, verify its cases | study | Terms of Use consent | external |  |
 | Find what the 3 Select boosters slots in the level start popup do at 0 balance (free trial, gold bars, or locked) | experiment | [Boosters (hand, lollipop hammer etc.)](Candy-Crush-Saga-·-Boosters-hand,-lollipop-hammer-etc.) | knowledge gap |  |
 | Look for typical features not seen yet: daily reward or login calendar, starter or limited-time offer popups, rewarded ads, piggy bank, season pass, language option | experiment |  | knowledge gap |  |
 | Colour bomb combined with striped, wrapped and another colour bomb | experiment | [Colour bomb](Candy-Crush-Saga-·-Colour-bomb) | knowledge gap |  |
 | Lose a level by running out of moves and record the fail screen, retry and life cost | experiment | [Level (core match-3)](Candy-Crush-Saga-·-Level-core-match-3) | knowledge gap |  |
 | Record the full win sequence: Sugar Crush with moves left, final stars, score and any reward on Level completed | experiment | [Level (core match-3)](Candy-Crush-Saga-·-Level-core-match-3) | knowledge gap |  |
-| Study Wrapped candy: make or meet it in a level, mark it, verify its cases | study | Wrapped candy | knowledge gap |  |
 | Tap the mail and gold-bar icons from the Map tab (not the Shop tab) and record what opens | experiment | Gold bars | knowledge gap |  |
 | Find why Sweet gift (launch gift) appeared: comeback gift on the first launch after a long absence (about 25 h away before the 10-05 00:19 gift); not shown at 10-06 02:09 when the previous session ended about 2 h earlier, so not a fixed daily calendar | experiment | Sweet gift (launch gift) | knowledge gap |  |
 | Find what the level 4 cap (colour-bomb icon) releases and when | experiment | Candy dispenser | knowledge gap |  |
-| Study Sweet gift (launch gift): open it, walk its screens and tabs, verify its cases | study | Sweet gift (launch gift) | external |  |
 | Fish combos: swap fish with striped/wrapped/colour bomb, fish as an order, fish in a loss | experiment | Fish candy | knowledge gap |  |
 | Reach 0 lives and record the out-of-lives screen and its refill offers | experiment | [Lives](Candy-Crush-Saga-·-Lives) | knowledge gap |  |
 | Win level 4 and keep winning up to level 10: progress recorded past level 3, boosters lock watched | experiment | [Level (core match-3)](Candy-Crush-Saga-·-Level-core-match-3) | knowledge gap | Progress stuck: 6 quits on L4 across sessions 20261003-225003..20261005-220615, no win since L3; unlock-candy-teams (L20), unlock-boosters, boosters-lock-exp, lives-zero and look-genre-features all wait on it |
@@ -51,7 +48,9 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 
 ## Waiting
 
-None.
+| Task | Not before | Kind | Feature |
+|---|---|---|---|
+| Check Sweet gift popup at launch again (not shown on 10-06 04:35 relaunch either) | 2026-10-07 00:36:20 | check | Sweet gift (launch gift) |
 
 ## Needs a human
 
@@ -60,11 +59,15 @@ The agent cannot do these tasks until it is given a suitable phone.
 | Task | What to provide | Feature |
 |---|---|---|
 | Study the notification permission prompt on a fresh install: screen, both answers, whether it returns | a phone with a fresh install: uninstall the game and install it again (or clear its data), then connect the phone | Notification permission prompt |
+| See Terms of Use consent answers and links on first launch | a phone with a fresh install: uninstall the game and install it again (or clear its data), then connect the phone | Terms of Use consent |
 
 ## Done
 
 | Task | Closed | By | Note |
 |---|---|---|---|
+| Study Sweet gift (launch gift): open it, walk its screens and tabs, verify its cases | 2026-10-06 04:40:45 | 20261006-043504-chrono-2FYKPJ#13 | Gift did not appear on relaunch at 04:35; earlier cases verified; appeared/calendar/next-day/missed left open, followup set |
+| Study Terms of Use consent: open it, walk its screens and tabs, verify its cases | 2026-10-06 04:40:44 | 20261006-043504-chrono-2FYKPJ#13 | Not reachable on progressed install: no Terms link in Settings or Account & Help; set terms-consent-fresh (fresh phone) |
+| Study Wrapped candy: make or meet it in a level, mark it, verify its cases | 2026-10-06 04:40:44 | 20261006-043504-chrono-2FYKPJ#13 | L3 replay: pre-placed wrappeds, striped row detonation, blue wrapped 3x3 blast |
 | Study Striped candy: open it, walk its screens and tabs, verify its cases | 2026-10-06 02:13:23 | 20261006-020945-chrono-2FYKPJ#9 | Made striped via 4-line swap on L1, fired by matching with 2 blue: row cleared (32->18). Combos untested. |
 | Study Shop: open it, walk its screens and tabs, verify its cases | 2026-10-06 02:11:05 | 20261006-020945-chrono-2FYKPJ#3 | Walked tab, More Offers; frequency, close, timer closed. chk-buy-path left open: price buttons open a payment sheet, never tapped. |
 | Sweet gift: launch the next day and note whether the gift comes again, what it gives and at what hour (calendar or one-off) | 2026-10-06 02:10:33 | 20261006-020945-chrono-2FYKPJ#1 | Launch 2026-10-06 02:09: no Sweet gift popup (frames 1-2), lives 5 Full. Not a daily calendar at this hour; trigger likely a comeback after a long absence or lives not full. Gift at 10-05 was 00:19. |

@@ -1,8 +1,8 @@
-*Live: generated from the newest sessions on chrono at 2026-10-06 02:15. The reviewed copy in the repository ([`wiki/com.king.candycrushsaga/features.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.king.candycrushsaga/features.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-06 04:42. The reviewed copy in the repository ([`wiki/com.king.candycrushsaga/features.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.king.candycrushsaga/features.md)) comes with the nightly dream.*
 
 # Features: Candy Crush Saga
 
-Version: **1.337.0.2** · features: **27**, documented: **5** · cases closed: **138 / 231** · all sections found: **no**
+Version: **1.337.0.2** · features: **27**, documented: **6** · cases closed: **144 / 231** · all sections found: **no**
 
 Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.king.candycrushsaga/research.yaml) by `sw.py render`. Tasks: [tasks.md](Candy-Crush-Saga-·-Tasks).
 
@@ -23,14 +23,14 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Gold bars | level 1 won, on map before level 2 | ✅ documented | 10 / 10 | Tap the mail and gold-bar icons from the Map tab (not the Shop tab) and record what opens | 1.337.0.2 |
 | [Colour bomb](Candy-Crush-Saga-·-Colour-bomb) | level 1 won, on map before level 2 | ✅ documented | 7 / 7 | Colour bomb combined with striped, wrapped and another colour bomb | 1.337.0.2 |
 | Striped candy | level 1 won, on map before level 2 | ✅ documented | 7 / 7 |  | 1.337.0.2 |
-| Terms of Use consent | level 1 won, on map before level 2 | 🔎 seen | 1 / 6 | Study Terms of Use consent: open it, walk its screens and tabs, verify its cases |  |
+| Terms of Use consent | level 1 won, on map before level 2 | 🔎 seen | 1 / 6 | See Terms of Use consent answers and links on first launch |  |
 | Notification permission prompt | level 1 won, on map before level 2 | 🔎 seen | 1 / 6 | Study the notification permission prompt on a fresh install: screen, both answers, whether it returns |  |
 | [Account and Retrieve My Progress](Candy-Crush-Saga-·-Account-and-Retrieve-My-Progress) | level 1 won, on map before level 2 | ✅ documented | 5 / 6 |  | 1.337.0.2 |
-| Wrapped candy | level 4 reached, on map | 🔎 seen | 1 / 7 | Study Wrapped candy: make or meet it in a level, mark it, verify its cases |  |
+| Wrapped candy | level 4 reached, on map | ✅ documented | 7 / 7 |  | 1.337.0.2 |
 | Fish candy | level 4 reached, on map | 🛠 in progress | 5 / 7 | Fish combos: swap fish with striped/wrapped/colour bomb, fish as an order, fish in a loss |  |
 | Meringue blocker | level 4 reached, on map | 🛠 in progress | 7 / 7 |  |  |
 | Candy dispenser | level 4 reached, on map | 🛠 in progress | 7 / 8 | Find what the level 4 cap (colour-bomb icon) releases and when | 1.337.0.2 |
-| Sweet gift (launch gift) | level 4 reached, on map | 🛠 in progress | 4 / 8 | Find why Sweet gift (launch gift) appeared: comeback gift on the first launch after a long absence (about 25 h away before the 10-05 00:19 gift); not shown at 10-06 02:09 when the previous session ended about 2 h earlier, so not a fixed daily calendar; Study Sweet gift (launch gift): open it, walk its screens and tabs, verify its cases |  |
+| Sweet gift (launch gift) | level 4 reached, on map | 🛠 in progress | 4 / 8 | Find why Sweet gift (launch gift) appeared: comeback gift on the first launch after a long absence (about 25 h away before the 10-05 00:19 gift); not shown at 10-06 02:09 when the previous session ended about 2 h earlier, so not a fixed daily calendar; Check Sweet gift popup at launch again (not shown on 10-06 04:35 relaunch either) |  |
 | Lollipop hammer booster | level 1 | 🔎 seen | 1 / 9 | Unlock Lollipop hammer booster: level 7 |  |
 | Colour bomb booster (inventory) | level 1 | 🔎 seen | 1 / 9 | Unlock Colour bomb booster (inventory): level 10 |  |
 | Striped + wrapped booster | level 1 | 🔎 seen | 1 / 9 | Unlock Striped + wrapped booster: level 20 |  |
