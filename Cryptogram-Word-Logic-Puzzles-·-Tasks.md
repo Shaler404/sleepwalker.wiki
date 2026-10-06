@@ -1,16 +1,16 @@
-*Live: generated from the newest sessions on chrono at 2026-10-06 10:53. The reviewed copy in the repository ([`wiki/com.crypt.gram.puzz/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.crypt.gram.puzz/tasks.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-06 13:36. The reviewed copy in the repository ([`wiki/com.crypt.gram.puzz/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.crypt.gram.puzz/tasks.md)) comes with the nightly dream.*
 
 # Tasks: Cryptogram: Word Logic Puzzles
 
-Status: **▶️ active** — ready now: 22
+Status: **▶️ active** — ready now: 21
 
 Mode: **goals** — work through the session goals in order; play levels only as far as an unlock or experiment goal needs; register anything new you notice as a feature or a goal, do not pursue it now
 
-Progress reached: **level 10** · last new feature found at: **level 8**
+Progress reached: **level 11 won** · last new feature found at: **level 8**
 
-Goals: study 1, unlock 4, experiment 17 · maps: level 1 (fresh install, no level played) — 9 new
+Goals: study 1, unlock 4, experiment 16 · maps: level 1 (fresh install, no level played) — 9 new
 
-Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Cryptogram-Word-Logic-Puzzles-·-How-to-play)): **Number-coded quote** — mastered, solver, levels won 11, typical 3.9 min; **card-cryptogram** — studying, manual, levels won 0
+Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Cryptogram-Word-Logic-Puzzles-·-How-to-play)): **Number-coded quote** — mastered, solver, levels won 12, typical 4.0 min; **card-cryptogram** — studying, manual, levels won 0
 
 Google Play version: **3.6.1** (checked 2026-10-06 10:09:39) · analyzed version: **3.6.1** · FTUE from a fresh install: **never**
 
@@ -29,19 +29,18 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Unlock Leagues: complete 50 levels (47 more after level 3) | unlock | Leagues | knowledge gap | the lock seen on screen (feature --locked) |
 | Unlock Collection: complete 15 levels (12 more after level 3) | unlock | Collection | knowledge gap | the lock seen on screen (feature --locked) |
 | Unlock Album: complete 99 levels (96 more after level 3) | unlock | Album | knowledge gap | the lock seen on screen (feature --locked) |
-| Run each outcome once under Win streak banner: Home icon in level, Restart only from the loss popup (no restart button on the HUD seen); no confirmation, no ad, same board and cells, mistakes reset, Force-stop (restart) mid-level with a hint used, Lose by 3 mistakes | experiment | Win streak banner | knowledge gap |  |
+| Run each outcome once under Win streak banner: Home icon in level, Restart only from the loss popup (no restart button on the HUD seen); no confirmation, no ad, same board and cells, mistakes reset, Force-stop (restart) mid-level with a hint used | experiment | Win streak banner | knowledge gap |  |
 | Run each outcome once under Chest Hunt event: Force-stop (restart) mid-level with a hint used | experiment | Chest Hunt event | knowledge gap |  |
 | Run each outcome once under Secret Level: Home icon in level, Restart only from the loss popup (no restart button on the HUD seen); no confirmation, no ad, same board and cells, mistakes reset, Lose by 3 mistakes | experiment | Secret Level | knowledge gap |  |
 | Playable interstitial (no close) after win/NEXT and on START needs restart; log frequency | experiment | Banner ad | knowledge gap |  |
 | Study Win streak banner: open it, walk its screens and tabs, verify its cases | study | Win streak banner | external |  |
-| Chest Hunt keys per level: free claim against key slots, and keys after a loss | experiment | Chest Hunt event | knowledge gap |  |
 | Run each outcome once under Quote Race event: Force-stop (restart) mid-level with a hint used | experiment | Quote Race event | knowledge gap |  |
 | Does the hint pack price discount (RSD 249) follow a timer or level time? note tag price at level start and after 3 min on several boards | experiment | Hint pack offer (+20 hints) | knowledge gap |  |
-| Find why a tutorial hand points at the hint bulb after a Restart, and whether it blocks the HUD every time | experiment | Hints (bulb) | knowledge gap |  |
 | Does the Rate us popup come back after later wins (levels 10, 15, 20) and what do Not now vs a star do | experiment | Rate us popup | knowledge gap |  |
 | Find whether Quote Race PLAY always shows an interstitial while home CONTINUE does not | experiment | Quote Race event | knowledge gap |  |
 | Find whether an interstitial interrupts a level mid-board after some minutes of play | experiment | Banner ad | knowledge gap |  |
 | Find what breaks the win streak: read Statistics Current Win Streak before and after a Home-icon quit and after a 3-mistake loss | experiment | Win streak banner | knowledge gap |  |
+| Win streak counts only first-try wins: a level won after an earlier loss does not add | experiment | Win streak banner | knowledge gap |  |
 
 ## Waiting
 
@@ -61,6 +60,8 @@ None.
 
 | Task | Closed | By | Note |
 |---|---|---|---|
+| Find why a tutorial hand points at the hint bulb after a Restart, and whether it blocks the HUD every time | 2026-10-06 13:32:06 | 20261006-131052-chrono-2FYKPJ#37 | L12 lost by 3 deliberate mistakes with 0 hints; Restart -> interstitial -> Back returned to the loss popup; second Restart opened the moved board with no hand over the bulb (frame 64, about 1 s after the tap). The hand is not shown after every restart at 0 hints, so it was a one-off (first time). Not checked: whether it appears later on the same board (phone dropped at the next step) |
+| Chest Hunt keys per level: free claim against key slots, and keys after a loss | 2026-10-06 13:32:05 | 20261006-131052-chrono-2FYKPJ#37 | Free CLAIM equals the key slots filled: L11 4 slots (one filled by a hint) -> CLAIM 4, home card 17 -> 21 [#19-#21]; with L9 3/3 and L7-L8 4/5 before. Loss: a 3-mistake loss forfeits the level's collected keys, the popup says key -2 after 2 slots filled on L12 [#33]. Side finding: the CHEST HUNT panel shows 2 keys fewer than the home card (15 vs 17, 19 vs 21) |
 | Check secret-level loss case: lose by 3 mistakes under Secret Level (cancelled) | 2026-10-06 08:43:02 | 20261006-082255-chrono-2FYKPJ#26 | duplicate: the Lose-by-3-mistakes cell (under-loss-3-mistakes) is already owed by outcomes-secret-level |
 | Study Statistics: open it, walk its screens and tabs, verify its cases | 2026-10-06 08:39:21 | 20261006-082255-chrono-2FYKPJ#34 | Profile tab counters (levels 11, first try 9, words 135, letters 425, IQ 118, secret levels 1, best time 01:12, avg 03:07, streak 1/8); Achievements is Coming Soon |
 | Study Shop: open it, walk its screens and tabs, verify its cases | 2026-10-06 08:38:38 | 20261006-082255-chrono-2FYKPJ#30 | Walked the Shop: 4 rows, claimed the free hint (24h cooldown), no payments |
