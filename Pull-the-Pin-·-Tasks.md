@@ -1,18 +1,18 @@
-*Live: generated from the newest sessions on chrono at 2026-10-06 04:04. The reviewed copy in the repository ([`wiki/com.maroieqrwlk.unpin/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.maroieqrwlk.unpin/tasks.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-06 06:17. The reviewed copy in the repository ([`wiki/com.maroieqrwlk.unpin/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.maroieqrwlk.unpin/tasks.md)) comes with the nightly dream.*
 
 # Tasks: Pull the Pin
 
-Status: **▶️ active** — ready now: 40
+Status: **▶️ active** — ready now: 41
 
 Mode: **goals** — work through the session goals in order; play levels only as far as an unlock or experiment goal needs; register anything new you notice as a feature or a goal, do not pursue it now
 
 Progress reached: **level 24** · last new feature found at: **level 15**
 
-Goals: study 12, unlock 3, experiment 26 · maps: level 3 — 6 new
+Goals: study 10, unlock 3, experiment 29 · maps: level 3 — 6 new
 
-Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Pull-the-Pin-·-How-to-play)): **pin-pull** — mastered, solver, levels won 29, typical 1.0 min
+Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Pull-the-Pin-·-How-to-play)): **pin-pull** — mastered, solver, levels won 29, typical 1.0 min; **merge-balls** — studying, manual, levels won 0
 
-Google Play version: **241.5.2** (checked 2026-10-05 22:05:43) · analyzed version: **241.5.2** · FTUE from a fresh install: **2026-10-03**
+Google Play version: **241.5.2** (checked 2026-10-06 04:09:20) · analyzed version: **241.5.2** · FTUE from a fresh install: **2026-10-03**
 
 Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.maroieqrwlk.unpin/research.yaml) by `sw.py render`; do not edit by hand. Feature map: [features.md](Pull-the-Pin-·-Features).
 
@@ -21,8 +21,6 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Task | Kind | Feature | Source | Note |
 |---|---|---|---|---|
 | Study Settings: open it, walk its screens and tabs, verify its cases | study | [Settings](Pull-the-Pin-·-Settings) | external |  |
-| Study Remove Ads: open it, walk its screens and tabs, verify its cases | study | [Remove Ads](Pull-the-Pin-·-Remove-Ads) | external |  |
-| Study the notification prompt: whether it comes back after Don't allow | study | Notification permission prompt | knowledge gap |  |
 | Run each outcome once under Multi Stage Level: Balls fell out, Colours mixed on a colour-bucket board | experiment | [Multi Stage Level](Pull-the-Pin-·-Multi-Stage-Level) | knowledge gap | every known outcome of the base level was run under Multi Stage Level |
 | Run each outcome once under Hard levels (skull node): Restart icon opens 'You can do better!' (Restart / Continue); Continue closes it; Restart plays an interstitial (skip control opened the Play Store, launch returned) then reloads only the current stage, earlier stages stay ticked; no coin cost, Back arrow returns to the map at once, no confirmation, no cost; reopening via Play keeps the multi-stage progress (stage 4 of 4), The previous session left L10 at stage 4; after the app was closed and relaunched this session, L10 opened at stage 4 with stages 1-3 ticked, Colours mixed on a colour-bucket board | experiment | [Hard levels (skull node)](Pull-the-Pin-·-Hard-levels-skull-node) | knowledge gap |  |
 | Run each outcome once under Bonus levels (character node): Win screen, Restart, Quit, Exit the app | experiment | [Bonus levels (character node)](Pull-the-Pin-·-Bonus-levels-character-node) | knowledge gap |  |
@@ -58,8 +56,11 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Find what a map puzzle-piece node gives: the node beside L21 vanished after the L20 win with no piece screen | experiment | [Puzzle piece collection](Pull-the-Pin-·-Puzzle-piece-collection) | knowledge gap |  |
 | Reach the stickman character node between L26 and L27 and see whether it opens a bonus level or vanishes as a mode marker | unlock | [Bonus levels (character node)](Pull-the-Pin-·-Bonus-levels-character-node) | knowledge gap | Before passing it, tap the node and mark; the two earlier character nodes (L16-17, L21-22) were mode markers; the next listed mode (Protect The Balloon) is at L30, so this one may be a real bonus level |
 | Does a Challenge win move You on the level race bar: record the bar position before and after the Challenge 1 win | experiment | [Level race](Pull-the-Pin-·-Level-race) | knowledge gap |  |
-| First look at Merge Balls mode (unlocked on tapping Play L22 after winning L21) | study | [Merge Balls](Pull-the-Pin-·-Merge-Balls) | knowledge gap | seen open at level 21 (locked: level 22) |
 | Lose a stage on purpose on the next Multi Stage Level: record the fail screen, retry behaviour (chk-loss, chk-retry, under-balls-out) | experiment | [Multi Stage Level](Pull-the-Pin-·-Multi-Stage-Level) | knowledge gap |  |
+| Watch whether a Remove Ads offer ever pops up by itself (after levels, interstitials) | experiment | [Remove Ads](Pull-the-Pin-·-Remove-Ads) | knowledge gap |  |
+| Study Merge Balls: win Merge Level 1 and 2, record the rules (merge by sum, spike, jar %, colours), the win pay, a loss and its retry, and the in-mode race bar | study | [Merge Balls](Pull-the-Pin-·-Merge-Balls) | knowledge gap |  |
+| Find what the spike above the jar does to a merged ball in Merge Balls | experiment | [Merge Balls](Pull-the-Pin-·-Merge-Balls) | knowledge gap |  |
+| Find what the 4-racer bar in Merge Balls is: per-level progress or the map race event | experiment | [Merge Balls](Pull-the-Pin-·-Merge-Balls) | knowledge gap |  |
 
 ## Waiting
 
@@ -83,6 +84,9 @@ The agent cannot do these tasks until it is given a suitable phone.
 
 | Task | Closed | By | Note |
 |---|---|---|---|
+| Study the notification prompt: whether it comes back after Don't allow | 2026-10-06 06:17:35 | 20261006-061608-chrono-2FYKPJ#1 | Does not come back after Don't allow: normal start and a force-stop cold start (shots 1-4) go splash -> map; no prompt on any start since 2026-10-03 |
+| Study Remove Ads: open it, walk its screens and tabs, verify its cases | 2026-10-06 06:14:25 | 20261006-060944-chrono-2FYKPJ#9 | ADS button goes straight to Google Play billing (no in-game screen/tabs); cancel -> Purchase Failed user_cancelled popup -> map. Frequency of unsolicited offers -> task no-ads-frequency |
+| First look at Merge Balls mode (unlocked on tapping Play L22 after winning L21) | 2026-10-06 06:11:19 | 20261006-060944-chrono-2FYKPJ#3 | Merge Balls opens from modes jar (NEW badge). Merge Level 1 is a guided tutorial: pull pins, numbered balls merge by sum (20+12=32), spike above jar, % gauge, 4-racer race bar, banner ad. New mechanic merge-balls -> needs full study by the strong model |
 | Win streak gauge stayed 0 after L15+L16 wins: what fills it | 2026-10-06 04:03:42 | 20261006-033538-chrono-2FYKPJ#50 | The gauge fills with main-level wins in a row: flame 3 on the Keep your streak! screen after the L22 win (#28, shot 48), Streak completed! with a rainbow pin skin after L23 (#50); then Next streak level gauge 5 with +750, +1000 and a ball skin. The 0 after L15+L16 was the gauge just starting |
 | Win Challenge 1 (retry by video): route known to 3 moves left; avoid both triangle-tip rings | 2026-10-06 04:03:41 | 20261006-033538-chrono-2FYKPJ#67 | Challenge 1 won on a free retry in 2 of 10 moves (solver C1 + floor pin by hand): Epic! Challenge completed!, Get 300 taken (3161->3461) |
 | Study Multi Stage Level: open it, walk its screens and tabs, verify its cases | 2026-10-06 04:00:16 | 20261006-033538-chrono-2FYKPJ#68 | L23 won: 4 stages, stage column with checks, interstitial between stage 2 and 3 (Back closes frozen end card), normal win flow. Loss/retry cases moved to experiment multi-stage-loss. |
@@ -130,6 +134,3 @@ The agent cannot do these tasks until it is given a suitable phone.
 | Walls say 'Unlock with daily tasks': find the daily tasks entry | 2026-10-05 01:52:58 | 20261005-014031-chrono-2FYKPJ#21 | The Daily tasks entry is a map button on the left (clipboard with a star) that appeared after the L14 win, tooltip 'Take a look on Daily tasks!' (shot 38); feature daily-tasks |
 | update-241-5-2 | 2026-10-05 01:52:58 | 20261005-014031-chrono-2FYKPJ#0 | Phone on 241.5.2; map entry points as on 241.5.1 (shot 2); only new: Daily tasks button after L14 (feature daily-tasks) |
 | First look at the new clipboard-with-star map button (appeared after L14) (cancelled) | 2026-10-05 01:52:57 | 20261005-014031-chrono-2FYKPJ#21 | duplicate: its feature map-quest-list was never created (the session's feature op failed); the button's tooltip reads 'Take a look on Daily tasks!', recorded as feature daily-tasks (type daily), whose study goal the planner makes |
-| Study golden pins: record every source (golden pin in a level, the +5 video), any sink, and whether they reset with the league week | 2026-10-05 01:49:43 | 20261005-014031-chrono-2FYKPJ#19 | Sources: golden pin in a level (+1), post-win video (+5, watched after L14: 1->6, total 69->94). No sinks. Week reset not observable now (5d 1h left): followup golden-pins-week-reset |
-| Study Jump to Level: tap it once, record the offer screen (video) and where it sends; decline without watching | 2026-10-05 01:43:30 | 20261005-014031-chrono-2FYKPJ#6 | One tap starts a rewarded video directly (no offer screen, so declining was impossible); video counted as an L13 win (+25 coins, league board, map to L14), button moved to L15. Shots 2-11 |
-| Find when a win is saved: exit the app on the post-win screens on purpose | 2026-10-05 01:40:54 | 20261005-013818-chrono-2FYKPJ#1 | Two wins cut before the post-win flow ended were not saved: L10 (force-stop on the multiplier ad end card, 20261003-211035-chrono-2FYKPJ#23) and L13 (app left on the league board, map back at 13 next day); league pins kept in both. Not a deliberate force-stop, but both cuts land on the plan's screens |

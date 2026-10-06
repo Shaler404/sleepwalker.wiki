@@ -1,8 +1,8 @@
-*Live: generated from the newest sessions on chrono at 2026-10-06 04:04. The reviewed copy in the repository ([`wiki/com.maroieqrwlk.unpin/features.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.maroieqrwlk.unpin/features.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-06 06:17. The reviewed copy in the repository ([`wiki/com.maroieqrwlk.unpin/features.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.maroieqrwlk.unpin/features.md)) comes with the nightly dream.*
 
 # Features: Pull the Pin
 
-Version: **241.5.2** · features: **38**, documented: **4** · cases closed: **310 / 427** · all sections found: **no**
+Version: **241.5.2** · features: **38**, documented: **6** · cases closed: **322 / 433** · all sections found: **no**
 
 Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.maroieqrwlk.unpin/research.yaml) by `sw.py render`. Tasks: [tasks.md](Pull-the-Pin-·-Tasks).
 
@@ -12,11 +12,11 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | [Coins](Pull-the-Pin-·-Coins) | level 1 | 🔁 recheck | 11 / 11 |  | 241.5.1 |
 | [Gift unlock progress bar](Pull-the-Pin-·-Gift-unlock-progress-bar) | level 1 | 🛠 in progress | 5 / 9 |  |  |
 | [Settings](Pull-the-Pin-·-Settings) | level 1 | 🛠 in progress | 3 / 6 | Study Settings: open it, walk its screens and tabs, verify its cases |  |
-| [Remove Ads](Pull-the-Pin-·-Remove-Ads) | level 1 | 🛠 in progress | 2 / 8 | Study Remove Ads: open it, walk its screens and tabs, verify its cases |  |
+| [Remove Ads](Pull-the-Pin-·-Remove-Ads) | level 1 | ✅ documented | 8 / 9 | Watch whether a Remove Ads offer ever pops up by itself (after levels, interstitials) | 241.5.2 |
 | [Level path header](Pull-the-Pin-·-Level-path-header) | level 1 | ✅ documented | 6 / 6 | Purple ! on a level circle means a special level type (multi-stage or new mode) | 241.5.2 |
 | Intro comic and tutorial hand | level 3 | 🛠 in progress | 3 / 7 | Study the intro comic and tutorial: frame each panel and hand step, test skip and replay |  |
 | [Banner ad](Pull-the-Pin-·-Banner-ad) | level 1 | 🔁 recheck | 10 / 10 |  | 241.5.1 |
-| Notification permission prompt | level 1 | 🛠 in progress | 5 / 6 | Study the notification prompt: whether it comes back after Don't allow |  |
+| Notification permission prompt | level 1 | ✅ documented | 8 / 8 |  | 241.5.2 |
 | [Map tutorial tooltips](Pull-the-Pin-·-Map-tutorial-tooltips) | level 4 (map shown after L3) | 🛠 in progress | 6 / 7 | Map tutorial: can it be skipped, and does it come back if the app is left mid-overlay |  |
 | [Daily Rewards](Pull-the-Pin-·-Daily-Rewards) | level 4 (map shown after L3) | 🛠 in progress | 9 / 10 | Find when the next Daily Rewards day opens: UTC midnight (02:00 local, UTC+2); Daily Rewards after a missed day: with day 4 claimed on 6 Oct, launch no earlier than 8 Oct 02:05 local and see if the calendar resets to day 1 or offers day 5 |  |
 | [Win coin multiplier (video)](Pull-the-Pin-·-Win-coin-multiplier-video) | level 5 | 🛠 in progress | 8 / 13 | Check the multiplier reward is credited after the video and the plain Get N close path |  |
@@ -26,7 +26,7 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | [Multi Stage Level](Pull-the-Pin-·-Multi-Stage-Level) | level 5 | 🛠 in progress | 17 / 21 | Run each outcome once under Multi Stage Level: Balls fell out, Colours mixed on a colour-bucket board; Lose a stage on purpose on the next Multi Stage Level: record the fail screen, retry behaviour (chk-loss, chk-retry, under-balls-out) |  |
 | [Keys on the map (key nodes, 3-key gate at L11-12)](Pull-the-Pin-·-Keys-on-the-map-key-nodes,-3-key-gate-at-L11-12) | level 5 | 🛠 in progress | 8 / 13 | Study keys: collect the key nodes (L9 done, next ones), watch the 3 slots fill, record what 3 keys open |  |
 | [Puzzle piece collection](Pull-the-Pin-·-Puzzle-piece-collection) | level 6 | 🛠 in progress | 3 / 10 | Study puzzle pieces: the map puzzle nodes, the album in Collections, what completing a 3x3 picture gives; Find whether chest and level puzzle pieces fill the same 3x3 picture, and what Get Another (video) adds; Find what a map puzzle-piece node gives: the node beside L21 vanished after the L20 win with no piece screen |  |
-| [Interstitial video ad after a win](Pull-the-Pin-·-Interstitial-video-ad-after-a-win) | level 6 | 🛠 in progress | 16 / 16 | Interstitial skipped after a win shortly after a rewarded ad: is there a cooldown? |  |
+| [Interstitial video ad after a win](Pull-the-Pin-·-Interstitial-video-ad-after-a-win) | level 6 | 🛠 in progress | 17 / 17 | Interstitial skipped after a win shortly after a rewarded ad: is there a cooldown? |  |
 | [Collections](Pull-the-Pin-·-Collections) | level 10 | 🔁 recheck | 7 / 8 | Look for special events: every skin category has an 'Unlock in special events' section; find whether any event entry shows on the map | 241.5.1 |
 | [All You Can Play! (modes menu)](Pull-the-Pin-·-All-You-Can-Play!-modes-menu) | level 9 | 🔁 recheck | 9 / 11 |  | 241.5.1 |
 | [Hard levels (skull node)](Pull-the-Pin-·-Hard-levels-skull-node) | level 10 | 🛠 in progress | 11 / 15 | Run each outcome once under Hard levels (skull node): Restart icon opens 'You can do better!' (Restart / Continue); Continue closes it; Restart plays an interstitial (skip control opened the Play Store, launch returned) then reloads only the current stage, earlier stages stay ticked; no coin cost, Back arrow returns to the map at once, no confirmation, no cost; reopening via Play keeps the multi-stage progress (stage 4 of 4), The previous session left L10 at stage 4; after the app was closed and relaunched this session, L10 opened at stage 4 with stages 1-3 ticked, Colours mixed on a colour-bucket board |  |
@@ -34,7 +34,7 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | New Mode (key gate at level 17) | level 10 | ✅ documented | 9 / 9 |  | 241.5.2 |
 | [Sketchman IQ Test](Pull-the-Pin-·-Sketchman-IQ-Test) | level 10 | 🛠 in progress | 15 / 15 | Find what unlocks Sketchman IQ Test level 2 for free ('Keep playing to unlock free!'); How many main levels until Sketchman L2 unlocks free; Sketchman reward scales with the cup share (71% -> IQ 122 / 179 coins, 0% -> IQ 50 / 0): check one more share to fit the formula |  |
 | [Challenge](Pull-the-Pin-·-Challenge) | level 10 | 🛠 in progress | 12 / 12 |  |  |
-| [Merge Balls](Pull-the-Pin-·-Merge-Balls) | level 10 | 🛠 in progress | 2 / 8 | First look at Merge Balls mode (unlocked on tapping Play L22 after winning L21) |  |
+| [Merge Balls](Pull-the-Pin-·-Merge-Balls) | level 10 | 🛠 in progress | 4 / 10 | Study Merge Balls: win Merge Level 1 and 2, record the rules (merge by sum, spike, jar %, colours), the win pay, a loss and its retry, and the in-mode race bar; Find what the spike above the jar does to a merged ball in Merge Balls; Find what the 4-racer bar in Merge Balls is: per-level progress or the map race event |  |
 | [Protect The Balloon](Pull-the-Pin-·-Protect-The-Balloon) | level 10 | 🔎 seen | 1 / 8 | Unlock Protect The Balloon: level 30 |  |
 | [Dark Levels](Pull-the-Pin-·-Dark-Levels) | level 10 | 🔎 seen | 1 / 8 | Unlock Dark Levels: level 50 |  |
 | [Weekly trophy chest](Pull-the-Pin-·-Weekly-trophy-chest) | level 10 (stage 4 of 4) | 🛠 in progress | 3 / 8 | Find why Weekly trophy chest appeared: present on the Collections trophies tab from the first Collections visit (L3+); the first trophy tier was already reached at L10, likely by level wins; Study the weekly trophy chest: find what earns a trophy tier (check the tab before and after a few level wins), tap the chest and 'Catch up on missed chests', record the reward |  |
