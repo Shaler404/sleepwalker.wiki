@@ -1,16 +1,16 @@
-*Live: generated from the newest sessions on chrono at 2026-10-06 07:29. The reviewed copy in the repository ([`wiki/com.vitastudio.mahjong/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.vitastudio.mahjong/tasks.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-06 08:02. The reviewed copy in the repository ([`wiki/com.vitastudio.mahjong/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.vitastudio.mahjong/tasks.md)) comes with the nightly dream.*
 
 # Tasks: Vita Mahjong
 
-Status: **▶️ active** — ready now: 27
+Status: **▶️ active** — ready now: 26
 
 Mode: **goals** — work through the session goals in order; play levels only as far as an unlock or experiment goal needs; register anything new you notice as a feature or a goal, do not pursue it now
 
-Progress reached: **level 21 (Hard L20 won)** · last new feature found at: **level 21 (Hard L20 won)**
+Progress reached: **level 21** · last new feature found at: **level 21 (Hard L20 won)**
 
-Goals: study 2, unlock 1, experiment 24 · maps: level 19 (restored by Sync Data) — 11 new
+Goals: study 1, unlock 1, experiment 24 · maps: level 19 (restored by Sync Data) — 11 new
 
-Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Vita-Mahjong-·-How-to-play)): **core-match** — broken, solver, levels won 2, typical 16.2 min
+Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Vita-Mahjong-·-How-to-play)): **core-match** — broken, solver, levels won 3, typical 17.5 min
 
 Google Play version: **3.40.1** (checked 2026-10-06 04:09:20) · analyzed version: **3.40.1** · FTUE from a fresh install: **never**
 
@@ -25,7 +25,6 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Run each outcome once under Hard level: Restart in the Out of space window, Force-stop after one pair cleared (IQ 40.4), Restart row in the in-level Options | experiment | [Hard level](Vita-Mahjong-·-Hard-level) | knowledge gap |  |
 | Which home buttons appear as levels go up (shop, daily, events)? | experiment | [Home screen](Vita-Mahjong-·-Home-screen) | knowledge gap |  |
 | Study Theme (tiles and background): open it, walk its screens and tabs, verify its cases | study | [Theme (tiles and background)](Vita-Mahjong-·-Theme-tiles-and-background) | external |  |
-| Tile set vs board: find whether the chosen tile set or the level decides the board's faces and face-down color | experiment | [Theme (tiles and background)](Vita-Mahjong-·-Theme-tiles-and-background) | knowledge gap |  |
 | Look for daily rewards or a daily challenge: open the game on a new day and check the home and launch popups | experiment | [Home screen](Vita-Mahjong-·-Home-screen) | knowledge gap |  |
 | Find what an age bracket changes: pick 55+ on the age popup when it shows on a relaunch and compare the home and the next level to the X-closed runs | experiment | [Age selection](Vita-Mahjong-·-Age-selection) | knowledge gap |  |
 | Find whether Shuffle turns face-down tiles face up (count the backs before and after one Shuffle) | experiment | [Boosters: Shuffle, Hint, Undo](Vita-Mahjong-·-Boosters-Shuffle,-Hint,-Undo) | knowledge gap |  |
@@ -37,22 +36,21 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Daily Victories: see what the 10-day chest gives (a tap on the chest shows nothing) | experiment | Daily Victories streak | knowledge gap |  |
 | See what Shuffle and Undo offer at 0 (as Hint: a video for 2?) | experiment | [Boosters: Shuffle, Hint, Undo](Vita-Mahjong-·-Boosters-Shuffle,-Hint,-Undo) | knowledge gap |  |
 | Hard every 10 levels: check that Level 30 is Hard (and L22-29 are not) | experiment | [Hard level](Vita-Mahjong-·-Hard-level) | knowledge gap |  |
-| Study spinning tiles (L21): how the spin works, what stops it | study | Spinning tiles | knowledge gap |  |
 | Solver: read the 5th tile set (white faces, blue backs, Hard L20 of session 133525) - it read 'purple' and found no pair on shots 00005-00045 | experiment | [Tray mahjong level](Vita-Mahjong-·-Tray-mahjong-level) | knowledge gap |  |
 | Study Combo: what breaks the streak (a pause, a tray tile), whether a tier gives anything beyond the win-screen number, its first level | experiment | Combo streak | knowledge gap |  |
-| Rate Us prompt: after closing it with X, does it come back on later wins (which level)? | experiment | Rate us button | knowledge gap |  |
 | Find what the x2 league tag on a normal Level button means: win L21 and count the 福 league points it adds | experiment | [Leagues](Vita-Mahjong-·-Leagues) | knowledge gap |  |
 | Check Level 20 frame in Frame tab and Save of an equipped frame | experiment | [Level avatar frames](Vita-Mahjong-·-Level-avatar-frames) | knowledge gap |  |
 | Play a level and match two framed-art tiles: rules, zodiac and blank card variants, interaction with spin tiles | experiment | Picture tiles (framed art, zodiac, blank card) | knowledge gap |  |
 | Win Hard L30 and answer the Important Notice prompt both ways (X, Continue); check whether it returns | experiment | Notification prompt | knowledge gap |  |
 | Facebook Connect button in Profile: what it asks (do not sign in) | experiment | [Profile](Vita-Mahjong-·-Profile) | knowledge gap |  |
-| Play L21 match by match and compare the board before and after each match: which tiles move in the spin and when it stops | experiment | Spinning tiles | knowledge gap |  |
+| Theme: pick another tile set and background, Confirm, open a level and compare; then set Simple + dark green back; also check whether X discards an unconfirmed pick | experiment | [Theme (tiles and background)](Vita-Mahjong-·-Theme-tiles-and-background) | knowledge gap |  |
+| Rate Us prompt: record on which wins it shows (every win, or every Nth) from L22 to L30, closing it with X each time | experiment | Rate us button | knowledge gap |  |
+| Solver: play the L21-style spin ring without stalls (wait for the ring to settle after each removed tile, send at most one ring tile per batch as its first tap) | experiment | Spinning tiles | knowledge gap |  |
 
 ## Waiting
 
 | Task | Not before | Kind | Feature |
 |---|---|---|---|
-| Daily Victories: win a level tomorrow and see whether the streak shows 2 and how a missed day looks — day 1 of 2 | 2026-10-06 07:59:09 | daily | Daily Victories streak |
 | Leagues: after the period ends (about 24h from 13:56 on 2026-10-05) mark the results screen, the reward and the new league | 2026-10-06 14:00:00 | check | [Leagues](Vita-Mahjong-·-Leagues) |
 | Daily Victories: win a level tomorrow and see whether the streak shows 2 and how a missed day looks — day 2 of 2 | 2026-10-07 07:59:09 | daily | Daily Victories streak |
 
@@ -69,6 +67,11 @@ The agent cannot do these tasks until it is given a suitable phone.
 
 | Task | Closed | By | Note |
 |---|---|---|---|
+| Tile set vs board: find whether the chosen tile set or the level decides the board's faces and face-down color (cancelled) | 2026-10-06 08:02:26 | 20261006-072809-chrono-2FYKPJ#61 | Duplicate of theme-options (pick another set and background, Confirm, compare the board); this session Theme showed Simple + dark green and the L21/L22 boards matched it (theme simple-matches-board) |
+| Rate Us prompt: after closing it with X, does it come back on later wins (which level)? | 2026-10-06 08:02:26 | 20261006-072809-chrono-2FYKPJ#54 | Not once only: closed with X on L20, the prompt came back over the very next win (L21, shot 93). It returns on wins; whether every win or every Nth is still open (see rate-us-cadence) |
+| Daily Victories: win a level tomorrow and see whether the streak shows 2 and how a missed day looks — day 1 of 2 | 2026-10-06 07:56:56 | 20261006-072809-chrono-2FYKPJ#62 | Day 2 (2026-10-06): after the L21 win the Daily Victories panel showed leaf 2 and a new week row starting Tuesday with Tu checked ('You are ready for a great week!'), home leaf counter x2 |
+| Play L21 match by match and compare the board before and after each match: which tiles move in the spin and when it stops | 2026-10-06 07:53:05 | 20261006-072809-chrono-2FYKPJ#55 | Played L21 to a win: the ring turns per removed tile, not on a timer; flips and locked taps do not turn it |
+| Study spinning tiles (L21): how the spin works, what stops it | 2026-10-06 07:53:04 | 20261006-072809-chrono-2FYKPJ#55 | Spin = a ring of lower-layer edge tiles turns one place clockwise (chevrons) after every tile that leaves the board (tray take, match, flip-and-twin clear); flips do not turn it. L21 won by hand (one ring tile per call, then look). Spin stops only with the board cleared |
 | Study Profile: open it, walk its screens and tabs, verify its cases | 2026-10-06 07:24:04 | 20261006-071736-chrono-2FYKPJ#34 | Profile: avatar grid, rename field, country list, PHOTO picker, Frame tab marked; FB Connect untested |
 | Study Settings: open it, walk its screens and tabs, verify its cases | 2026-10-06 07:24:04 | 20261006-071736-chrono-2FYKPJ#34 | 4 toggles, Feedback (Helpshift), FB group/Terms/Privacy (Chrome), About 3.40.1, Share sheet |
 | Study Picture tiles (framed art, zodiac, blank card): open it, walk its screens and tabs, verify its cases | 2026-10-06 04:48:05 | 20261006-044557-chrono-2FYKPJ#5 | Marked L21 board with framed-art tiles; entry/screen/appeared closed; rules, zodiac/blank card, interactions need play: task picture-tiles-play |
@@ -114,7 +117,3 @@ The agent cannot do these tasks until it is given a suitable phone.
 | Study Age selection: open it, walk its screens and tabs, verify its cases | 2026-10-03 23:17:29 | 20261003-231301-chrono-2FYKPJ#21 | Popup appeared again on a relaunch of the progressed phone (home showed Level 1) before the sync offer; close X verified; bracket choice effect left to age-select-effect (fresh) |
 | Study Auto Complete: open it, walk its screens and tabs, verify its cases | 2026-10-03 23:17:11 | 20261003-231301-chrono-2FYKPJ#20 | Toggle verified ON/OFF/ON; actual auto-clear behavior left to auto-complete-check |
 | Study Achievements: open it, walk its screens and tabs, verify its cases | 2026-10-03 23:16:07 | 20261003-231301-chrono-2FYKPJ#14 | Walked the screen, both scroll pages, info (Name Colors) popup, medal detail; marked all |
-| A new avatar frame at level 20 or 30? (cancelled) | 2026-10-03 20:02:44 | review-20261003 | duplicate of appeared-level-frames (same hypothesis: a level frame per 10 levels, check after L20/L30) |
-| Leagues open at some level after 19 (Achievements list League Reached)? (cancelled) | 2026-10-03 20:02:44 | review-20261003 | duplicate of appeared-leagues and unlock-leagues (same question: the level where Leagues opens) |
-| Study Rate us button: open it, walk its screens and tabs, verify its cases (cancelled) | 2026-10-03 20:02:43 | review-20261003 | rate-us was registered by mistake: the thumbs-up/star button opens Achievements (feature achievements, entry marked at 20261003-195050-chrono-2FYKPJ#23); duplicate to merge |
-| Map the game: play until the main menu and every entry point is visible; list each entry point as open (a study goal), locked with its unlock condition (an unlock goal) or unclear (an experiment) | 2026-10-03 19:59:36 | 20261003-195050-chrono-2FYKPJ#28 | Fresh reinstall; Sync Data restored level 19 with no account. Home at L19: avatar/Profile (Avatar, Frame tabs), Achievements (appears after leaving a level), Theme (6 tile sets, 5 backgrounds, all free), Settings (Save progress sign-in, About 3.40.1), Level 19. In level: IQ score, 4-slot tray, Shuffle 3/Hint 5/Undo 10, Options (Auto Complete, Colorful Effects, How to Play 2 pages, No Ads, Restart). Locked: Name colors (8 achievement points), Leagues (guess, not shown). No shop/daily/events at L19. |
