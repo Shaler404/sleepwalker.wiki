@@ -1,8 +1,8 @@
-*Live: generated from the newest sessions on chrono at 2026-10-06 08:43. The reviewed copy in the repository ([`wiki/com.crypt.gram.puzz/features.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.crypt.gram.puzz/features.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-06 10:53. The reviewed copy in the repository ([`wiki/com.crypt.gram.puzz/features.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.crypt.gram.puzz/features.md)) comes with the nightly dream.*
 
 # Features: Cryptogram: Word Logic Puzzles
 
-Version: **3.6.1** · features: **29**, documented: **8** · cases closed: **208 / 264** · all sections found: **no**
+Version: **3.6.1** · features: **29**, documented: **8** · cases closed: **209 / 264** · all sections found: **no**
 
 Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.crypt.gram.puzz/research.yaml) by `sw.py render`. Tasks: [tasks.md](Cryptogram-Word-Logic-Puzzles-·-Tasks).
 
@@ -30,7 +30,7 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Shop | level 3 | ✅ documented | 9 / 9 |  | 3.6.1 |
 | Statistics | level 3 | ✅ documented | 6 / 6 |  | 3.6.1 |
 | Rate us popup | level 4 | 🛠 in progress | 5 / 6 | Does the Rate us popup come back after later wins (levels 10, 15, 20) and what do Not now vs a star do |  |
-| Win streak banner | level 6 | 🛠 in progress | 5 / 14 | Run each outcome once under Win streak banner: Home icon in level, Restart only from the loss popup (no restart button on the HUD seen); no confirmation, no ad, same board and cells, mistakes reset, Force-stop (restart) mid-level with a hint used, Lose by 3 mistakes; Study Win streak banner: open it, walk its screens and tabs, verify its cases |  |
+| Win streak banner | level 6 | 🛠 in progress | 6 / 14 | Run each outcome once under Win streak banner: Home icon in level, Restart only from the loss popup (no restart button on the HUD seen); no confirmation, no ad, same board and cells, mistakes reset, Force-stop (restart) mid-level with a hint used, Lose by 3 mistakes; Study Win streak banner: open it, walk its screens and tabs, verify its cases; Find what breaks the win streak: read Statistics Current Win Streak before and after a Home-icon quit and after a 3-mistake loss |  |
 | Chest Hunt event | level 6 | 🛠 in progress | 12 / 15 | Run each outcome once under Chest Hunt event: Force-stop (restart) mid-level with a hint used; Chest Hunt at its end: the results screen, the reward for the keys collected, and whether a new event starts; Chest Hunt keys per level: free claim against key slots, and keys after a loss |  |
 | Secret Level | level 8 | 🛠 in progress | 9 / 15 | Run each outcome once under Secret Level: Home icon in level, Restart only from the loss popup (no restart button on the HUD seen); no confirmation, no ad, same board and cells, mistakes reset, Lose by 3 mistakes |  |
 | No ADS offer | level 8 | ✅ documented | 8 / 8 |  | 3.6.1 |

@@ -1,18 +1,18 @@
-*Live: generated from the newest sessions on chrono at 2026-10-06 08:43. The reviewed copy in the repository ([`wiki/com.crypt.gram.puzz/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.crypt.gram.puzz/tasks.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-06 10:53. The reviewed copy in the repository ([`wiki/com.crypt.gram.puzz/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.crypt.gram.puzz/tasks.md)) comes with the nightly dream.*
 
 # Tasks: Cryptogram: Word Logic Puzzles
 
-Status: **▶️ active** — ready now: 21
+Status: **▶️ active** — ready now: 22
 
 Mode: **goals** — work through the session goals in order; play levels only as far as an unlock or experiment goal needs; register anything new you notice as a feature or a goal, do not pursue it now
 
 Progress reached: **level 10** · last new feature found at: **level 8**
 
-Goals: study 1, unlock 4, experiment 16 · maps: level 1 (fresh install, no level played) — 9 new
+Goals: study 1, unlock 4, experiment 17 · maps: level 1 (fresh install, no level played) — 9 new
 
-Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Cryptogram-Word-Logic-Puzzles-·-How-to-play)): **Number-coded quote** — mastered, solver, levels won 11, typical 3.8 min; **card-cryptogram** — studying, manual, levels won 0
+Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Cryptogram-Word-Logic-Puzzles-·-How-to-play)): **Number-coded quote** — mastered, solver, levels won 11, typical 3.9 min; **card-cryptogram** — studying, manual, levels won 0
 
-Google Play version: **3.6.1** (checked 2026-10-06 04:09:20) · analyzed version: **3.6.1** · FTUE from a fresh install: **never**
+Google Play version: **3.6.1** (checked 2026-10-06 10:09:39) · analyzed version: **3.6.1** · FTUE from a fresh install: **never**
 
 Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.crypt.gram.puzz/research.yaml) by `sw.py render`; do not edit by hand. Feature map: [features.md](Cryptogram-Word-Logic-Puzzles-·-Features).
 
@@ -41,6 +41,7 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Does the Rate us popup come back after later wins (levels 10, 15, 20) and what do Not now vs a star do | experiment | Rate us popup | knowledge gap |  |
 | Find whether Quote Race PLAY always shows an interstitial while home CONTINUE does not | experiment | Quote Race event | knowledge gap |  |
 | Find whether an interstitial interrupts a level mid-board after some minutes of play | experiment | Banner ad | knowledge gap |  |
+| Find what breaks the win streak: read Statistics Current Win Streak before and after a Home-icon quit and after a 3-mistake loss | experiment | Win streak banner | knowledge gap |  |
 
 ## Waiting
 
