@@ -1,16 +1,16 @@
-*Live: generated from the newest sessions on chrono at 2026-10-06 00:34. The reviewed copy in the repository ([`wiki/com.oakever.akari/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.akari/tasks.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-06 02:45. The reviewed copy in the repository ([`wiki/com.oakever.akari/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.akari/tasks.md)) comes with the nightly dream.*
 
 # Tasks: MeowTrail
 
-Status: **▶️ active** — ready now: 5
+Status: **▶️ active** — ready now: 4
 
 Mode: **cases** — all features are found: study goals and checks only; do not advance
 
-Progress reached: **level 29** · last new feature found at: **level 21**
+Progress reached: **level 34** · last new feature found at: **level 21**
 
-Goals: experiment 6 · maps: level 2 — 4 new · search for features closed: Home through level 30 has only the Level N button and the gear (shot 68); Settings (Home and in-level, incl. Restart), Help Center (all 12 tabs read, nothing unseen named), level HUD, win/fail screens and ads all mapped; no locked entry points; genre checklist: no shop/IAP, no-ads, daily, events, collection or currency entry exists (exp-late-entries and exp-no-ads refuted); timed refill is under exp-booster-refill
+Goals: experiment 5 · maps: level 2 — 4 new · search for features closed: Home through level 30 has only the Level N button and the gear (shot 68); Settings (Home and in-level, incl. Restart), Help Center (all 12 tabs read, nothing unseen named), level HUD, win/fail screens and ads all mapped; no locked entry points; genre checklist: no shop/IAP, no-ads, daily, events, collection or currency entry exists (exp-late-entries and exp-no-ads refuted); timed refill is under exp-booster-refill
 
-Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](MeowTrail-·-How-to-play)): **Cat placement (Light Up rules)** — mastered, solver, levels won 29, typical 0.5 min
+Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](MeowTrail-·-How-to-play)): **Cat placement (Light Up rules)** — mastered, solver, levels won 34, typical 0.4 min
 
 Google Play version: **1.0.2** (checked 2026-10-05 22:05:43) · analyzed version: **1.0.2** · FTUE from a fresh install: **never**
 
@@ -23,8 +23,7 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Experiment: find what sets the win title (BRILLIANT on level 1, PERFECT on level 2) | experiment | [Akari level](MeowTrail-·-Akari-level) | knowledge gap |  |
 | Experiment: what Revive on the Almost! screen gives (hearts back, board kept) after its rewarded ad | experiment | [Hearts (3 per level)](MeowTrail-·-Hearts-3-per-level) | knowledge gap |  |
 | Run each outcome once under Hard levels: Force-stop and relaunch mid-level lands on Home with the same Level N button; reopening gives a RESET board | experiment | Hard levels | knowledge gap |  |
-| Experiment: tap Restart in the in-level Settings: is there a confirmation, what it costs, and is the board cleared with 3 hearts | experiment | [Akari level](MeowTrail-·-Akari-level) | knowledge gap |  |
-| Experiment: find the interstitial rule: every 2nd level start from the win-screen button (a counter), not even level numbers | experiment | Interstitial ads | knowledge gap |  |
+| Experiment: does the every-2nd-start interstitial counter survive an app relaunch | experiment | Interstitial ads | knowledge gap |  |
 
 ## Waiting
 
@@ -46,6 +45,8 @@ The agent cannot do these tasks until it is given a suitable phone.
 
 | Task | Closed | By | Note |
 |---|---|---|---|
+| Experiment: find the interstitial rule: every 2nd level start from the win-screen button (a counter), not even level numbers | 2026-10-06 02:42:43 | 20261006-023308-chrono-2FYKPJ#20 | Hypothesis 'counter of win-screen starts only' refuted: Home start shifts the alternation. Rule seen: an ad on every 2nd level start counting any start (win button, Home, in-level Restart), none after an ad. Sequence L31 none, L32 ad, L33 none, L34 ad, L34(Home) none, L35 ad. Not even level numbers (L31..35). Time cooldown not excluded but starts were 1-2 min apart with strict alternation. |
+| Experiment: tap Restart in the in-level Settings: is there a confirmation, what it costs, and is the board cleared with 3 hearts | 2026-10-06 02:36:14 | 20261006-023308-chrono-2FYKPJ#5 | Free full reset: no confirmation, empty board, 3 hearts, boosters unchanged; but an interstitial ad plays right after the tap (~50 s, ended in Play Store, launch returned to fresh board). Level 30 was started from Home with no ad, the ad came from Restart. |
 | Experiment: home shows only Level button and gear; do shop/daily/map entries appear at later levels? | 2026-10-06 00:33:48 | 20261006-002027-chrono-2FYKPJ#45 | At level 30 Home still shows only the logo, settings gear and the Level 30 button (with a Hard badge), shot 68; no shop, daily, map or collection entry appeared over levels 2-30 |
 | Look for a remove-ads offer now that ads run from level 16 (Home, Settings, win screen, after an interstitial) | 2026-10-06 00:33:48 | 20261006-002027-chrono-2FYKPJ#45 | No remove-ads offer: Home at L30 (shot 68), Home Settings (shot 42), in-level Settings (shot 71) and the L29 win screen after an interstitial (shot 38) show none; Help Center Ad Issues article says nothing about ad removal (step 38) |
 | Read the unread Help Center tabs (Beginners Guide, Items, Ad Issues, the tab past Items) and the Gameplay articles on exit and restart; every unseen feature they name is recorded | 2026-10-06 00:29:55 | 20261006-002027-chrono-2FYKPJ#41 | Read tabs: Popular, Beginners Guide (list + Why did I lose a life), Gameplay (exit, restart articles), Failure & Revive (list), Items (list + more hints: a few free hints for new players, reward video when out, no timer or daily refill), Settings, Ad Issues (many ads: no ad removal offered), Notifications, Privacy, Updates, Feedbacks, About (tab lists only). Nothing new in the feature map: no daily, no ad removal, no skins. Exit article: back arrow keeps in-level progress (matches exp-exit-app-board). Restart article says the settings panel INSIDE a level has a Restart option that clears progress (Home settings lacks it): to be checked in a level. |
