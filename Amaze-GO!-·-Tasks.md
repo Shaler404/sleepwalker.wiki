@@ -1,18 +1,18 @@
-*Live: generated from the newest sessions on chrono at 2026-10-06 09:50. The reviewed copy in the repository ([`wiki/com.oakever.arrows/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.arrows/tasks.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-06 12:07. The reviewed copy in the repository ([`wiki/com.oakever.arrows/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.arrows/tasks.md)) comes with the nightly dream.*
 
 # Tasks: Amaze GO!
 
-Status: **▶️ active** — ready now: 30
+Status: **▶️ active** — ready now: 27
 
 Mode: **goals** — work through the session goals in order; play levels only as far as an unlock or experiment goal needs; register anything new you notice as a feature or a goal, do not pursue it now
 
-Progress reached: **level 21** · last new feature found at: **level 17 continue-ad test**
+Progress reached: **level 24** · last new feature found at: **level 17 continue-ad test**
 
-Goals: unlock 1, experiment 27 · maps: ? — 8 new
+Goals: unlock 1, experiment 26 · maps: ? — 8 new
 
-Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Amaze-GO!-·-How-to-play)): **arrows-escape** — mastered, solver, levels won 24, typical 4.5 min; **worms-escape** — studying, solver, levels won 1, typical 4.5 min
+Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Amaze-GO!-·-How-to-play)): **arrows-escape** — mastered, solver, levels won 26, typical 4.3 min; **worms-escape** — studying, solver, levels won 1, typical 4.5 min
 
-Google Play version: **1.32.0** (checked 2026-10-06 04:09:20) · analyzed version: **1.33.0** · FTUE from a fresh install: **never**
+Google Play version: **1.32.0** (checked 2026-10-06 10:09:39) · analyzed version: **1.33.0** · FTUE from a fresh install: **never**
 
 Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.arrows/research.yaml) by `sw.py render`; do not edit by hand. Feature map: [features.md](Amaze-GO!-·-Features).
 
@@ -26,7 +26,6 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Daily Streak: find what a missed day does to the streak (reset, a save offer and its price) | experiment | [Daily Streak](Amaze-GO!-·-Daily-Streak) | knowledge gap |  |
 | Find whether the hint bulb appears on Normal levels after Hard level 5 (level 6) and whether a used hint changes the win screen | experiment | [Hint (bulb button in the level HUD)](Amaze-GO!-·-Hint-bulb-button-in-the-level-HUD) | knowledge gap |  |
 | Find whether using hints lowers the win result (stars, title, score) against a win without hints | experiment | [Hint (bulb button in the level HUD)](Amaze-GO!-·-Hint-bulb-button-in-the-level-HUD) | knowledge gap |  |
-| Hard levels: does a tap on a red (already blocked) arrow cost a drop or do nothing? | experiment | [Drops (mistake allowance in the level HUD)](Amaze-GO!-·-Drops-mistake-allowance-in-the-level-HUD) | knowledge gap | 20261003-233756-chrono-2FYKPJ#20 changed nothing |
 | Find whether Daily Streak resets every Monday (calendar week) or only on a missed day | experiment | [Daily Streak](Amaze-GO!-·-Daily-Streak) | knowledge gap |  |
 | Find when the Rate Us popup comes back after wins (every N wins, once per day, or never after one dismissal) | experiment | [Rate Us](Amaze-GO!-·-Rate-Us) | knowledge gap |  |
 | Find whether win stars drop with the level time: 2 stars on a win with no mistake and no hint | experiment | [Hard level (purple, larger zoomable board)](Amaze-GO!-·-Hard-level-purple,-larger-zoomable-board) | knowledge gap |  |
@@ -42,14 +41,12 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Adapt the arrows solver to the Countryside Caper worm boards (beads, eyed heads, tapered tails; L2 is ~28x28 and zooms out to fit after a resume) | experiment | [Event Countryside Capers](Amaze-GO!-·-Event-Countryside-Capers) | knowledge gap |  |
 | arrows solver: chain-like boards (Hard L18, 58 arrows with 1 free each) cost one session step per arrow; find a safe way to tap more per round (e.g. re-read between taps inside one solve step) so a Super Hard board fits a 140-step session | experiment | Super Hard level (red, level 20) | knowledge gap |  |
 | Find whether a win reached after a rewarded or free Continue is saved (L17 of 20261005-233140 was lost) | experiment | [Level (arrows-escape board)](Amaze-GO!-·-Level-arrows-escape-board) | knowledge gap |  |
-| Daily Challenge: lose a past-day board on purpose (3 blocked taps) and record Out of Lives, Continue/Restart offers, whether the day stays playable | experiment | [Daily Challenge](Amaze-GO!-·-Daily-Challenge) | knowledge gap |  |
 | Daily Challenge: tap a day that already has a medal (Oct 6): can it be replayed, and does a replay change anything | experiment | [Daily Challenge](Amaze-GO!-·-Daily-Challenge) | knowledge gap |  |
 | Super Hard comes every 5th level from 20 (20, 25, 30)? L25 is red on the path | experiment | Super Hard level (red, level 20) | knowledge gap |  |
 | Daily Challenge wins give no league points (Home card 34th before and after two daily wins) | experiment | [Daily Challenge](Amaze-GO!-·-Daily-Challenge) | knowledge gap |  |
-| arrows solver: chained rounds with re-taps lose exactly one drop per board (3 of 3 boards); find the tap that costs it and fix it so chained rounds lose no drop | check | [Level (arrows-escape board)](Amaze-GO!-·-Level-arrows-escape-board) | from the game |  |
 | Daily Challenge: what earns a month's trophy (all days of the month, or a part) and what it gives besides the gold look | experiment | [Daily Challenge](Amaze-GO!-·-Daily-Challenge) | knowledge gap |  |
 | Find what the third win star needs: Normal L21 won in 02:14 with 0 mistakes, 0 hints, 100% got 2 stars | experiment | [Level (arrows-escape board)](Amaze-GO!-·-Level-arrows-escape-board) | knowledge gap |  |
-| arrows solver: the half-pitch fix reads dense Hard L22 on the phone (no 'misread components, heads 0') and wins it | check | [Hard level (purple, larger zoomable board)](Amaze-GO!-·-Hard-level-purple,-larger-zoomable-board) | from the game |  |
+| Daily Challenge: does a left past day resume its board (cleared arrows and drops kept) through the calendar's Continue and progress ring? | experiment | [Daily Challenge](Amaze-GO!-·-Daily-Challenge) | knowledge gap |  |
 
 ## Waiting
 
@@ -72,6 +69,10 @@ The agent cannot do these tasks until it is given a suitable phone.
 
 | Task | Closed | By | Note |
 |---|---|---|---|
+| Hard levels: does a tap on a red (already blocked) arrow cost a drop or do nothing? | 2026-10-06 12:07:25 | 20261006-114946-chrono-2FYKPJ#36 | A tap on an arrow that is already red costs nothing: Oct 4 daily, 2 drops before and after the re-tap (shots 47, 48), next blocked arrow took a drop (shot 49). Seen on a daily board; Hard boards run the same arrows-escape rules and 20261003-233756#20 on Hard also changed nothing |
+| Daily Challenge: lose a past-day board on purpose (3 blocked taps) and record Out of Lives, Continue/Restart offers, whether the day stays playable | 2026-10-06 12:02:36 | 20261006-114946-chrono-2FYKPJ#41 | Oct 4 past day: 3 blocked taps (a 2nd tap on an already red arrow cost no drop) -> Out of Lives (Continue with an ad icon for 3 more lives, Restart). Restart -> interstitial (Trivia ad, opened the Play Store by itself; launch returned) -> same board, 3 drops. Back to the calendar: Oct 4 unmedalled, progress ring, button Continue instead of Start, medals 2/31. Day stays replayable. |
+| arrows solver: chained rounds with re-taps lose exactly one drop per board (3 of 3 boards); find the tap that costs it and fix it so chained rounds lose no drop | 2026-10-06 11:57:51 | 20261006-114946-chrono-2FYKPJ#31 | Fixed by the lab 2026-10-06 (6) change (no re-taps; each arrow tapped once on the arrow; chain budget drops-1). Three boards in a row with chained rounds and 0 drops lost: L21 (20261006-093640, 18 chained rounds), Hard L22 (this session: 21 rounds, 131 moves, up to 9 chained per round, No Mistakes! 3 stars) and L23 (5 rounds, 2-3 chained each, Lightning Fast! 0 mistakes). No DROP LOST note in any round. |
+| arrows solver: the half-pitch fix reads dense Hard L22 on the phone (no 'misread components, heads 0') and wins it | 2026-10-06 11:55:06 | 20261006-114946-chrono-2FYKPJ#21 | Round 1 on the phone read 138 arrows (frame A1560, heads 138, 15 free), board box 3..39 x 11..53, clearable; Hard L22 won in 21 rounds / 131 moves, 0 drops lost, No Mistakes! 3 stars, 03:29, score 961 (shot 27). |
 | Study Red level node (level 20): open it, walk its screens and tabs, verify its cases | 2026-10-06 07:00:34 | 20261006-064018-chrono-2FYKPJ#124 | Won Super Hard L20 by the solver (130 arrows, 38 rounds, 04:11, 3 stars, score 1597, 1 drop lost after the first chained round). Red win card 'Unstoppable Today!', league +4 as any win, interstitial after. L25 red on the path (exp-super-hard-every-5 set). Loss/retry/restart/exit cases stay in outcomes-super-hard-level (now needs L25 or a sacrificed board). |
 | Study Daily Challenge: play today's board, try a past day (1-5), open the trophy button, record medal and reward | 2026-10-06 06:54:26 | 20261006-064018-chrono-2FYKPJ#82 | Played today Oct 6 (won, 04:44, score 997, gold medal, 1/31) and past day Oct 5 (free, won 03:14, 2/31); Trophy Room = monthly trophies 2026/2025, tap opens month calendar; past months fully playable; only reward is the medal toward the month trophy; interstitial after each win. Left: next-day renew, loss case, medal-day replay (tasks set) |
 | Why was the L17 win of 20261005-233140 not saved? Hypothesis: the session ended on the win card or its interstitial before the game wrote progress | 2026-10-06 04:35:54 | 20261006-041006-chrono-2FYKPJ#127 | The L19 win was left on its playable interstitial, then the app was force-restarted without reaching Home: Home showed Super Hard Level 20, so the win was kept. A win left on its card or interstitial is saved. The L17 win of 233140 came after a rewarded Continue: see exp-continue-win-saved |
@@ -118,7 +119,3 @@ The agent cannot do these tasks until it is given a suitable phone.
 | Drops: find what a blocked-arrow tap costs and what happens at zero drops | 2026-10-03 23:45:50 | 20261003-233756-chrono-2FYKPJ#4 | Each blocked tap costs one drop; at 0 the Out of Lives popup: Continue Free (+3 lives, keeps board) or Restart; registered as level outcome out-of-lives |
 | Hint bulb: tap it once on a Hard level and record what it shows, its count or price, and what it offers at zero | 2026-10-03 23:45:50 | 20261003-233756-chrono-2FYKPJ#10 | Bulb pans the view to one free arrow drawn green; tapping it removes it, no mistake; no counter or price over 8 uses |
 | Win Normal levels 6-10 (needs L5 Hard won first) (cancelled) | 2026-10-03 23:45:50 | 20261003-233756-chrono-2FYKPJ#24 | duplicate of study-level (play levels 3-10); progress is gated by study-hard-level / solver-hard-arrows |
-| Study Daily Streak screen | 2026-10-03 23:37:18 | 20261003-233532-chrono-2FYKPJ#10 | Popup via home badge: description, Current/Best Record, OK. No rewards/milestones visible at streak 1; next-day increment is in exp-streak-next-day |
-| Study Drops (mistake allowance in the level HUD): open it, walk its screens and tabs, verify its cases | 2026-10-03 23:37:18 | 20261003-233532-chrono-2FYKPJ#10 | 3 drops in level HUD, not tappable (no popup, verified). Blocked tap costs 1 drop (earlier session L3/L4, arrow flashes red). Drops follow the theme colour. Loss at 0 drops left to exp-drops. |
-| Study the theme picker: tap the palette icon in the level HUD, record every theme, which are locked and their condition, equip one and set it back | 2026-10-03 23:36:35 | 20261003-233532-chrono-2FYKPJ#5 | 3 themes: default cream, Eye Comfort green, Dark; none locked; applies instantly to board/HUD; equipped each, restored default; persists across levels unknown |
-| Purple level nodes 5 and 8 on win path: what are they? | 2026-10-03 23:30:27 | 20261003-232357-chrono-2FYKPJ#21 | Purple nodes are Hard levels: level 5 opens labelled 'Hard' with a larger zoomable board and a hint bulb; home Play turns purple 'Hard Level 5'. Recorded as feature hard-level. |
