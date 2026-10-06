@@ -1,18 +1,18 @@
-*Live: generated from the newest sessions on chrono at 2026-10-06 09:05. The reviewed copy in the repository ([`wiki/com.block.juggle/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.block.juggle/tasks.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-06 11:22. The reviewed copy in the repository ([`wiki/com.block.juggle/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.block.juggle/tasks.md)) comes with the nightly dream.*
 
 # Tasks: Block Blast!
 
-Status: **▶️ active** — ready now: 27
+Status: **▶️ active** — ready now: 28
 
 Mode: **goals** — work through the session goals in order; play levels only as far as an unlock or experiment goal needs; register anything new you notice as a feature or a goal, do not pursue it now
 
-Progress reached: **water sort L7** · last new feature found at: **adventure L4**
+Progress reached: **water sort L7** · last new feature found at: **water sort L7**
 
-Goals: study 1, experiment 28 · maps: classic best 327 — 16 new
+Goals: study 2, experiment 28 · maps: classic best 327 — 16 new
 
 Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Block-Blast!-·-How-to-play)): **classic** — studying, solver, levels won 0; **adventure** — mastered, solver, levels won 5, typical 3.1 min; **fruit-merge** — studying, heuristic, levels won 0; **mahjong-mg** — studying, manual, levels won 1, typical 1.9 min; **one-line** — studying, solver, levels won 0; **onet** — studying, solver, levels won 0; **sudoku** — studying, solver, levels won 1; **water-sort** — mastered, solver, levels won 6, typical 1.0 min
 
-Google Play version: **10.8.0** (checked 2026-10-06 04:09:20) · analyzed version: **10.8.1** · FTUE from a fresh install: **never**
+Google Play version: **10.8.0** (checked 2026-10-06 10:09:39) · analyzed version: **10.8.1** · FTUE from a fresh install: **never**
 
 Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.block.juggle/research.yaml) by `sw.py render`; do not edit by hand. Feature map: [features.md](Block-Blast!-·-Features).
 
@@ -23,19 +23,17 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | What makes the grey Default Skin button in Settings active (other skins)? | experiment | [Skins (Default Skin button)](Block-Blast!-·-Skins-Default-Skin-button) | knowledge gap |  |
 | What the red vibration badge on the gear means and when it clears | experiment | [Settings](Block-Blast!-·-Settings) | knowledge gap |  |
 | What the green dot ring around the classic board means (seen from score ~319 of the first game) | experiment | [Classic mode (endless 8x8)](Block-Blast!-·-Classic-mode-endless-8x8) | knowledge gap | dream: frames show the ring absent at 187 (193423 shot 24) and present at 223 (shot 25) while the best was already 124, so 'ring = new best' is unlikely; test a threshold near 200 |
-| Is a revive / second chance offered at game over in later games? | experiment | [Classic mode (endless 8x8)](Block-Blast!-·-Classic-mode-endless-8x8) | knowledge gap |  |
-| How often the game-over interstitial plays | experiment | [Interstitial ad during classic play](Block-Blast!-·-Interstitial-ad-during-classic-play) | knowledge gap |  |
 | Look for daily rewards, a daily challenge or a timed event after day 1 | experiment |  | knowledge gap |  |
 | Look for a shop, a no-ads purchase or any offer popup | experiment |  | knowledge gap |  |
-| Run each outcome once under Consecutive Daily Victories: Leaving the app mid-game | experiment | [Consecutive Daily Victories](Block-Blast!-·-Consecutive-Daily-Victories) | knowledge gap |  |
-| Run each outcome once under Adventure diamond-collection levels: Leaving the app mid-game | experiment | [Adventure diamond-collection levels](Block-Blast!-·-Adventure-diamond-collection-levels) | knowledge gap |  |
-| Run each outcome once under Adventure Consecutive Victories (win streak): Leaving the app mid-game | experiment | [Adventure Consecutive Victories (win streak)](Block-Blast!-·-Adventure-Consecutive-Victories-win-streak) | knowledge gap |  |
+| Run each outcome once under Consecutive Daily Victories: Leaving the app mid-game keeps the game | experiment | [Consecutive Daily Victories](Block-Blast!-·-Consecutive-Daily-Victories) | knowledge gap |  |
+| Run each outcome once under Adventure diamond-collection levels: Leaving the app mid-game keeps the game | experiment | [Adventure diamond-collection levels](Block-Blast!-·-Adventure-diamond-collection-levels) | knowledge gap |  |
+| Run each outcome once under Adventure Consecutive Victories (win streak): Leaving the app mid-game keeps the game | experiment | [Adventure Consecutive Victories (win streak)](Block-Blast!-·-Adventure-Consecutive-Victories-win-streak) | knowledge gap |  |
 | Win 2-3 Adventure levels in a row and watch the Consecutive Victories panel: does anything pay at x2, x3? | experiment | [Adventure Consecutive Victories (win streak)](Block-Blast!-·-Adventure-Consecutive-Victories-win-streak) | knowledge gap |  |
 | How often an interstitial follows an Adventure result: seen after the L2 retry win (not after L1, the L2 loss or L3) | experiment | [Adventure mode](Block-Blast!-·-Adventure-mode) | knowledge gap |  |
 | Classic: press Back with score > 0, then Classic: is the game in progress kept? Also leave the app mid-game and launch | experiment | [Classic mode (endless 8x8)](Block-Blast!-·-Classic-mode-endless-8x8) | knowledge gap |  |
 | Adventure: tap Retry on the loss panel and Next Level on the win panel; gear > Replay inside a level | experiment | [Adventure mode](Block-Blast!-·-Adventure-mode) | knowledge gap |  |
 | Play Adventure levels 5-12 and record which have gem goals | experiment | [Adventure diamond-collection levels](Block-Blast!-·-Adventure-diamond-collection-levels) | knowledge gap |  |
-| Run each outcome once under Adventure hard levels (Next Hard Level): Settings gear > Replay, No Space Left, Back key mid-game opens the home menu with no confirmation; whether the game in progress is kept is NOT verified, Leaving the app mid-game | experiment | Adventure hard levels (Next Hard Level) | knowledge gap |  |
+| Run each outcome once under Adventure hard levels (Next Hard Level): Settings gear > Replay, No Space Left, Back key mid-game opens the home menu with no confirmation; whether the game in progress is kept is NOT verified, Leaving the app mid-game keeps the game | experiment | Adventure hard levels (Next Hard Level) | knowledge gap |  |
 | Lose Adventure hard level once (replay L5 or next hard) to see its fail screen and cost | experiment | Adventure hard levels (Next Hard Level) | knowledge gap |  |
 | Record which Adventure levels L6-L15 are hard (purple Next Hard Level on the previous win) | experiment | Adventure hard levels (Next Hard Level) | knowledge gap |  |
 | Find whether Fruit Merge has a win: is making a watermelon an end screen or is the jar endless | experiment | [Mini-game: Fruit Merge](Block-Blast!-·-Mini-game-Fruit-Merge) | knowledge gap |  |
@@ -47,12 +45,15 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Tic Tac Toe: win a real round against the robot and record the win screen and whether the 0 VS 0 scoreboard changes | experiment | [Mini-game: Tic Tac Toe](Block-Blast!-·-Mini-game-Tic-Tac-Toe) | knowledge gap |  |
 | Water Sort: spend the add-tube and hint stocks to 0 and record what tapping them at 0 offers (video, coins, nothing) and what No Thanks on Use Item does | experiment | [Mini-game: Water Sort](Block-Blast!-·-Mini-game-Water-Sort) | knowledge gap |  |
 | Water Sort: check a later level (L15+) for 1 empty tube or more colours, BFS it for a stuck state and record the loss screen if one exists | experiment | [Mini-game: Water Sort](Block-Blast!-·-Mini-game-Water-Sort) | knowledge gap |  |
+| Classic interstitial cooldown: measured from the ad's start (~5 min) or from its close (~2-3 min)? | experiment | [Interstitial ad during classic play](Block-Blast!-·-Interstitial-ad-during-classic-play) | knowledge gap |  |
+| When does the Rating popup come up (first seen after the 6th game over of a session, 2239 points)? | experiment | Rating prompt (rate us) | knowledge gap |  |
+| Study Rating prompt (rate us): open it, walk its screens and tabs, verify its cases | study | Rating prompt (rate us) | external |  |
 
 ## Waiting
 
 | Task | Not before | Kind | Feature |
 |---|---|---|---|
-| After a day with no Adventure win, read the Consecutive Daily Victories counter: does a missed day reset it to x0 (and is a save offered)? | 2026-10-06 10:00:00 | daily | [Consecutive Daily Victories](Block-Blast!-·-Consecutive-Daily-Victories) |
+| Missed-day check: on Oct 7 or later read the Consecutive Daily Victories counter after a day (Oct 6) with NO Adventure win; do not win Adventure before reading it | 2026-10-07 09:00:00 | daily | [Consecutive Daily Victories](Block-Blast!-·-Consecutive-Daily-Victories) |
 
 ## Needs a human
 
@@ -67,6 +68,9 @@ The agent cannot do these tasks until it is given a suitable phone.
 
 | Task | Closed | By | Note |
 |---|---|---|---|
+| Is a revive / second chance offered at game over in later games? | 2026-10-06 11:21:39 | 20261006-105231-chrono-2FYKPJ#49 | No revive or continue offer at game over: 6 classic game overs this session went No Space Left -> (interstitial on 4) -> result screen with only Play (shots 21, 46, 60, 85); with the earlier game overs none has ever offered a second chance |
+| How often the game-over interstitial plays | 2026-10-06 11:17:26 | 20261006-105231-chrono-2FYKPJ#51 | 6 classic game overs this session (gameover-mode BLOCK, 1-3 min each), 4 interstitials, all at game over, none mid-game. Session minutes: G1 over 1.4 ad; G2 5.9 none (4.5 min after the previous ad began, 1.1 after it closed); G3 7.7 ad (6.3 / 2.9); G4 12.7 none (4.7 / 1.7); G5 14.7 ad (6.8 / 3.7); G6 ~20.2 ad (5.5 / 3.7). Not every game over and not every second one (G5 and G6 both had one): a time cooldown, about 5 min from the previous ad's start (or 2-3 min from its close). No ad on Play/new game. The result screen title rotates (Your Best is Next, Your High Score is Calling!, Unbeaten? Try Again!, Just One More!). Ads auto-opened a Play Store sheet twice (closed by its X) and two playable end cards had no X and ignored Back: restart was needed (game over and best were kept). |
+| After a day with no Adventure win, read the Consecutive Daily Victories counter: does a missed day reset it to x0 (and is a save offered)? (cancelled) | 2026-10-06 10:53:23 | 20261006-105231-chrono-2FYKPJ#0 | Premature: on Oct 6 the counter is x3 with a grey check (last win Oct 5, shot 2), no full day missed yet; moved to daily-victories-missed-day-2 at 2026-10-07 |
 | Water Sort: find a loss/stuck state, restart, and limits (later levels with fewer empty tubes; leave with back arrow) | 2026-10-06 08:48:20 | 20261006-084209-chrono-2FYKPJ#18 | L4-L7 played (L4 resumed mid-board, L5 4 colours, L6 3 colours, L7 4 colours; all with 2 empty tubes + locked add tube). BFS over every reachable state of L4, L5 and L7 found no stuck state: no loss can be reached by pouring; the only loss is Restart (counted as a Loss). Back arrow leaves at once to More Games over the classic board. New: L6 win played a store-header interstitial. chk-loss stays open; later levels in task ws-loss-later |
 | Find how to close the Royal Match interstitial with a store header without opening Google Play | 2026-10-06 08:47:34 | 20261006-084209-chrono-2FYKPJ#17 | Royal Kingdom store-header interstitial after the Water Sort L6 win (step 16-17): waited about 35 s without tapping, the video turned into a PLAY NOW end card with the >| icon and no X; one Back key closed it and returned to the game (Level 7), Google Play never opened |
 | Study First-launch tutorial board: open it, walk its screens and tabs, verify its cases | 2026-10-06 03:34:28 | 20261006-032721-chrono-2FYKPJ#47 | Tutorial board appears only on a fresh install and cannot be opened on this progressed phone; chk-skip stays open under existing tutorial-skip (requires fresh). |
