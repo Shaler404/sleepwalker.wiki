@@ -1,8 +1,8 @@
-*Live: generated from the newest sessions on chrono at 2026-10-06 03:36. The reviewed copy in the repository ([`wiki/com.block.juggle/features.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.block.juggle/features.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-06 05:46. The reviewed copy in the repository ([`wiki/com.block.juggle/features.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.block.juggle/features.md)) comes with the nightly dream.*
 
 # Features: Block Blast!
 
-Version: **10.8.1** · features: **23**, documented: **14** · cases closed: **186 / 209** · all sections found: **no**
+Version: **10.8.1** · features: **23**, documented: **14** · cases closed: **189 / 211** · all sections found: **no**
 
 Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.block.juggle/research.yaml) by `sw.py render`. Tasks: [tasks.md](Block-Blast!-·-Tasks).
 
@@ -17,7 +17,7 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | [Mini-game: One Line](Block-Blast!-·-Mini-game-One-Line) |  | 🛠 in progress | 8 / 8 |  |  |
 | [Mini-game: Tic Tac Toe](Block-Blast!-·-Mini-game-Tic-Tac-Toe) |  | ✅ documented | 8 / 8 | Tic Tac Toe: win a real round against the robot and record the win screen and whether the 0 VS 0 scoreboard changes | 10.8.1 |
 | [Mini-game: Fruit Merge](Block-Blast!-·-Mini-game-Fruit-Merge) |  | 🛠 in progress | 8 / 9 | Find whether Fruit Merge has a win: is making a watermelon an end screen or is the jar endless |  |
-| [Mini-game: Water Sort](Block-Blast!-·-Mini-game-Water-Sort) |  | 🛠 in progress | 6 / 8 | Water Sort: find a loss/stuck state, restart, and limits (later levels with fewer empty tubes; leave with back arrow) |  |
+| [Mini-game: Water Sort](Block-Blast!-·-Mini-game-Water-Sort) |  | 🛠 in progress | 9 / 10 | Water Sort: find a loss/stuck state, restart, and limits (later levels with fewer empty tubes; leave with back arrow); Water Sort: spend the add-tube and hint stocks to 0 and record what tapping them at 0 offers (video, coins, nothing) and what No Thanks on Use Item does |  |
 | [Mini-game: Onet](Block-Blast!-·-Mini-game-Onet) |  | 🛠 in progress | 7 / 9 | See Onet win screen (after the post-win ad; the ad froze twice) and whether any loss exists; Onet: find when the greyed freeze-time tool becomes usable (timed levels or a level number) |  |
 | [Mini-game: Mahjong](Block-Blast!-·-Mini-game-Mahjong) |  | ✅ documented | 9 / 9 |  | 10.8.1 |
 | [Mini-game: Sudoku](Block-Blast!-·-Mini-game-Sudoku) |  | ✅ documented | 9 / 9 | Sudoku: tap Yes on the leave dialog in L2, reopen Sudoku from More Games and record whether L2 resumes with its filled cells and timer or starts fresh | 10.8.1 |

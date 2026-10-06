@@ -1,18 +1,18 @@
-*Live: generated from the newest sessions on chrono at 2026-10-06 03:36. The reviewed copy in the repository ([`wiki/com.block.juggle/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.block.juggle/tasks.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-06 05:46. The reviewed copy in the repository ([`wiki/com.block.juggle/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.block.juggle/tasks.md)) comes with the nightly dream.*
 
 # Tasks: Block Blast!
 
-Status: **▶️ active** — ready now: 27
+Status: **▶️ active** — ready now: 28
 
 Mode: **goals** — work through the session goals in order; play levels only as far as an unlock or experiment goal needs; register anything new you notice as a feature or a goal, do not pursue it now
 
-Progress reached: **Water Sort L2** · last new feature found at: **adventure L4**
+Progress reached: **water sort L3 retry** · last new feature found at: **adventure L4**
 
-Goals: study 2, experiment 27 · maps: classic best 327 — 16 new
+Goals: study 2, experiment 28 · maps: classic best 327 — 16 new
 
-Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Block-Blast!-·-How-to-play)): **classic** — studying, solver, levels won 0; **adventure** — mastered, solver, levels won 5, typical 3.1 min; **fruit-merge** — studying, heuristic, levels won 0; **mahjong-mg** — studying, manual, levels won 1, typical 1.9 min; **one-line** — studying, solver, levels won 0; **onet** — studying, solver, levels won 0; **sudoku** — studying, solver, levels won 1; **water-sort** — studying, solver, levels won 1, typical 1.0 min
+Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Block-Blast!-·-How-to-play)): **classic** — studying, solver, levels won 0; **adventure** — mastered, solver, levels won 5, typical 3.1 min; **fruit-merge** — studying, heuristic, levels won 0; **mahjong-mg** — studying, manual, levels won 1, typical 1.9 min; **one-line** — studying, solver, levels won 0; **onet** — studying, solver, levels won 0; **sudoku** — studying, solver, levels won 1; **water-sort** — mastered, solver, levels won 3, typical 0.9 min
 
-Google Play version: **10.8.0** (checked 2026-10-05 22:05:43) · analyzed version: **10.8.1** · FTUE from a fresh install: **never**
+Google Play version: **10.8.0** (checked 2026-10-06 04:09:20) · analyzed version: **10.8.1** · FTUE from a fresh install: **never**
 
 Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.block.juggle/research.yaml) by `sw.py render`; do not edit by hand. Feature map: [features.md](Block-Blast!-·-Features).
 
@@ -47,6 +47,7 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Sudoku: tap Yes on the leave dialog in L2, reopen Sudoku from More Games and record whether L2 resumes with its filled cells and timer or starts fresh | experiment | [Mini-game: Sudoku](Block-Blast!-·-Mini-game-Sudoku) | knowledge gap |  |
 | Water Sort: find a loss/stuck state, restart, and limits (later levels with fewer empty tubes; leave with back arrow) | study | [Mini-game: Water Sort](Block-Blast!-·-Mini-game-Water-Sort) | knowledge gap |  |
 | Tic Tac Toe: win a real round against the robot and record the win screen and whether the 0 VS 0 scoreboard changes | experiment | [Mini-game: Tic Tac Toe](Block-Blast!-·-Mini-game-Tic-Tac-Toe) | knowledge gap |  |
+| Water Sort: spend the add-tube and hint stocks to 0 and record what tapping them at 0 offers (video, coins, nothing) and what No Thanks on Use Item does | experiment | [Mini-game: Water Sort](Block-Blast!-·-Mini-game-Water-Sort) | knowledge gap |  |
 
 ## Waiting
 
