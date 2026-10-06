@@ -1,4 +1,4 @@
-*Live: generated from the newest sessions on chrono at 2026-10-06 11:22. The reviewed copy in the repository ([`wiki/com.block.juggle/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.block.juggle/tasks.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-06 11:38. The reviewed copy in the repository ([`wiki/com.block.juggle/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.block.juggle/tasks.md)) comes with the nightly dream.*
 
 # Tasks: Block Blast!
 
@@ -8,7 +8,7 @@ Mode: **goals** — work through the session goals in order; play levels only as
 
 Progress reached: **water sort L7** · last new feature found at: **water sort L7**
 
-Goals: study 2, experiment 28 · maps: classic best 327 — 16 new
+Goals: study 2, experiment 29 · maps: classic best 327 — 16 new
 
 Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Block-Blast!-·-How-to-play)): **classic** — studying, solver, levels won 0; **adventure** — mastered, solver, levels won 5, typical 3.1 min; **fruit-merge** — studying, heuristic, levels won 0; **mahjong-mg** — studying, manual, levels won 1, typical 1.9 min; **one-line** — studying, solver, levels won 0; **onet** — studying, solver, levels won 0; **sudoku** — studying, solver, levels won 1; **water-sort** — mastered, solver, levels won 6, typical 1.0 min
 
@@ -45,15 +45,16 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Tic Tac Toe: win a real round against the robot and record the win screen and whether the 0 VS 0 scoreboard changes | experiment | [Mini-game: Tic Tac Toe](Block-Blast!-·-Mini-game-Tic-Tac-Toe) | knowledge gap |  |
 | Water Sort: spend the add-tube and hint stocks to 0 and record what tapping them at 0 offers (video, coins, nothing) and what No Thanks on Use Item does | experiment | [Mini-game: Water Sort](Block-Blast!-·-Mini-game-Water-Sort) | knowledge gap |  |
 | Water Sort: check a later level (L15+) for 1 empty tube or more colours, BFS it for a stuck state and record the loss screen if one exists | experiment | [Mini-game: Water Sort](Block-Blast!-·-Mini-game-Water-Sort) | knowledge gap |  |
-| Classic interstitial cooldown: measured from the ad's start (~5 min) or from its close (~2-3 min)? | experiment | [Interstitial ad during classic play](Block-Blast!-·-Interstitial-ad-during-classic-play) | knowledge gap |  |
 | When does the Rating popup come up (first seen after the 6th game over of a session, 2239 points)? | experiment | Rating prompt (rate us) | knowledge gap |  |
 | Study Rating prompt (rate us): open it, walk its screens and tabs, verify its cases | study | Rating prompt (rate us) | external |  |
+| Classic interstitial cooldown: settled whether it counts from the ad's start (~5 min) or from its close / the app launch (~3 min), by one game over 3.2 min after a short ad's close | experiment | [Interstitial ad during classic play](Block-Blast!-·-Interstitial-ad-during-classic-play) | knowledge gap |  |
 
 ## Waiting
 
 | Task | Not before | Kind | Feature |
 |---|---|---|---|
-| Missed-day check: on Oct 7 or later read the Consecutive Daily Victories counter after a day (Oct 6) with NO Adventure win; do not win Adventure before reading it | 2026-10-07 09:00:00 | daily | [Consecutive Daily Victories](Block-Blast!-·-Consecutive-Daily-Victories) |
+| Consecutive Daily Victories: settled whether any classic game over or only a new classic best marks the day as won | 2026-10-07 00:05:00 | experiment | [Consecutive Daily Victories](Block-Blast!-·-Consecutive-Daily-Victories) |
+| Missed-day check: read the Consecutive Daily Victories counter the day after a full calendar day with no Classic game and no Adventure win | 2026-10-09 09:00:00 | daily | [Consecutive Daily Victories](Block-Blast!-·-Consecutive-Daily-Victories) |
 
 ## Needs a human
 
@@ -68,6 +69,8 @@ The agent cannot do these tasks until it is given a suitable phone.
 
 | Task | Closed | By | Note |
 |---|---|---|---|
+| Missed-day check: on Oct 7 or later read the Consecutive Daily Victories counter after a day (Oct 6) with NO Adventure win; do not win Adventure before reading it (cancelled) | 2026-10-06 11:37:34 | 20261006-111957-chrono-2FYKPJ#0 | Oct 6 is not a missed day: home showed x4 with a green check after session 105231 played only Classic, so a classic game counts as the day's victory (20261006-111957-chrono-2FYKPJ#0). Replaced by daily-victory-classic (what counts) and daily-victories-missed-day-3 (a full day with no Classic and no Adventure) |
+| Classic interstitial cooldown: measured from the ad's start (~5 min) or from its close (~2-3 min)? (cancelled) | 2026-10-06 11:37:33 | 20261006-111957-chrono-2FYKPJ#23 | The plan cannot work as written: it asks for an ad held open >2.5 min and then a game over 3 min after the close but under 5 min after the start, which needs an ad shorter than 2 min. Holding an ad open ~3.5 min also let the Samsung screen dim and blocked touches (20261006-111957-chrono-2FYKPJ#23). The 4 data points of this session are in ad-interstitial-classic case cooldown. Replaced by ad-cooldown-short-ad (short-ad design) |
 | Is a revive / second chance offered at game over in later games? | 2026-10-06 11:21:39 | 20261006-105231-chrono-2FYKPJ#49 | No revive or continue offer at game over: 6 classic game overs this session went No Space Left -> (interstitial on 4) -> result screen with only Play (shots 21, 46, 60, 85); with the earlier game overs none has ever offered a second chance |
 | How often the game-over interstitial plays | 2026-10-06 11:17:26 | 20261006-105231-chrono-2FYKPJ#51 | 6 classic game overs this session (gameover-mode BLOCK, 1-3 min each), 4 interstitials, all at game over, none mid-game. Session minutes: G1 over 1.4 ad; G2 5.9 none (4.5 min after the previous ad began, 1.1 after it closed); G3 7.7 ad (6.3 / 2.9); G4 12.7 none (4.7 / 1.7); G5 14.7 ad (6.8 / 3.7); G6 ~20.2 ad (5.5 / 3.7). Not every game over and not every second one (G5 and G6 both had one): a time cooldown, about 5 min from the previous ad's start (or 2-3 min from its close). No ad on Play/new game. The result screen title rotates (Your Best is Next, Your High Score is Calling!, Unbeaten? Try Again!, Just One More!). Ads auto-opened a Play Store sheet twice (closed by its X) and two playable end cards had no X and ignored Back: restart was needed (game over and best were kept). |
 | After a day with no Adventure win, read the Consecutive Daily Victories counter: does a missed day reset it to x0 (and is a save offered)? (cancelled) | 2026-10-06 10:53:23 | 20261006-105231-chrono-2FYKPJ#0 | Premature: on Oct 6 the counter is x3 with a grey check (last win Oct 5, shot 2), no full day missed yet; moved to daily-victories-missed-day-2 at 2026-10-07 |
