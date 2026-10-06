@@ -1,14 +1,14 @@
-*Live: generated from the newest sessions on chrono at 2026-10-06 00:21. The reviewed copy in the repository ([`wiki/com.vitastudio.mahjong/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.vitastudio.mahjong/tasks.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-06 02:34. The reviewed copy in the repository ([`wiki/com.vitastudio.mahjong/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.vitastudio.mahjong/tasks.md)) comes with the nightly dream.*
 
 # Tasks: Vita Mahjong
 
-Status: **▶️ active** — ready now: 31
+Status: **▶️ active** — ready now: 29
 
 Mode: **goals** — work through the session goals in order; play levels only as far as an unlock or experiment goal needs; register anything new you notice as a feature or a goal, do not pursue it now
 
 Progress reached: **level 21 (Hard L20 won)** · last new feature found at: **level 21 (Hard L20 won)**
 
-Goals: study 10, unlock 1, experiment 20 · maps: level 19 (restored by Sync Data) — 11 new
+Goals: study 7, unlock 1, experiment 21 · maps: level 19 (restored by Sync Data) — 11 new
 
 Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Vita-Mahjong-·-How-to-play)): **core-match** — broken, solver, levels won 2, typical 16.2 min
 
@@ -22,14 +22,11 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 |---|---|---|---|---|
 | What Auto Complete does at the end of a level | experiment | [Auto Complete](Vita-Mahjong-·-Auto-Complete) | knowledge gap |  |
 | Unlock Name colors: 8 achievement points for color 2 | unlock | [Name colors](Vita-Mahjong-·-Name-colors) | knowledge gap | the lock seen on screen (feature --locked) |
-| Run each outcome once under Hard level: Restart in the Out of space window, Force-stop after one pair cleared (IQ 40.4) | experiment | [Hard level](Vita-Mahjong-·-Hard-level) | knowledge gap |  |
+| Run each outcome once under Hard level: Restart in the Out of space window, Force-stop after one pair cleared (IQ 40.4), Restart row in the in-level Options | experiment | [Hard level](Vita-Mahjong-·-Hard-level) | knowledge gap |  |
 | Which home buttons appear as levels go up (shop, daily, events)? | experiment | [Home screen](Vita-Mahjong-·-Home-screen) | knowledge gap |  |
-| Study Loading screen: open it, walk its screens and tabs, verify its cases | study | [Loading screen](Vita-Mahjong-·-Loading-screen) | external |  |
 | Study Profile: open it, walk its screens and tabs, verify its cases | study | [Profile](Vita-Mahjong-·-Profile) | external |  |
-| Study Level avatar frames: open it, walk its screens and tabs, verify its cases | study | [Level avatar frames](Vita-Mahjong-·-Level-avatar-frames) | external |  |
 | Study Theme (tiles and background): open it, walk its screens and tabs, verify its cases | study | [Theme (tiles and background)](Vita-Mahjong-·-Theme-tiles-and-background) | external |  |
 | Study Settings: open it, walk its screens and tabs, verify its cases | study | [Settings](Vita-Mahjong-·-Settings) | external |  |
-| Study In-level Options: open it, walk its screens and tabs, verify its cases | study | [In-level Options](Vita-Mahjong-·-In-level-Options) | external |  |
 | Study No Ads purchase: open it, walk its screens and tabs, verify its cases | study | [No Ads purchase](Vita-Mahjong-·-No-Ads-purchase) | external |  |
 | Tile set vs board: find whether the chosen tile set or the level decides the board's faces and face-down color | experiment | [Theme (tiles and background)](Vita-Mahjong-·-Theme-tiles-and-background) | knowledge gap |  |
 | Look for daily rewards or a daily challenge: open the game on a new day and check the home and launch popups | experiment | [Home screen](Vita-Mahjong-·-Home-screen) | knowledge gap |  |
@@ -39,7 +36,7 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Find why IQ bonus tiles appeared: tiles with a blue IQ+N banner (IQ+6, IQ+9 on L19, frames 6, 19); seen from level 8 in 20260930-225122 (IQ+10), first level not seen | experiment | IQ bonus tiles | knowledge gap |  |
 | Study IQ bonus tiles: match an IQ+N tile pair and record how much the IQ score grows | experiment | IQ bonus tiles | knowledge gap |  |
 | Find what Revive in the Out of space window costs (badge 5: a rewarded video or free revives) | experiment | [Tray mahjong level](Vita-Mahjong-·-Tray-mahjong-level) | knowledge gap |  |
-| Run each outcome once under Daily Victories streak: Restart in the Out of space window, Force-stop after one pair cleared (IQ 40.4) | experiment | Daily Victories streak | knowledge gap |  |
+| Run each outcome once under Daily Victories streak: Restart in the Out of space window, Force-stop after one pair cleared (IQ 40.4), Restart row in the in-level Options | experiment | Daily Victories streak | knowledge gap |  |
 | Daily Victories: see what the 10-day chest gives (a tap on the chest shows nothing) | experiment | Daily Victories streak | knowledge gap |  |
 | See what Shuffle and Undo offer at 0 (as Hint: a video for 2?) | experiment | [Boosters: Shuffle, Hint, Undo](Vita-Mahjong-·-Boosters-Shuffle,-Hint,-Undo) | knowledge gap |  |
 | Find why Picture tiles (framed art, zodiac, blank card) appeared: ordinary pairs among tile faces; framed art first noted on L12-L19 | experiment | Picture tiles (framed art, zodiac, blank card) | knowledge gap |  |
@@ -51,6 +48,7 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Rate Us prompt: after closing it with X, does it come back on later wins (which level)? | experiment | Rate us button | knowledge gap |  |
 | Study Notification prompt: open it, walk its screens and tabs, verify its cases | study | Notification prompt | external |  |
 | Find what the x2 league tag on a normal Level button means: win L21 and count the 福 league points it adds | experiment | [Leagues](Vita-Mahjong-·-Leagues) | knowledge gap |  |
+| Check Level 20 frame in Frame tab and Save of an equipped frame | experiment | [Level avatar frames](Vita-Mahjong-·-Level-avatar-frames) | knowledge gap |  |
 
 ## Waiting
 
@@ -73,6 +71,9 @@ The agent cannot do these tasks until it is given a suitable phone.
 
 | Task | Closed | By | Note |
 |---|---|---|---|
+| Study In-level Options: open it, walk its screens and tabs, verify its cases | 2026-10-06 02:31:48 | 20261006-022624-chrono-2FYKPJ#21 | all rows and toggles walked on L21; toggles restored ON |
+| Study Level avatar frames: open it, walk its screens and tabs, verify its cases | 2026-10-06 02:28:47 | 20261006-022624-chrono-2FYKPJ#6 | Profile Frame tab walked: Level section (10) and Default 6 colours, preview and X-discard verified; Save and L20 frame left as task |
+| Study Loading screen: open it, walk its screens and tabs, verify its cases | 2026-10-06 02:27:18 | 20261006-022624-chrono-2FYKPJ#0 | Loading screen re-verified on 3.40.1: green screen, tagline, bar with tile icon, Games Today and Playing Now counters; all cases were closed earlier, frame marked |
 | Study Hard level: open it, walk its screens and tabs, verify its cases | 2026-10-06 00:19:21 | 20261006-001538-chrono-2FYKPJ#13 | Hard L20 screens/cases were already marked earlier; chk-loss, retry, restart, exit-app, frequency need another Hard level (hard-l30 task, outcomes-hard-level). Today: L21 shows x2 tag but is a normal level |
 | Study IQ score: open it, walk its screens and tabs, verify its cases | 2026-10-06 00:18:59 | 20261006-001538-chrono-2FYKPJ#12 | IQ counter: tap does nothing, +1.9 for first pair on L21 (40 to 41.9); no tiers/rewards seen |
 | Study Leagues: open the home badge, mark the full board and the rewards per rank, promotion and relegation | 2026-10-06 00:17:57 | 20261006-001538-chrono-2FYKPJ#8 | Board, info pages, trophy carousel marked; end-of-period contents left to leagues-period-end |
