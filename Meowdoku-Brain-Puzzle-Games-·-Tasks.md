@@ -1,16 +1,16 @@
-*Live: generated from the newest sessions on chrono at 2026-10-06 04:46. The reviewed copy in the repository ([`wiki/com.oakever.meowdoku/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.meowdoku/tasks.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-06 07:19. The reviewed copy in the repository ([`wiki/com.oakever.meowdoku/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.meowdoku/tasks.md)) comes with the nightly dream.*
 
 # Tasks: Meowdoku: Brain Puzzle Games
 
-Status: **▶️ active** — ready now: 9
+Status: **▶️ active** — ready now: 7
 
 Mode: **cases** — all features are found: study goals and checks only; do not advance
 
 Progress reached: **level 139** · last new feature found at: **level 134**
 
-Goals: unlock 1, experiment 11 · maps: level 127 home — 6 new · search for features closed: Golden Fish (the last new entry) was played through at L138: its board, popup and win lead only back to the next main level, no new entry point; Home, Settings, Profile, leaderboard and daily walked earlier; the one lock (cat skins) has its unlock goal; no shop/IAP/no-ads/offer seen across L127-139; onboarding left to ftue
+Goals: unlock 1, experiment 9 · maps: level 127 home — 6 new · search for features closed: Golden Fish (the last new entry) was played through at L138: its board, popup and win lead only back to the next main level, no new entry point; Home, Settings, Profile, leaderboard and daily walked earlier; the one lock (cat skins) has its unlock goal; no shop/IAP/no-ads/offer seen across L127-139; onboarding left to ftue
 
-Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Meowdoku-Brain-Puzzle-Games-·-How-to-play)): **Cat placement on color regions (Queens-like)** — mastered, solver, levels won 16, typical 1.0 min
+Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Meowdoku-Brain-Puzzle-Games-·-How-to-play)): **Cat placement on color regions (Queens-like)** — mastered, solver, levels won 17, typical 1.0 min
 
 Google Play version: **1.18.0** (checked 2026-10-06 04:09:20) · analyzed version: **1.19.1** · FTUE from a fresh install: **never**
 
@@ -21,14 +21,12 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Task | Kind | Feature | Source | Note |
 |---|---|---|---|---|
 | Unlock Cat skins (7 locked): unknown: 7 locked silhouettes, tap shows no hint; Daily Challenge says a 3-fish clear unlocks a trial skin | unlock | [Cat skins (7 locked)](Meowdoku-Brain-Puzzle-Games-·-Cat-skins-7-locked) | knowledge gap | the lock seen on screen (feature --locked) |
-| Use the hint booster down to 0 and see what refills it: confirmed when the badge at 0 and its refill (video, timer, level win) are marked | experiment | [Hint booster (bulb)](Meowdoku-Brain-Puzzle-Games-·-Hint-booster-bulb) | knowledge gap |  |
-| Toggle Pattern Mode in the in-level settings once: confirmed when the board with Pattern Mode on is marked and the toggle is set back | experiment | [Main level (cat placement board)](Meowdoku-Brain-Puzzle-Games-·-Main-level-cat-placement-board) | knowledge gap |  |
 | What decides the score a placed cat gives (+576 on L128, +672 on L130)? | experiment | [Main level (cat placement board)](Meowdoku-Brain-Puzzle-Games-·-Main-level-cat-placement-board) | knowledge gap |  |
 | Daily Streak interrupted: try Restore (video) once and record the day-7 gift | experiment | [Daily Streak](Meowdoku-Brain-Puzzle-Games-·-Daily-Streak) | knowledge gap |  |
 | Find what the Daily Streak break popup counts: confirmed when the number in 'N days interrupted' is matched to the current streak, the best streak or the days lost | experiment | [Daily Streak](Meowdoku-Brain-Puzzle-Games-·-Daily-Streak) | knowledge gap |  |
 | What the Daily Streak day-7 gift gives | experiment | [Daily Streak](Meowdoku-Brain-Puzzle-Games-·-Daily-Streak) | knowledge gap |  |
-| Hearts on leaderboard rows: watch after a win what gives hearts and if tapping does anything | experiment | [Fish leaderboard](Meowdoku-Brain-Puzzle-Games-·-Fish-leaderboard) | knowledge gap |  |
 | Run each outcome once under Golden Fish bonus board: Out of fishes, Settings gear > Restart restarts the SAME board (same layout, cat bar order shuffled), cats cleared, score 0, hint count kept, no confirm, Back arrow in level goes straight Home, no confirm, may trigger interstitial, Android Back on Home opens Quit popup; X cancels | experiment | Golden Fish bonus board | knowledge gap |  |
+| Does a level win or a new day add hints: done when the hint badge before and after a won level (and at the first level of a new day) is marked | experiment | [Hint booster (bulb)](Meowdoku-Brain-Puzzle-Games-·-Hint-booster-bulb) | knowledge gap |  |
 
 ## Waiting
 
@@ -54,6 +52,10 @@ The agent cannot do these tasks until it is given a suitable phone.
 
 | Task | Closed | By | Note |
 |---|---|---|---|
+| Check hint count after next level win (does a win refill hints?) (cancelled) | 2026-10-06 07:19:12 | review-20261006 | duplicate of exp-hint-win-refill, which has a plan with a confirm/refute result and covers the new-day case |
+| Use the hint booster down to 0 and see what refills it: confirmed when the badge at 0 and its refill (video, timer, level win) are marked | 2026-10-06 07:16:34 | 20261006-071212-chrono-2FYKPJ#16 | 2 hints used via Apply; badge at 0 turns into green video icon; tapping it starts a rewarded ad (playable then store); after return badge shows 1 (+1 per ad). Win-based refill not checked: win screen did not change in this session (steps 8-14). |
+| Hearts on leaderboard rows: watch after a win what gives hearts and if tapping does anything | 2026-10-06 07:16:34 | 20261006-071212-chrono-2FYKPJ#16 | After win the leaderboard shows hearts per row (podium 17/0/4, rows 3/0/0) and toasts 'X loved your ... cheered for you' (incoming cheers). Tapping an outline heart on row 4 turned it solid red and 3->4; second tap no change (no toggle). Source of others' hearts: other players cheer; no reward seen (steps 15-16). |
+| Toggle Pattern Mode in the in-level settings once: confirmed when the board with Pattern Mode on is marked and the toggle is set back | 2026-10-06 07:13:35 | 20261006-071212-chrono-2FYKPJ#7 | Pattern Mode ON shows icons on each color region (yarn, bell, paw, grass, fish, bow, whiskers, sparkles, triangles, sprout); rules unchanged; toggled back OFF (step 6) |
 | Is the trial skin granted only for a 3-fish daily clear, and what happens when its 24h trial ends | 2026-10-06 04:45:02 | 20261006-044214-chrono-2FYKPJ#14 | Trial skin (bow cat) is in Profile > Skins with a 21:37 countdown at 04:5x 10-06, so the grant lasts 24h; earlier retry with 2 fish gave no new skin (prior session). Expiry behaviour needs time: follow-up daily-trial-skin-expiry set for 10-07 02:40. |
 | Leaderboard frames 5/15/30/50: verify they are given for top-N placement at period end | 2026-10-06 04:44:29 | 20261006-044214-chrono-2FYKPJ#11 | Profile > Frame at 04:4x on 10-06 after the period rollover: all five Leaderboard frames (1,5,15,30,50) still locked; the tooltips say first place only, so tier-by-rank is not supported but not disproved (our rank at period end unknown). |
 | Read the own condition of each Leaderboard frame (5, 15, 30, 50): done when each frame's tooltip is marked | 2026-10-06 04:44:29 | 20261006-044214-chrono-2FYKPJ#11 | Tapping locked frames 5, 30 and 50 (steps 4-11, frame 12) shows the same tooltip as rank 1: get first place in the challenge to get this frame, with GO. Texts name first place, not top-5/15/30/50; the numbers on the tags are unexplained. |
