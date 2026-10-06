@@ -1,16 +1,16 @@
-*Live: generated from the newest sessions on chrono at 2026-10-06 01:39. The reviewed copy in the repository ([`wiki/com.maroieqrwlk.unpin/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.maroieqrwlk.unpin/tasks.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-06 03:28. The reviewed copy in the repository ([`wiki/com.maroieqrwlk.unpin/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.maroieqrwlk.unpin/tasks.md)) comes with the nightly dream.*
 
 # Tasks: Pull the Pin
 
-Status: **▶️ active** — ready now: 41
+Status: **▶️ active** — ready now: 43
 
 Mode: **goals** — work through the session goals in order; play levels only as far as an unlock or experiment goal needs; register anything new you notice as a feature or a goal, do not pursue it now
 
 Progress reached: **level 21** · last new feature found at: **level 15**
 
-Goals: study 13, unlock 4, experiment 25 · maps: level 3 — 6 new
+Goals: study 13, unlock 4, experiment 27 · maps: level 3 — 6 new
 
-Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Pull-the-Pin-·-How-to-play)): **pin-pull** — mastered, solver, levels won 24, typical 1.0 min
+Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Pull-the-Pin-·-How-to-play)): **pin-pull** — broken, solver, levels won 24, typical 1.0 min
 
 Google Play version: **241.5.2** (checked 2026-10-05 22:05:43) · analyzed version: **241.5.2** · FTUE from a fresh install: **2026-10-03**
 
@@ -61,6 +61,8 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Sketchman reward scales with the cup share (71% -> IQ 122 / 179 coins, 0% -> IQ 50 / 0): check one more share to fit the formula | experiment | [Sketchman IQ Test](Pull-the-Pin-·-Sketchman-IQ-Test) | knowledge gap |  |
 | Find what a map puzzle-piece node gives: the node beside L21 vanished after the L20 win with no piece screen | experiment | [Puzzle piece collection](Pull-the-Pin-·-Puzzle-piece-collection) | knowledge gap |  |
 | Reach the stickman character node between L26 and L27 and see whether it opens a bonus level or vanishes as a mode marker | unlock | [Bonus levels (character node)](Pull-the-Pin-·-Bonus-levels-character-node) | knowledge gap | Before passing it, tap the node and mark; the two earlier character nodes (L16-17, L21-22) were mode markers; the next listed mode (Protect The Balloon) is at L30, so this one may be a real bonus level |
+| Win Challenge 1 (retry by video): route known to 3 moves left; avoid both triangle-tip rings | experiment | [Challenge](Pull-the-Pin-·-Challenge) | knowledge gap |  |
+| Does a Challenge win move You on the level race bar: record the bar position before and after the Challenge 1 win | experiment | [Level race](Pull-the-Pin-·-Level-race) | knowledge gap |  |
 
 ## Waiting
 
