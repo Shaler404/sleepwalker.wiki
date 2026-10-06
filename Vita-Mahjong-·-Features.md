@@ -1,8 +1,8 @@
-*Live: generated from the newest sessions on chrono at 2026-10-06 02:34. The reviewed copy in the repository ([`wiki/com.vitastudio.mahjong/features.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.vitastudio.mahjong/features.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-06 04:49. The reviewed copy in the repository ([`wiki/com.vitastudio.mahjong/features.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.vitastudio.mahjong/features.md)) comes with the nightly dream.*
 
 # Features: Vita Mahjong
 
-Version: **3.40.1** · features: **31**, documented: **9** · cases closed: **193 / 257** · all sections found: **no**
+Version: **3.40.1** · features: **31**, documented: **10** · cases closed: **200 / 259** · all sections found: **no**
 
 Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.vitastudio.mahjong/research.yaml) by `sw.py render`. Tasks: [tasks.md](Vita-Mahjong-·-Tasks).
 
@@ -22,7 +22,7 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | [IQ score](Vita-Mahjong-·-IQ-score) | level 19 (restored by Sync Data) | 🛠 in progress | 8 / 8 |  |  |
 | [Face-down tiles](Vita-Mahjong-·-Face-down-tiles) | level 19 (restored by Sync Data) | ✅ documented | 7 / 7 |  | 3.40.1 |
 | [In-level Options](Vita-Mahjong-·-In-level-Options) | level 19 (restored by Sync Data) | ✅ documented | 7 / 7 |  | 3.40.1 |
-| [No Ads purchase](Vita-Mahjong-·-No-Ads-purchase) | level 19 (restored by Sync Data) | 🛠 in progress | 7 / 8 | Study No Ads purchase: open it, walk its screens and tabs, verify its cases |  |
+| [No Ads purchase](Vita-Mahjong-·-No-Ads-purchase) | level 19 (restored by Sync Data) | ✅ documented | 10 / 10 |  | 3.40.1 |
 | [Auto Complete](Vita-Mahjong-·-Auto-Complete) | level 19 (restored by Sync Data) | ✅ documented | 6 / 6 | What Auto Complete does at the end of a level | 3.40.1 |
 | [How to Play](Vita-Mahjong-·-How-to-Play) | level 19 (restored by Sync Data) | ✅ documented | 7 / 7 |  | 3.40.1 |
 | Rate us button | level 19 (restored by Sync Data) | 🛠 in progress | 7 / 7 | Rate Us prompt: after closing it with X, does it come back on later wins (which level)? |  |
@@ -35,7 +35,7 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Daily Victories streak | level 19 (restored from the cloud save on a fresh install) | 🛠 in progress | 11 / 17 | Run each outcome once under Daily Victories streak: Restart in the Out of space window, Force-stop after one pair cleared (IQ 40.4), Restart row in the in-level Options; Daily Victories: see what the 10-day chest gives (a tap on the chest shows nothing); Daily Victories: win a level tomorrow and see whether the streak shows 2 and how a missed day looks — day 1 of 2; Daily Victories: win a level tomorrow and see whether the streak shows 2 and how a missed day looks — day 2 of 2 |  |
 | Level progress chest | level 19 | 🛠 in progress | 8 / 8 |  |  |
 | Face-down backs (flip tiles) | level 20 (Hard), L19 won | ✅ documented | 8 / 8 |  | 3.40.1 |
-| Picture tiles (framed art, zodiac, blank card) | level 20 (Hard), L19 won | 🔎 seen | 0 / 7 | Find why Picture tiles (framed art, zodiac, blank card) appeared: ordinary pairs among tile faces; framed art first noted on L12-L19; Study Picture tiles (framed art, zodiac, blank card): open it, walk its screens and tabs, verify its cases |  |
-| Spinning tiles | level 20 | 🛠 in progress | 3 / 7 | Study spinning tiles (L21): how the spin works, what stops it |  |
+| Picture tiles (framed art, zodiac, blank card) | level 20 (Hard), L19 won | 🛠 in progress | 3 / 7 | Play a level and match two framed-art tiles: rules, zodiac and blank card variants, interaction with spin tiles |  |
+| Spinning tiles | level 20 | 🛠 in progress | 4 / 7 | Study spinning tiles (L21): how the spin works, what stops it |  |
 | Combo streak | level 21 (Hard L20 won) | 🛠 in progress | 3 / 7 | Study Combo: what breaks the streak (a pause, a tray tile), whether a tier gives anything beyond the win-screen number, its first level |  |
-| Notification prompt | level 21 (Hard L20 won) | 🛠 in progress | 2 / 6 | Study Notification prompt: open it, walk its screens and tabs, verify its cases |  |
+| Notification prompt | level 21 (Hard L20 won) | 🛠 in progress | 2 / 6 | Win Hard L30 and answer the Important Notice prompt both ways (X, Continue); check whether it returns |  |

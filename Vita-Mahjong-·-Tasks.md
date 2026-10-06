@@ -1,18 +1,18 @@
-*Live: generated from the newest sessions on chrono at 2026-10-06 02:34. The reviewed copy in the repository ([`wiki/com.vitastudio.mahjong/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.vitastudio.mahjong/tasks.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-06 04:49. The reviewed copy in the repository ([`wiki/com.vitastudio.mahjong/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.vitastudio.mahjong/tasks.md)) comes with the nightly dream.*
 
 # Tasks: Vita Mahjong
 
-Status: **▶️ active** — ready now: 29
+Status: **▶️ active** — ready now: 27
 
 Mode: **goals** — work through the session goals in order; play levels only as far as an unlock or experiment goal needs; register anything new you notice as a feature or a goal, do not pursue it now
 
 Progress reached: **level 21 (Hard L20 won)** · last new feature found at: **level 21 (Hard L20 won)**
 
-Goals: study 7, unlock 1, experiment 21 · maps: level 19 (restored by Sync Data) — 11 new
+Goals: study 4, unlock 1, experiment 22 · maps: level 19 (restored by Sync Data) — 11 new
 
 Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Vita-Mahjong-·-How-to-play)): **core-match** — broken, solver, levels won 2, typical 16.2 min
 
-Google Play version: **3.40.1** (checked 2026-10-05 22:05:43) · analyzed version: **3.40.1** · FTUE from a fresh install: **never**
+Google Play version: **3.40.1** (checked 2026-10-06 04:09:20) · analyzed version: **3.40.1** · FTUE from a fresh install: **never**
 
 Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.vitastudio.mahjong/research.yaml) by `sw.py render`; do not edit by hand. Feature map: [features.md](Vita-Mahjong-·-Features).
 
@@ -27,7 +27,6 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Study Profile: open it, walk its screens and tabs, verify its cases | study | [Profile](Vita-Mahjong-·-Profile) | external |  |
 | Study Theme (tiles and background): open it, walk its screens and tabs, verify its cases | study | [Theme (tiles and background)](Vita-Mahjong-·-Theme-tiles-and-background) | external |  |
 | Study Settings: open it, walk its screens and tabs, verify its cases | study | [Settings](Vita-Mahjong-·-Settings) | external |  |
-| Study No Ads purchase: open it, walk its screens and tabs, verify its cases | study | [No Ads purchase](Vita-Mahjong-·-No-Ads-purchase) | external |  |
 | Tile set vs board: find whether the chosen tile set or the level decides the board's faces and face-down color | experiment | [Theme (tiles and background)](Vita-Mahjong-·-Theme-tiles-and-background) | knowledge gap |  |
 | Look for daily rewards or a daily challenge: open the game on a new day and check the home and launch popups | experiment | [Home screen](Vita-Mahjong-·-Home-screen) | knowledge gap |  |
 | Find what an age bracket changes: pick 55+ on the age popup when it shows on a relaunch and compare the home and the next level to the X-closed runs | experiment | [Age selection](Vita-Mahjong-·-Age-selection) | knowledge gap |  |
@@ -39,16 +38,15 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Run each outcome once under Daily Victories streak: Restart in the Out of space window, Force-stop after one pair cleared (IQ 40.4), Restart row in the in-level Options | experiment | Daily Victories streak | knowledge gap |  |
 | Daily Victories: see what the 10-day chest gives (a tap on the chest shows nothing) | experiment | Daily Victories streak | knowledge gap |  |
 | See what Shuffle and Undo offer at 0 (as Hint: a video for 2?) | experiment | [Boosters: Shuffle, Hint, Undo](Vita-Mahjong-·-Boosters-Shuffle,-Hint,-Undo) | knowledge gap |  |
-| Find why Picture tiles (framed art, zodiac, blank card) appeared: ordinary pairs among tile faces; framed art first noted on L12-L19 | experiment | Picture tiles (framed art, zodiac, blank card) | knowledge gap |  |
-| Study Picture tiles (framed art, zodiac, blank card): open it, walk its screens and tabs, verify its cases | study | Picture tiles (framed art, zodiac, blank card) | external |  |
 | Hard every 10 levels: check that Level 30 is Hard (and L22-29 are not) | experiment | [Hard level](Vita-Mahjong-·-Hard-level) | knowledge gap |  |
 | Study spinning tiles (L21): how the spin works, what stops it | study | Spinning tiles | knowledge gap |  |
 | Solver: read the 5th tile set (white faces, blue backs, Hard L20 of session 133525) - it read 'purple' and found no pair on shots 00005-00045 | experiment | [Tray mahjong level](Vita-Mahjong-·-Tray-mahjong-level) | knowledge gap |  |
 | Study Combo: what breaks the streak (a pause, a tray tile), whether a tier gives anything beyond the win-screen number, its first level | experiment | Combo streak | knowledge gap |  |
 | Rate Us prompt: after closing it with X, does it come back on later wins (which level)? | experiment | Rate us button | knowledge gap |  |
-| Study Notification prompt: open it, walk its screens and tabs, verify its cases | study | Notification prompt | external |  |
 | Find what the x2 league tag on a normal Level button means: win L21 and count the 福 league points it adds | experiment | [Leagues](Vita-Mahjong-·-Leagues) | knowledge gap |  |
 | Check Level 20 frame in Frame tab and Save of an equipped frame | experiment | [Level avatar frames](Vita-Mahjong-·-Level-avatar-frames) | knowledge gap |  |
+| Play a level and match two framed-art tiles: rules, zodiac and blank card variants, interaction with spin tiles | experiment | Picture tiles (framed art, zodiac, blank card) | knowledge gap |  |
+| Win Hard L30 and answer the Important Notice prompt both ways (X, Continue); check whether it returns | experiment | Notification prompt | knowledge gap |  |
 
 ## Waiting
 
@@ -71,6 +69,10 @@ The agent cannot do these tasks until it is given a suitable phone.
 
 | Task | Closed | By | Note |
 |---|---|---|---|
+| Study Picture tiles (framed art, zodiac, blank card): open it, walk its screens and tabs, verify its cases | 2026-10-06 04:48:05 | 20261006-044557-chrono-2FYKPJ#5 | Marked L21 board with framed-art tiles; entry/screen/appeared closed; rules, zodiac/blank card, interactions need play: task picture-tiles-play |
+| Study Notification prompt: open it, walk its screens and tabs, verify its cases | 2026-10-06 04:48:05 | 20261006-044557-chrono-2FYKPJ#5 | Cannot be opened now: the prompt only shows after the league standing screen following a Hard level win (seen at L20). Answers and recurrence moved to task notif-prompt-answers |
+| Find why Picture tiles (framed art, zodiac, blank card) appeared: ordinary pairs among tile faces; framed art first noted on L12-L19 | 2026-10-06 04:47:57 | planner | the trigger is recorded as a fact: ordinary tile faces on the board itself: teapot and white-rabbit framed art seen on L21 (also noted on L12-L19), no intro or trigger [20261006-044557-chrono-2FYKPJ#5] |
+| Study No Ads purchase: open it, walk its screens and tabs, verify its cases | 2026-10-06 04:47:49 | 20261006-044557-chrono-2FYKPJ#5 | Walked Options > No Ads: single RSD 849 Forever offer, Restore (no visible effect), ToS/Privacy not opened, X closes; price never tapped |
 | Study In-level Options: open it, walk its screens and tabs, verify its cases | 2026-10-06 02:31:48 | 20261006-022624-chrono-2FYKPJ#21 | all rows and toggles walked on L21; toggles restored ON |
 | Study Level avatar frames: open it, walk its screens and tabs, verify its cases | 2026-10-06 02:28:47 | 20261006-022624-chrono-2FYKPJ#6 | Profile Frame tab walked: Level section (10) and Default 6 colours, preview and X-discard verified; Save and L20 frame left as task |
 | Study Loading screen: open it, walk its screens and tabs, verify its cases | 2026-10-06 02:27:18 | 20261006-022624-chrono-2FYKPJ#0 | Loading screen re-verified on 3.40.1: green screen, tagline, bar with tile icon, Games Today and Playing Now counters; all cases were closed earlier, frame marked |
