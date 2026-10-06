@@ -1,4 +1,4 @@
-*Live: generated from the newest sessions on chrono at 2026-10-06 10:20. The reviewed copy in the repository ([`wiki/com.oakever.meowdoku/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.meowdoku/tasks.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-06 12:29. The reviewed copy in the repository ([`wiki/com.oakever.meowdoku/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.oakever.meowdoku/tasks.md)) comes with the nightly dream.*
 
 # Tasks: Meowdoku: Brain Puzzle Games
 
@@ -6,11 +6,11 @@ Status: **▶️ active** — ready now: 6
 
 Mode: **cases** — all features are found: study goals and checks only; do not advance
 
-Progress reached: **level 142** · last new feature found at: **level 134**
+Progress reached: **level 145** · last new feature found at: **level 134**
 
-Goals: unlock 1, experiment 7 · maps: level 127 home — 6 new · search for features closed: Golden Fish (the last new entry) was played through at L138: its board, popup and win lead only back to the next main level, no new entry point; Home, Settings, Profile, leaderboard and daily walked earlier; the one lock (cat skins) has its unlock goal; no shop/IAP/no-ads/offer seen across L127-139; onboarding left to ftue
+Goals: unlock 1, experiment 8 · maps: level 127 home — 6 new · search for features closed: Golden Fish (the last new entry) was played through at L138: its board, popup and win lead only back to the next main level, no new entry point; Home, Settings, Profile, leaderboard and daily walked earlier; the one lock (cat skins) has its unlock goal; no shop/IAP/no-ads/offer seen across L127-139; onboarding left to ftue
 
-Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Meowdoku-Brain-Puzzle-Games-·-How-to-play)): **Cat placement on color regions (Queens-like)** — mastered, solver, levels won 19, typical 1.1 min
+Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Meowdoku-Brain-Puzzle-Games-·-How-to-play)): **Cat placement on color regions (Queens-like)** — mastered, solver, levels won 22, typical 1.0 min
 
 Google Play version: **1.18.0** (checked 2026-10-06 10:09:39) · analyzed version: **1.19.1** · FTUE from a fresh install: **never**
 
@@ -23,14 +23,15 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Unlock Cat skins (7 locked): unknown: 7 locked silhouettes, tap shows no hint; Daily Challenge says a 3-fish clear unlocks a trial skin | unlock | [Cat skins (7 locked)](Meowdoku-Brain-Puzzle-Games-·-Cat-skins-7-locked) | knowledge gap | the lock seen on screen (feature --locked) |
 | Daily Streak interrupted: try Restore (video) once and record the day-7 gift | experiment | [Daily Streak](Meowdoku-Brain-Puzzle-Games-·-Daily-Streak) | knowledge gap |  |
 | What the Daily Streak day-7 gift gives | experiment | [Daily Streak](Meowdoku-Brain-Puzzle-Games-·-Daily-Streak) | knowledge gap |  |
-| Find when the Daily Streak day rolls over: done when the yarn counter is marked before and after the first win of a new calendar day and the jump (or none) is explained | experiment | [Daily Streak](Meowdoku-Brain-Puzzle-Games-·-Daily-Streak) | knowledge gap |  |
 | Run each outcome once under Golden Fish bonus board: Out of fishes, Settings gear > Restart restarts the SAME board (same layout, cat bar order shuffled), cats cleared, score 0, hint count kept, no confirm, Back arrow in level goes straight Home, no confirm, may trigger interstitial, Android Back on Home opens Quit popup; X cancels | experiment | Golden Fish bonus board | knowledge gap |  |
-| Find when the 'Only N% of players solved the last level without hints' toast shows: done when a level start after a hint-free win and one after a win with a hint Apply are both shot within 1 s of the level opening | experiment | [Main level (cat placement board)](Meowdoku-Brain-Puzzle-Games-·-Main-level-cat-placement-board) | knowledge gap |  |
+| Toast after a hint-free win with no interstitial: done when a level start that follows a hint-free win and had no ad is shot within 1 s | experiment | [Main level (cat placement board)](Meowdoku-Brain-Puzzle-Games-·-Main-level-cat-placement-board) | knowledge gap |  |
+| Find what spaces the level-start interstitials: done when level starts at known seconds since the last ad show whether a time cooldown (about 75-120 s) or a level count decides | experiment | [Interstitial ad at level start](Meowdoku-Brain-Puzzle-Games-·-Interstitial-ad-at-level-start) | knowledge gap |  |
 
 ## Waiting
 
 | Task | Not before | Kind | Feature |
 |---|---|---|---|
+| Daily Streak day rollover: done when the yarn counter is marked on 2026-10-07 before any win and again after the first win of that day | 2026-10-07 00:05:00 | experiment | [Daily Streak](Meowdoku-Brain-Puzzle-Games-·-Daily-Streak) |
 | Watch a fish leaderboard period end with the game open: period ends about 01:09 phone time on 2026-10-07 (timer read 23:55:49 at 01:13 on 10-06); open the leaderboard at 01:05 and stay past 01:09; mark results screen, final rank, reward | 2026-10-07 01:03:00 | check | [Fish leaderboard](Meowdoku-Brain-Puzzle-Games-·-Fish-leaderboard) |
 | Leaderboard frames after a period end: open Profile > Frame right after the fish period results and note which of frames 1/5/15/30/50 unlocked against the final rank | 2026-10-07 01:10:00 | experiment | [Profile (name, avatar, frame, skins)](Meowdoku-Brain-Puzzle-Games-·-Profile-name,-avatar,-frame,-skins) |
 | Rate Us: wins of L133 and L134 did not bring it back; keep playing and note after which win it returns, then tap X and Rate Us (back at once) | 2026-10-07 01:16:44 | check | [Rate Us popup](Meowdoku-Brain-Puzzle-Games-·-Rate-Us-popup) |
@@ -52,6 +53,8 @@ The agent cannot do these tasks until it is given a suitable phone.
 
 | Task | Closed | By | Note |
 |---|---|---|---|
+| Find when the Daily Streak day rolls over: done when the yarn counter is marked before and after the first win of a new calendar day and the jump (or none) is explained | 2026-10-06 12:26:05 | 20261006-122109-chrono-2FYKPJ#16 | Streak counter was already 3/best 3 (Mon-Wed ticked) on 10-06 before this session's wins: today's first win happened in earlier sessions, so no pre-first-win baseline exists. Wins of L143-145 did not change it (no streak popup). Needs a session at the start of 10-07 before any win. |
+| Find when the 'Only N% of players solved the last level without hints' toast shows: done when a level start after a hint-free win and one after a win with a hint Apply are both shot within 1 s of the level opening | 2026-10-06 12:26:04 | 20261006-122109-chrono-2FYKPJ#16 | After hint-free win L143 and L145 the next level opened under a full-screen interstitial (shots 11-13, 27-28); after launch no toast on L144/L146 board. After the hint win L144 (one Apply) L145 opened with no ad and no toast (shot 20). Toast never seen this session; the ad hides the first second, so the toast cannot be tied to hint-free wins. Retry needs a hint-free win followed by a no-ad start. |
 | Find what the Daily Streak break popup counts: confirmed when the number in 'N days interrupted' is matched to the current streak, the best streak or the days lost | 2026-10-06 10:17:08 | 20261006-101030-chrono-2FYKPJ#16 | 10-06 already had a win (L139 at 07:12) so no break popup came; streak screen showed Current 3, Best 3, Mon-Wed ticked. Needs the first win of a new day: follow-up task streak-break-popup-count. |
 | Does a level win or a new day add hints: done when the hint badge before and after a won level (and at the first level of a new day) is marked | 2026-10-06 10:17:05 | 20261006-101030-chrono-2FYKPJ#16 | Hint badge was 1 at end of L139, 1 at L140 start, 1 at L141 start and 1 at L143 start after three wins without using the hint: a win adds no hints. The new-day part was not observable (day did not change in session); see follow-up task. |
 | What decides the score a placed cat gives (+576 on L128, +672 on L130)? | 2026-10-06 10:17:04 | 20261006-101030-chrono-2FYKPJ#16 | Total score is a function of board size only: 10x10 = 10080 (L140 and L142), 8x8 = 7296 (L141); both equal 48*N*(N+11). Per-cat +576/+672 (L128/L130) are the per-placement increments within one board, not constant; the final total does not depend on order or fish (all 3 fish here). |
