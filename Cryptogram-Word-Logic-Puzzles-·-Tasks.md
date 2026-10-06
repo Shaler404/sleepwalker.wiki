@@ -1,16 +1,16 @@
-*Live: generated from the newest sessions on chrono at 2026-10-06 01:03. The reviewed copy in the repository ([`wiki/com.crypt.gram.puzz/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.crypt.gram.puzz/tasks.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-06 03:07. The reviewed copy in the repository ([`wiki/com.crypt.gram.puzz/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.crypt.gram.puzz/tasks.md)) comes with the nightly dream.*
 
 # Tasks: Cryptogram: Word Logic Puzzles
 
-Status: **▶️ active** — ready now: 23
+Status: **▶️ active** — ready now: 24
 
 Mode: **goals** — work through the session goals in order; play levels only as far as an unlock or experiment goal needs; register anything new you notice as a feature or a goal, do not pursue it now
 
-Progress reached: **level 8** · last new feature found at: **level 8**
+Progress reached: **level 10** · last new feature found at: **level 8**
 
-Goals: study 9, unlock 4, experiment 10 · maps: level 1 (fresh install, no level played) — 9 new
+Goals: study 7, unlock 4, experiment 13 · maps: level 1 (fresh install, no level played) — 9 new
 
-Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Cryptogram-Word-Logic-Puzzles-·-How-to-play)): **Number-coded quote** — mastered, solver, levels won 8, typical 1.6 min; **card-cryptogram** — studying, manual, levels won 0
+Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Cryptogram-Word-Logic-Puzzles-·-How-to-play)): **Number-coded quote** — mastered, solver, levels won 10, typical 2.0 min; **card-cryptogram** — studying, manual, levels won 0
 
 Google Play version: **3.6.1** (checked 2026-10-05 22:05:43) · analyzed version: **3.6.1** · FTUE from a fresh install: **never**
 
@@ -32,22 +32,24 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Study Shop: open it, walk its screens and tabs, verify its cases | study | Shop | external |  |
 | Study Statistics: open it, walk its screens and tabs, verify its cases | study | Statistics | external |  |
 | Run each outcome once under Win streak banner: Home icon in level, Restart only from the loss popup (no restart button on the HUD seen); no confirmation, no ad, same board and cells, mistakes reset, Force-stop (restart) mid-level with a hint used, Lose by 3 mistakes | experiment | Win streak banner | knowledge gap |  |
-| Run each outcome once under Chest Hunt event: Home icon in level, Restart only from the loss popup (no restart button on the HUD seen); no confirmation, no ad, same board and cells, mistakes reset, Force-stop (restart) mid-level with a hint used, Lose by 3 mistakes | experiment | Chest Hunt event | knowledge gap |  |
+| Run each outcome once under Chest Hunt event: Home icon in level, Force-stop (restart) mid-level with a hint used | experiment | Chest Hunt event | knowledge gap |  |
 | Run each outcome once under Secret Level: Win card, Home icon in level, Restart only from the loss popup (no restart button on the HUD seen); no confirmation, no ad, same board and cells, mistakes reset, Force-stop (restart) mid-level with a hint used, Lose by 3 mistakes | experiment | Secret Level | knowledge gap |  |
 | Study Secret Level (Daily Tasks bar reward): play it, note reward | study | Secret Level | knowledge gap |  |
-| Study Chest Hunt event | study | Chest Hunt event | knowledge gap |  |
 | Playable interstitial (no close) after win/NEXT and on START needs restart; log frequency | experiment | Banner ad | knowledge gap |  |
 | Study Rate us popup: open it, walk its screens and tabs, verify its cases | study | Rate us popup | external |  |
 | Study Win streak banner: open it, walk its screens and tabs, verify its cases | study | Win streak banner | external |  |
 | Study No ADS offer: open it, walk its screens and tabs, verify its cases | study | No ADS offer | external |  |
-| Study Hint pack offer (+20 hints): open it, walk its screens and tabs, verify its cases | study | Hint pack offer (+20 hints) | external |  |
-| Study Lockers (padlocked cells): open it, walk its screens and tabs, verify its cases | study | Lockers (padlocked cells) | external |  |
 | Chest Hunt keys per level: free claim against key slots, and keys after a loss | experiment | Chest Hunt event | knowledge gap |  |
+| Run each outcome once under Quote Race event: Home icon in level, Force-stop (restart) mid-level with a hint used | experiment | Quote Race event | knowledge gap |  |
+| Does the hint pack price discount (RSD 249) follow a timer or level time? note tag price at level start and after 3 min on several boards | experiment | Hint pack offer (+20 hints) | knowledge gap |  |
+| Study Quote Race: rewards chest, end results at timer end, quit case | study | Quote Race event | knowledge gap |  |
+| Find why a tutorial hand points at the hint bulb after a Restart, and whether it blocks the HUD every time | experiment | Hints (bulb) | knowledge gap |  |
 
 ## Waiting
 
 | Task | Not before | Kind | Feature |
 |---|---|---|---|
+| Quote Race at its 12h end: mark the results screen, the final rank and the reward chest paid, and whether a new race starts | 2026-10-06 14:50:00 | check | Quote Race event |
 | Daily Tasks after the day reset: mark the new batch, the bar (reset to 0/9 or kept) and whether an unplayed Secret Level survives | 2026-10-07 00:30:00 | check | [Daily Tasks](Cryptogram-Word-Logic-Puzzles-·-Daily-Tasks) |
 | Chest Hunt at its end: the results screen, the reward for the keys collected, and whether a new event starts | 2026-10-09 00:30:00 | check | Chest Hunt event |
 
@@ -61,6 +63,10 @@ None.
 
 | Task | Closed | By | Note |
 |---|---|---|---|
+| Run Home-icon quit under Quote Race and Chest Hunt (home icon was blocked by a hint tutorial hand on level 11 restart) (cancelled) | 2026-10-06 03:07:17 | 20261006-024420-chrono-2FYKPJ#39 | duplicate: the Home-icon quit cells are already owed by outcomes-quote-race and outcomes-chest-hunt (under-quit); the blocker (hint tutorial hand over Home after a restart) is recorded in the review |
+| Study Chest Hunt event | 2026-10-06 03:04:37 | 20261006-024420-chrono-2FYKPJ#39 | Keys on cells, claim 3 or x3 with video, 9->12->17/120, loss and restart done; quit and end remain as tasks |
+| Study Hint pack offer (+20 hints): open it, walk its screens and tabs, verify its cases | 2026-10-06 03:04:36 | 20261006-024420-chrono-2FYKPJ#39 | Button on board, tap opens Play payment sheet directly; price 399 vs 249 tag; timer open as task hint-pack-timer |
+| Study Lockers (padlocked cells): open it, walk its screens and tabs, verify its cases | 2026-10-06 03:04:36 | 20261006-024420-chrono-2FYKPJ#39 | Lockers documented: single lock (L9), double locker tooltip tutorial (L10), no extra loss, coexist with keys |
 | Which home entry points appear after the first levels (earlier installs showed Chest Hunt keys, a secret level, a card event, hints) | 2026-10-06 01:02:43 | 20261006-003220-chrono-2FYKPJ#72 | Levels 4-8 added: No ADS button on home after level 4/5 (#22), Chest Hunt event card after level 6 and relaunch (#33/#36), Daily Tasks card turning into Secret Level PLAY after the 9th task (#72); Daily Challenge counter 12 -> 7 more. Card-cryptogram event still unseen |
 | Look for interstitial and rewarded-video ads: after which level wins and after a loss | 2026-10-06 01:02:42 | 20261006-003220-chrono-2FYKPJ#9 | Full-screen ads after NEXT on the level 4, 5, 6, 7 and 8 win cards and once on START (level 7): store pages (Back), a skippable video with a Next skip and 'Not interested', and playable ads with no close that needed a force-stop (#22, #33, #43, #60, #72). Rewarded videos: hint at 0 bulb, REVIVE, Chest Hunt CLAIM x3 |
 | Find why Hint pack offer (+20 hints) appeared: in-level button with a price tag 'RSD 399' and '+20' bulb at the bottom left of the board, seen from level 4 (first board this session); probably since the level-3 win that opened the Shop | 2026-10-06 01:02:42 | planner | the trigger is recorded as a fact: from level 4, after the 3rd win (absent on the level-3 board [20261005-221933-chrono-2FYKPJ#23]): bottom-left bulb button '+20' with a green 'RSD 399' price tag [20261006-003220-chrono-2FYKPJ#1] |
