@@ -1,4 +1,4 @@
-*Live: generated from the newest sessions on chrono at 2026-10-06 07:13. The reviewed copy in the repository ([`wiki/com.king.candycrushsaga/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.king.candycrushsaga/tasks.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-06 10:09. The reviewed copy in the repository ([`wiki/com.king.candycrushsaga/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.king.candycrushsaga/tasks.md)) comes with the nightly dream.*
 
 # Tasks: Candy Crush Saga
 
@@ -29,7 +29,6 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Lose a level by running out of moves and record the fail screen, retry and life cost | experiment | [Level (core match-3)](Candy-Crush-Saga-·-Level-core-match-3) | knowledge gap |  |
 | Record the full win sequence: Sugar Crush with moves left, final stars, score and any reward on Level completed | experiment | [Level (core match-3)](Candy-Crush-Saga-·-Level-core-match-3) | knowledge gap |  |
 | Tap the mail and gold-bar icons from the Map tab (not the Shop tab) and record what opens | experiment | Gold bars | knowledge gap |  |
-| Find what the level 4 cap (colour-bomb icon) releases and when | experiment | Candy dispenser | knowledge gap |  |
 | Fish combos: swap fish with striped/wrapped/colour bomb, fish as an order, fish in a loss | experiment | Fish candy | knowledge gap |  |
 | Reach 0 lives and record the out-of-lives screen and its refill offers | experiment | [Lives](Candy-Crush-Saga-·-Lives) | knowledge gap |  |
 | Win level 4 and keep winning up to level 10: progress recorded past level 3, boosters lock watched | experiment | [Level (core match-3)](Candy-Crush-Saga-·-Level-core-match-3) | knowledge gap | Progress stuck: 6 quits on L4 across sessions 20261003-225003..20261005-220615, no win since L3; unlock-candy-teams (L20), unlock-boosters, boosters-lock-exp, lives-zero and look-genre-features all wait on it |
@@ -42,7 +41,8 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Unlock Round candy booster (inventory row 2 #1): level 65 | unlock | Round candy booster (inventory row 2 #1) | knowledge gap | the lock seen on screen (feature --locked) |
 | Profile inventory: read the Unlocks at level N tooltip of the 6 slots not tapped yet (row 2 #2-4, row 3 #1-3) | experiment | [Profile and inventory](Candy-Crush-Saga-·-Profile-and-inventory) | knowledge gap |  |
 | Profile Edit > Frames: find what the locked frame with the 20000 badge needs (tap it and read the tooltip) | experiment | [Profile and inventory](Candy-Crush-Saga-·-Profile-and-inventory) | knowledge gap |  |
-| Colour bomb + striped/wrapped/bomb combos on a many-colour level | experiment | [Colour bomb](Candy-Crush-Saga-·-Colour-bomb) | knowledge gap |  |
+| Colour bomb + wrapped/fish/striped combos on L4 using dispensed bombs | experiment | [Colour bomb](Candy-Crush-Saga-·-Colour-bomb) | knowledge gap |  |
+| Win level 4 with the dispensed colour bombs and record progress level 4 | experiment | [Level (core match-3)](Candy-Crush-Saga-·-Level-core-match-3) | knowledge gap |  |
 
 ## Waiting
 
@@ -64,6 +64,8 @@ The agent cannot do these tasks until it is given a suitable phone.
 
 | Task | Closed | By | Note |
 |---|---|---|---|
+| Find what the level 4 cap (colour-bomb icon) releases and when | 2026-10-06 10:05:09 | 20261006-094912-chrono-2FYKPJ#32 | Cap above column 4 releases a colour bomb every 3 moves: bombs appeared after moves 3, 6 and 9 with no 5-line made by me (moves 4, 5, 7, 8 gave none). It does not need a match in the cap column (move 9 was elsewhere). Bomb 1 landed at the bottom of the open column, later ones at row 1 below the cap cell. |
+| Colour bomb + striped/wrapped/bomb combos on a many-colour level | 2026-10-06 09:57:46 | 20261006-094912-chrono-2FYKPJ#19 | L1 replay, 6 moves: no 5-line colour bomb could be built (each setup swap matched on its own and cascades reshuffled). Observed: striped+striped swap clears row+column. Wrapped and fish appear by cascade. Retry with a board where X X _ X X exists, or L2. |
 | Colour bomb combined with striped, wrapped and another colour bomb | 2026-10-06 07:11:23 | 20261006-070942-chrono-2FYKPJ#3 | L4 gives one bomb (dispenser) but no striped/wrapped/second bomb with its 4 colours and meringue; needs a board with more colours (L1/L2 replay) to build a striped first, then swap it with the bomb. |
 | Find why Mailbox icon appeared: envelope icon in the top bar of the map from the start; tap did nothing (inbox empty or needs account) | 2026-10-06 07:10:08 | 20261006-070942-chrono-2FYKPJ#0 | Icon present on the map from the first frame; progressed install cannot show its appearance. Needs a fresh install (FTUE). Still inert at L4. |
 | Find why Sweet gift (launch gift) appeared: comeback gift on the first launch after a long absence (about 25 h away before the 10-05 00:19 gift); not shown at 10-06 02:09 when the previous session ended about 2 h earlier, so not a fixed daily calendar | 2026-10-06 07:10:08 | 20261006-070942-chrono-2FYKPJ#0 | Launch at 10-06 07:09 showed no gift (previous session ended ~2h earlier). Trigger still unknown; only the one 25h-absence sighting. |
