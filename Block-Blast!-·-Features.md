@@ -2,7 +2,7 @@
 
 # Features: Block Blast!
 
-Version: **10.8.1** · features: **24**, documented: **14** · cases closed: **210 / 232** · all sections found: **no**
+Version: **10.8.1** · features: **24**, documented: **14** · cases closed: **210 / 233** · all sections found: **no**
 
 Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.block.juggle/research.yaml) by `sw.py render`. Tasks: [tasks.md](Block-Blast!-·-Tasks).
 
@@ -30,5 +30,5 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | [Cross-promo icons on the home menu (GOGO! Blast, Rotate Rings)](Block-Blast!-·-Cross-promo-icons-on-the-home-menu-GOGO!-Blast,-Rotate-Rings) | classic best 2516 | ✅ documented | 7 / 7 |  | 10.8.1 |
 | [Adventure diamond-collection levels](Block-Blast!-·-Adventure-diamond-collection-levels) | adventure 1 | 🛠 in progress | 13 / 15 | Run each outcome once under Adventure diamond-collection levels: Leaving the app mid-game keeps the game; Play Adventure levels 5-12 and record which have gem goals |  |
 | [Adventure Consecutive Victories (win streak)](Block-Blast!-·-Adventure-Consecutive-Victories-win-streak) | adventure 1 | ✅ documented | 13 / 14 | Run each outcome once under Adventure Consecutive Victories (win streak): Leaving the app mid-game keeps the game | 10.8.1 |
-| Adventure hard levels (Next Hard Level) | adventure L4 | 🛠 in progress | 8 / 15 | Run each outcome once under Adventure hard levels (Next Hard Level): Settings gear > Replay, No Space Left, Back key mid-game opens the home menu with no confirmation; whether the game in progress is kept is NOT verified, Leaving the app mid-game keeps the game; Lose Adventure hard level once (replay L5 or next hard) to see its fail screen and cost; Record which Adventure levels L6-L15 are hard (purple Next Hard Level on the previous win) |  |
+| Adventure hard levels (Next Hard Level) | adventure L4 | 🛠 in progress | 8 / 16 | Run each outcome once under Adventure hard levels (Next Hard Level): Settings gear > Replay, No Space Left, Back key mid-game opens the home menu with no confirmation; whether the game in progress is kept is NOT verified, Leaving the app mid-game keeps the game; Lose Adventure hard level once (replay L5 or next hard) to see its fail screen and cost; Record which Adventure levels L6-L15 are hard (purple Next Hard Level on the previous win) |  |
 | Rating prompt (rate us) | water sort L7 | 🛠 in progress | 7 / 8 | When does the Rating popup come up (first seen after the 6th game over of a session, 2239 points)?; Study Rating prompt (rate us): open it, walk its screens and tabs, verify its cases; Classic: does the Rating popup come back after a high-score game (the only popup followed a 2239-point game; 14 low-score game overs had none)? |  |
