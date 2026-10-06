@@ -1,18 +1,18 @@
-*Live: generated from the newest sessions on chrono at 2026-10-06 08:02. The reviewed copy in the repository ([`wiki/com.vitastudio.mahjong/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.vitastudio.mahjong/tasks.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-06 10:30. The reviewed copy in the repository ([`wiki/com.vitastudio.mahjong/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.vitastudio.mahjong/tasks.md)) comes with the nightly dream.*
 
 # Tasks: Vita Mahjong
 
-Status: **▶️ active** — ready now: 26
+Status: **▶️ active** — ready now: 23
 
 Mode: **goals** — work through the session goals in order; play levels only as far as an unlock or experiment goal needs; register anything new you notice as a feature or a goal, do not pursue it now
 
 Progress reached: **level 21** · last new feature found at: **level 21 (Hard L20 won)**
 
-Goals: study 1, unlock 1, experiment 24 · maps: level 19 (restored by Sync Data) — 11 new
+Goals: unlock 1, experiment 24 · maps: level 19 (restored by Sync Data) — 11 new
 
 Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Vita-Mahjong-·-How-to-play)): **core-match** — broken, solver, levels won 3, typical 17.5 min
 
-Google Play version: **3.40.1** (checked 2026-10-06 04:09:20) · analyzed version: **3.40.1** · FTUE from a fresh install: **never**
+Google Play version: **3.40.1** (checked 2026-10-06 10:09:39) · analyzed version: **3.40.1** · FTUE from a fresh install: **never**
 
 Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.vitastudio.mahjong/research.yaml) by `sw.py render`; do not edit by hand. Feature map: [features.md](Vita-Mahjong-·-Features).
 
@@ -24,12 +24,8 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Unlock Name colors: 8 achievement points for color 2 | unlock | [Name colors](Vita-Mahjong-·-Name-colors) | knowledge gap | the lock seen on screen (feature --locked) |
 | Run each outcome once under Hard level: Restart in the Out of space window, Force-stop after one pair cleared (IQ 40.4), Restart row in the in-level Options | experiment | [Hard level](Vita-Mahjong-·-Hard-level) | knowledge gap |  |
 | Which home buttons appear as levels go up (shop, daily, events)? | experiment | [Home screen](Vita-Mahjong-·-Home-screen) | knowledge gap |  |
-| Study Theme (tiles and background): open it, walk its screens and tabs, verify its cases | study | [Theme (tiles and background)](Vita-Mahjong-·-Theme-tiles-and-background) | external |  |
 | Look for daily rewards or a daily challenge: open the game on a new day and check the home and launch popups | experiment | [Home screen](Vita-Mahjong-·-Home-screen) | knowledge gap |  |
-| Find what an age bracket changes: pick 55+ on the age popup when it shows on a relaunch and compare the home and the next level to the X-closed runs | experiment | [Age selection](Vita-Mahjong-·-Age-selection) | knowledge gap |  |
 | Find whether Shuffle turns face-down tiles face up (count the backs before and after one Shuffle) | experiment | [Boosters: Shuffle, Hint, Undo](Vita-Mahjong-·-Boosters-Shuffle,-Hint,-Undo) | knowledge gap |  |
-| Find what set the board's tiles on L19: purple backs in 195050, cream faces with red backs in 231804, no theme change in between | experiment | [Theme (tiles and background)](Vita-Mahjong-·-Theme-tiles-and-background) | knowledge gap |  |
-| Find why IQ bonus tiles appeared: tiles with a blue IQ+N banner (IQ+6, IQ+9 on L19, frames 6, 19); seen from level 8 in 20260930-225122 (IQ+10), first level not seen | experiment | IQ bonus tiles | knowledge gap |  |
 | Study IQ bonus tiles: match an IQ+N tile pair and record how much the IQ score grows | experiment | IQ bonus tiles | knowledge gap |  |
 | Find what Revive in the Out of space window costs (badge 5: a rewarded video or free revives) | experiment | [Tray mahjong level](Vita-Mahjong-·-Tray-mahjong-level) | knowledge gap |  |
 | Run each outcome once under Daily Victories streak: Restart in the Out of space window, Force-stop after one pair cleared (IQ 40.4), Restart row in the in-level Options | experiment | Daily Victories streak | knowledge gap |  |
@@ -43,9 +39,10 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Play a level and match two framed-art tiles: rules, zodiac and blank card variants, interaction with spin tiles | experiment | Picture tiles (framed art, zodiac, blank card) | knowledge gap |  |
 | Win Hard L30 and answer the Important Notice prompt both ways (X, Continue); check whether it returns | experiment | Notification prompt | knowledge gap |  |
 | Facebook Connect button in Profile: what it asks (do not sign in) | experiment | [Profile](Vita-Mahjong-·-Profile) | knowledge gap |  |
-| Theme: pick another tile set and background, Confirm, open a level and compare; then set Simple + dark green back; also check whether X discards an unconfirmed pick | experiment | [Theme (tiles and background)](Vita-Mahjong-·-Theme-tiles-and-background) | knowledge gap |  |
 | Rate Us prompt: record on which wins it shows (every win, or every Nth) from L22 to L30, closing it with X each time | experiment | Rate us button | knowledge gap |  |
 | Solver: play the L21-style spin ring without stalls (wait for the ring to settle after each removed tile, send at most one ring tile per batch as its first tap) | experiment | Spinning tiles | knowledge gap |  |
+| Theme: confirm a non-default set, leave the game with Home (no force-stop), come back after a few minutes and see if the pick and the board set are kept | experiment | [Theme (tiles and background)](Vita-Mahjong-·-Theme-tiles-and-background) | knowledge gap |  |
+| Find what chooses the board's tile set when it differs from the Theme picker: same red-back set on every relaunch, a new one each launch, or set by the level | experiment | [Theme (tiles and background)](Vita-Mahjong-·-Theme-tiles-and-background) | knowledge gap |  |
 
 ## Waiting
 
@@ -62,11 +59,18 @@ The agent cannot do these tasks until it is given a suitable phone.
 |---|---|---|
 | Check Terms/Privacy links on the consent window | a phone with a fresh install: uninstall the game and install it again (or clear its data), then connect the phone | [Terms consent](Vita-Mahjong-·-Terms-consent) |
 | Replay the 3.40.1 FTUE on a fresh install with the cloud restore declined (levels 1-18 were skipped by Sync Data) | a phone with a fresh install: uninstall the game and install it again (or clear its data), then connect the phone |  |
+| IQ bonus tiles on a fresh install: note on which level IQ+N tiles first appear and whether they stop after leagues or a set level | a phone with a fresh install: uninstall the game and install it again (or clear its data), then connect the phone | IQ bonus tiles |
+| Find what the 55+ age bracket changes: on a fresh install tap 55+ on the age popup and compare home and the first levels to the 35-55 fresh run (195050) | a phone with a fresh install: uninstall the game and install it again (or clear its data), then connect the phone | [Age selection](Vita-Mahjong-·-Age-selection) |
 
 ## Done
 
 | Task | Closed | By | Note |
 |---|---|---|---|
+| Find what an age bracket changes: pick 55+ on the age popup when it shows on a relaunch and compare the home and the next level to the X-closed runs (cancelled) | 2026-10-06 10:30:06 | review-20261006 | Not reachable on a progressed phone: the age popup did not show on three normal launches (072809 start, this session #0 and the relaunch #11); it came only on Level 1 / saved-game-offer launches. Replaced by age-bracket-fresh (requires a fresh install, where the popup shows for sure) |
+| Find what set the board's tiles on L19: purple backs in 195050, cream faces with red backs in 231804, no theme change in between | 2026-10-06 10:29:57 | 20261006-101909-chrono-2FYKPJ#15 | The board's tile set does not follow the Theme picker: after a force-stop relaunch the picker showed Simple + dark green (shot 19) but L22 drew a red-back set with symbol faces on dark green (shot 22); before the relaunch the confirmed Classic + red was drawn as picked (shot 12). The drift needs no restore or Level 1 reset, so the solver must read the backs on every board. What chooses the red-back set is left to tileset-relaunch-source |
+| Find why IQ bonus tiles appeared: IQ+N tiles are dealt on the opening board only in an early or freshly installed game state: both boards of 20261005-002327 (fresh reinstall restored by Sync Data, boosters at install defaults 3/5/10, frames 6, 19) had them, and 3.39.1 L8 (early game); no opening board since (L19 073804 #6, L20 #63, L21 221108 #10 and 001538 #15, L22 this session shots 12, 22) had any; from L20 the gold x2 (league) tiles take their place | 2026-10-06 10:26:45 | 20261006-101909-chrono-2FYKPJ#16 | No IQ+N tile on either L22 board this session (shots 12, 22) nor on the opening boards of L19-L21 since 073804; only the two boards of 002327 (fresh reinstall + Sync, boosters 3/5/10) had them. Trigger not seen on a frame; next check needs a fresh install (task iq-bonus-fresh) |
+| Theme: pick another tile set and background, Confirm, open a level and compare; then set Simple + dark green back; also check whether X discards an unconfirmed pick | 2026-10-06 10:26:20 | 20261006-101909-chrono-2FYKPJ#16 | Confirm applies both tabs to the board at once (Classic white/blue + red background, shot 12); X discards an unconfirmed pick; but the pick does not survive a force-stop relaunch: picker resets to Simple + dark green and the tile set on the next board is red-back (shot 22). Theme was left at the default Simple + dark green |
+| Study Theme (tiles and background): open it, walk its screens and tabs, verify its cases | 2026-10-06 10:26:19 | 20261006-101909-chrono-2FYKPJ#16 | Tiles (6 sets) and Background (5) walked; Classic + red confirmed and drawn on L22 (shot 12), home unchanged; X discards an unconfirmed pick (shots 4, 6); after a relaunch the picker is back to Simple + dark green and the board drew the red-back set on dark green (shots 18, 19, 22) |
 | Tile set vs board: find whether the chosen tile set or the level decides the board's faces and face-down color (cancelled) | 2026-10-06 08:02:26 | 20261006-072809-chrono-2FYKPJ#61 | Duplicate of theme-options (pick another set and background, Confirm, compare the board); this session Theme showed Simple + dark green and the L21/L22 boards matched it (theme simple-matches-board) |
 | Rate Us prompt: after closing it with X, does it come back on later wins (which level)? | 2026-10-06 08:02:26 | 20261006-072809-chrono-2FYKPJ#54 | Not once only: closed with X on L20, the prompt came back over the very next win (L21, shot 93). It returns on wins; whether every win or every Nth is still open (see rate-us-cadence) |
 | Daily Victories: win a level tomorrow and see whether the streak shows 2 and how a missed day looks — day 1 of 2 | 2026-10-06 07:56:56 | 20261006-072809-chrono-2FYKPJ#62 | Day 2 (2026-10-06): after the L21 win the Daily Victories panel showed leaf 2 and a new week row starting Tuesday with Tu checked ('You are ready for a great week!'), home leaf counter x2 |
@@ -112,8 +116,3 @@ The agent cannot do these tasks until it is given a suitable phone.
 | Study Terms consent: open it, walk its screens and tabs, verify its cases | 2026-10-03 23:20:26 | 20261003-231804-chrono-2FYKPJ#8 | Consent not shown this launch (only on first launch); cannot reverify now, needs a fresh install |
 | Study Saved game sync: open it, walk its screens and tabs, verify its cases | 2026-10-03 23:20:26 | 20261003-231804-chrono-2FYKPJ#8 | Prompt reappeared on a reset install; Start Over shows confirm, No kept level 19 (restored) |
 | Study Boosters: Shuffle, Hint, Undo: open it, walk its screens and tabs, verify its cases | 2026-10-03 23:20:25 | 20261003-231804-chrono-2FYKPJ#8 | Hint/Undo/Shuffle each used once, counts drop by 1; empty/refill left to booster-refill |
-| Does the chosen age bracket change anything (tile size, difficulty, ads)? (cancelled) | 2026-10-03 23:19:16 | 20261003-231301-chrono-2FYKPJ#1 | superseded by age-bracket-effect: the age popup returns on relaunch of the progressed phone, so the test does not need a fresh install |
-| How many achievement points one achievement gives | 2026-10-03 23:19:06 | 20261003-231301-chrono-2FYKPJ#11 | Medal detail reads '+1 Achievement Points' (First-Try Wins 30); the bar is empty, next name color at 8 points, so color 2 needs 8 medals. The bar's fill after a first medal is left to unlock-name-colors |
-| Study Age selection: open it, walk its screens and tabs, verify its cases | 2026-10-03 23:17:29 | 20261003-231301-chrono-2FYKPJ#21 | Popup appeared again on a relaunch of the progressed phone (home showed Level 1) before the sync offer; close X verified; bracket choice effect left to age-select-effect (fresh) |
-| Study Auto Complete: open it, walk its screens and tabs, verify its cases | 2026-10-03 23:17:11 | 20261003-231301-chrono-2FYKPJ#20 | Toggle verified ON/OFF/ON; actual auto-clear behavior left to auto-complete-check |
-| Study Achievements: open it, walk its screens and tabs, verify its cases | 2026-10-03 23:16:07 | 20261003-231301-chrono-2FYKPJ#14 | Walked the screen, both scroll pages, info (Name Colors) popup, medal detail; marked all |
