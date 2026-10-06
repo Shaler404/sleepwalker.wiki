@@ -1,16 +1,16 @@
-*Live: generated from the newest sessions on chrono at 2026-10-06 11:38. The reviewed copy in the repository ([`wiki/com.block.juggle/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.block.juggle/tasks.md)) comes with the nightly dream.*
+*Live: generated from the newest sessions on chrono at 2026-10-06 14:17. The reviewed copy in the repository ([`wiki/com.block.juggle/tasks.md`](https://github.com/Shaler404/sleepwalker/blob/main/wiki/com.block.juggle/tasks.md)) comes with the nightly dream.*
 
 # Tasks: Block Blast!
 
-Status: **▶️ active** — ready now: 28
+Status: **▶️ active** — ready now: 27
 
 Mode: **goals** — work through the session goals in order; play levels only as far as an unlock or experiment goal needs; register anything new you notice as a feature or a goal, do not pursue it now
 
-Progress reached: **water sort L7** · last new feature found at: **water sort L7**
+Progress reached: **adventure L9 (hard)** · last new feature found at: **water sort L7**
 
-Goals: study 2, experiment 29 · maps: classic best 327 — 16 new
+Goals: study 2, experiment 28 · maps: classic best 327 — 16 new
 
-Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Block-Blast!-·-How-to-play)): **classic** — studying, solver, levels won 0; **adventure** — mastered, solver, levels won 5, typical 3.1 min; **fruit-merge** — studying, heuristic, levels won 0; **mahjong-mg** — studying, manual, levels won 1, typical 1.9 min; **one-line** — studying, solver, levels won 0; **onet** — studying, solver, levels won 0; **sudoku** — studying, solver, levels won 1; **water-sort** — mastered, solver, levels won 6, typical 1.0 min
+Gameplay (target: a level within 5 min; how to play: [agent/playbook.md](Block-Blast!-·-How-to-play)): **classic** — studying, solver, levels won 0; **adventure** — mastered, solver, levels won 9, typical 3.7 min; **fruit-merge** — studying, heuristic, levels won 0; **mahjong-mg** — studying, manual, levels won 1, typical 1.9 min; **one-line** — studying, solver, levels won 0; **onet** — studying, solver, levels won 0; **sudoku** — studying, solver, levels won 1; **water-sort** — mastered, solver, levels won 6, typical 1.0 min
 
 Google Play version: **10.8.0** (checked 2026-10-06 10:09:39) · analyzed version: **10.8.1** · FTUE from a fresh install: **never**
 
@@ -24,12 +24,10 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | What the red vibration badge on the gear means and when it clears | experiment | [Settings](Block-Blast!-·-Settings) | knowledge gap |  |
 | What the green dot ring around the classic board means (seen from score ~319 of the first game) | experiment | [Classic mode (endless 8x8)](Block-Blast!-·-Classic-mode-endless-8x8) | knowledge gap | dream: frames show the ring absent at 187 (193423 shot 24) and present at 223 (shot 25) while the best was already 124, so 'ring = new best' is unlikely; test a threshold near 200 |
 | Look for daily rewards, a daily challenge or a timed event after day 1 | experiment |  | knowledge gap |  |
-| Look for a shop, a no-ads purchase or any offer popup | experiment |  | knowledge gap |  |
 | Run each outcome once under Consecutive Daily Victories: Leaving the app mid-game keeps the game | experiment | [Consecutive Daily Victories](Block-Blast!-·-Consecutive-Daily-Victories) | knowledge gap |  |
 | Run each outcome once under Adventure diamond-collection levels: Leaving the app mid-game keeps the game | experiment | [Adventure diamond-collection levels](Block-Blast!-·-Adventure-diamond-collection-levels) | knowledge gap |  |
 | Run each outcome once under Adventure Consecutive Victories (win streak): Leaving the app mid-game keeps the game | experiment | [Adventure Consecutive Victories (win streak)](Block-Blast!-·-Adventure-Consecutive-Victories-win-streak) | knowledge gap |  |
 | Win 2-3 Adventure levels in a row and watch the Consecutive Victories panel: does anything pay at x2, x3? | experiment | [Adventure Consecutive Victories (win streak)](Block-Blast!-·-Adventure-Consecutive-Victories-win-streak) | knowledge gap |  |
-| How often an interstitial follows an Adventure result: seen after the L2 retry win (not after L1, the L2 loss or L3) | experiment | [Adventure mode](Block-Blast!-·-Adventure-mode) | knowledge gap |  |
 | Classic: press Back with score > 0, then Classic: is the game in progress kept? Also leave the app mid-game and launch | experiment | [Classic mode (endless 8x8)](Block-Blast!-·-Classic-mode-endless-8x8) | knowledge gap |  |
 | Adventure: tap Retry on the loss panel and Next Level on the win panel; gear > Replay inside a level | experiment | [Adventure mode](Block-Blast!-·-Adventure-mode) | knowledge gap |  |
 | Play Adventure levels 5-12 and record which have gem goals | experiment | [Adventure diamond-collection levels](Block-Blast!-·-Adventure-diamond-collection-levels) | knowledge gap |  |
@@ -47,7 +45,8 @@ Generated from [`research.yaml`](https://github.com/Shaler404/sleepwalker/blob/m
 | Water Sort: check a later level (L15+) for 1 empty tube or more colours, BFS it for a stuck state and record the loss screen if one exists | experiment | [Mini-game: Water Sort](Block-Blast!-·-Mini-game-Water-Sort) | knowledge gap |  |
 | When does the Rating popup come up (first seen after the 6th game over of a session, 2239 points)? | experiment | Rating prompt (rate us) | knowledge gap |  |
 | Study Rating prompt (rate us): open it, walk its screens and tabs, verify its cases | study | Rating prompt (rate us) | external |  |
-| Classic interstitial cooldown: settled whether it counts from the ad's start (~5 min) or from its close / the app launch (~3 min), by one game over 3.2 min after a short ad's close | experiment | [Interstitial ad during classic play](Block-Blast!-·-Interstitial-ad-during-classic-play) | knowledge gap |  |
+| Adventure: how long after an ad's close can the next Adventure result show an interstitial (L6 at 3.8 min had none; classic at 3.3 had one)? | experiment | [Adventure mode](Block-Blast!-·-Adventure-mode) | knowledge gap |  |
+| Classic: does the Rating popup come back after a high-score game (the only popup followed a 2239-point game; 14 low-score game overs had none)? | experiment | Rating prompt (rate us) | knowledge gap |  |
 
 ## Waiting
 
@@ -69,6 +68,10 @@ The agent cannot do these tasks until it is given a suitable phone.
 
 | Task | Closed | By | Note |
 |---|---|---|---|
+| Classic: the first game over after an app launch never shows an interstitial (a game-count rule, not a launch cooldown) | 2026-10-06 14:16:54 | 20261006-141221-chrono-2FYKPJ#6 | Cold launch (restart) at session min 0.6; classic game A, the FIRST game over after that launch, ended at 1.6 (1.0 min after launch, ~4.8 min after the previous session's last ad close) and an interstitial played at once (shot 9: block-puzzle video, auto Play Store sheet, brick-car playable closed by restart). So the first game over after a launch can show an ad and there is no launch cooldown of 1 min or more. The earlier no-ad first games (111957 game A 1.7 min after launch; 133549 games A and C at 3.2/3.9 min) are better explained by an ad not yet loaded after a cold start (fill/preload) than by a game-count rule. Rule as known: ~3 min cooldown from the previous ad's close, otherwise an ad at a classic game over when one is loaded. |
+| Look for a shop, a no-ads purchase or any offer popup | 2026-10-06 14:16:52 | 20261006-133549-chrono-2FYKPJ#25 | No shop or offer anywhere: 5 classic game overs this session (and 10 in sessions 105231/111957) show only Score, Best Score and the green Play button (shot 42); the home menu has Adventure, Classic, More Games, Medal and two cross-promo icons, no store or Remove Ads (shot 69); Settings and More Settings were walked in full in 011754/032721 with no price button |
+| How often an interstitial follows an Adventure result: seen after the L2 retry win (not after L1, the L2 loss or L3) | 2026-10-06 14:08:16 | 20261006-133549-chrono-2FYKPJ#101 | Adventure interstitials are time-gated, not tied to a result type: L6 win (min ~22.0, 3.8 min after the last classic ad's close, 2nd result since launch) no ad; L7 win (~23.3, 5.1 after that close) ad before the win panel; L8 win (first result after cold launch 3, 2.2 min after it) no ad; L9 hard result (~31.2, 2nd result after launch, 4.6 after launch, ~6.7 after L7 ad's close by restart) ad. The cooldown is shared with classic (the classic ad at 18.2 gated L6). Open: why L6 at 3.8 min after a close had none when classic game E got one at 3.3 (new experiment adv-ad-cooldown-length). |
+| Classic interstitial cooldown: settled whether it counts from the ad's start (~5 min) or from its close / the app launch (~3 min), by one game over 3.2 min after a short ad's close | 2026-10-06 13:54:13 | 20261006-133549-chrono-2FYKPJ#37 | Ad D started min 12.9, closed by Back at 14.0 (66 s, slightly over the 45 s target); game E over at 17.3 = 3.3 after close / 4.4 after start -> ad. The cooldown counts from the close (~3 min). Launch check: game A, the first game over 3.2 min after a cold launch, no ad; game C, first game over 3.9 min after cold launch 2 (and 6.7 min after ad B's start), no ad; game B (second after launch 1, 4.4 min) ad; game D (second after launch 2, 4.9 min) ad. With session 111957 (first game after launch/restart never had an ad, the second at ~3.0 min did) the launch effect looks like 'the first game over after a launch never shows an ad' rather than a 3-min launch cooldown: new experiment ad-first-game-after-launch. |
 | Missed-day check: on Oct 7 or later read the Consecutive Daily Victories counter after a day (Oct 6) with NO Adventure win; do not win Adventure before reading it (cancelled) | 2026-10-06 11:37:34 | 20261006-111957-chrono-2FYKPJ#0 | Oct 6 is not a missed day: home showed x4 with a green check after session 105231 played only Classic, so a classic game counts as the day's victory (20261006-111957-chrono-2FYKPJ#0). Replaced by daily-victory-classic (what counts) and daily-victories-missed-day-3 (a full day with no Classic and no Adventure) |
 | Classic interstitial cooldown: measured from the ad's start (~5 min) or from its close (~2-3 min)? (cancelled) | 2026-10-06 11:37:33 | 20261006-111957-chrono-2FYKPJ#23 | The plan cannot work as written: it asks for an ad held open >2.5 min and then a game over 3 min after the close but under 5 min after the start, which needs an ad shorter than 2 min. Holding an ad open ~3.5 min also let the Samsung screen dim and blocked touches (20261006-111957-chrono-2FYKPJ#23). The 4 data points of this session are in ad-interstitial-classic case cooldown. Replaced by ad-cooldown-short-ad (short-ad design) |
 | Is a revive / second chance offered at game over in later games? | 2026-10-06 11:21:39 | 20261006-105231-chrono-2FYKPJ#49 | No revive or continue offer at game over: 6 classic game overs this session went No Space Left -> (interstitial on 4) -> result screen with only Play (shots 21, 46, 60, 85); with the earlier game overs none has ever offered a second chance |
